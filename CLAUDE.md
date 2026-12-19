@@ -21,6 +21,7 @@ pnpm typecheck        # tsc --noEmit
 pnpm catalog:resolve  # preenche deezerId dos artistas novos do catálogo
 pnpm pool:build       # gera os pools de músicas a partir do catálogo
 pnpm schedule:build   # gera a agenda dos desafios diários
+pnpm pool:guard       # restaura as pools que encolheram demais depois do pool:build (usado na CI)
 ```
 
 ## Regras do jogo
@@ -106,6 +107,8 @@ Campos opcionais: `years: [de, até]` na categoria (inclusivo) a transforma em l
 - **Iscas do Hardcore (listas de hits):** o pool das décadas também guarda `decoys`, as músicas mais populares de cada artista fora dos hits, de qualquer ano (`HARDCORE_DECOYS_PER_ARTIST`), só como opções erradas da segunda etapa do Hardcore. Os pools de nicho não precisam: já têm a discografia inteira.
 
 **`schedule:build`** gera a agenda dos próximos N dias (padrão 60) por categoria, sem sobrescrever dias passados nem o dia atual. Cada dia guarda as 5 músicas **e as opções de cada rodada já embaralhadas**, para todo mundo ver exatamente o mesmo desafio. Evitar repetir música dentro de 90 dias e evitar dois artistas iguais no mesmo dia quando possível. Gera também a agenda do Hardcore (`schedules/hardcore/`), com as opções de artista e de música de cada rodada já embaralhadas e o início do trecho, sem usar as músicas do diário normal no mesmo dia.
+
+**Atualização automática:** a action `.github/workflows/refresh-content.yml` roda toda segunda às 03:00 (horário de Brasília) e também à mão (`workflow_dispatch`). Faz `pool:build`, `pool:guard` e `schedule:build` e commita o resultado na `main` (a Vercel publica). O runner fica fora do Brasil, onde o Deezer esconde a prévia das faixas só do Brasil: por isso o `pool:guard` devolve a versão commitada de qualquer pool que perdeu mais de 10% das músicas. Se o `pool:build` falhar, as pools commitadas são mantidas e a agenda é estendida mesmo assim.
 
 ## Arquitetura e anti-trapaça
 
