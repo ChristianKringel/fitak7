@@ -1,0 +1,73 @@
+name: Refresh pools and schedules
+
+# Weekly: rebuilds the song pools from Deezer and extends the daily and
+# hardcore schedules, then commits the result to main (Vercel deploys it).
+# The schedules cover 60 days, so a weekly run keeps at least ~53 days ahead.
+on:
+  schedule:
+    # Mondays 06:00 UTC (03:00 America/Sao_Paulo).
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      rebuild_pools:
+        description: "Rebuild the pools from Deezer (off: only extend the schedules)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-content
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build pools
+        if: github.event_name == 'schedule' || inputs.rebuild_pools
+        # A failed rebuild (Deezer down, quota) must not block the schedules:
+        # the committed pools are restored and the schedules still extend.
+        continue-on-error: true
+        id: pools
+        run: pnpm pool:build
+
+      - name: Restore pools after a failed build
+        if: steps.pools.outcome == 'failure'
+        run: git checkout -- data/generated/pools data/generated/song-years.json
+
+      - name: Guard against shrunken pools
+        # Runners are outside Brazil, where Deezer hides the preview of
+        # Brazil-only tracks: a pool that lost too many songs is restored.
+        if: steps.pools.outcome == 'success'
+        run: pnpm pool:guard
+
+      - name: Build schedules
+        run: pnpm schedule:build
+
+      - name: Commit and push
+        run: |
+          git add data/generated
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(data): refresh pools and schedules"
+          git push origin HEAD:main
