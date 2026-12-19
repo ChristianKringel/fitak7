@@ -13,6 +13,7 @@
     "catalog:resolve": "tsx --conditions=react-server scripts/catalog-resolve.ts",
     "pool:build": "tsx --conditions=react-server scripts/build-pool.ts",
     "schedule:build": "tsx --conditions=react-server scripts/build-schedule.ts",
+    "pool:guard": "tsx --conditions=react-server scripts/guard-pools.ts",
     "env:setup": "tsx scripts/setup-env.ts"
   },
   "dependencies": {
