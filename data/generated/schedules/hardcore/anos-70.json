@@ -17905,6 +17905,441 @@
           "clipStart": 9
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "secos-e-molhados--fala",
+          "trackId": 710508102,
+          "altTrackIds": [
+            3880013,
+            3882291,
+            438213362,
+            1300249382,
+            3482707371,
+            4170910972
+          ],
+          "title": "Fala",
+          "artist": "Secos & Molhados",
+          "artistOptions": [
+            "Secos & Molhados",
+            "Os Mutantes",
+            "Raul Seixas",
+            "Erasmo Carlos"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Fala",
+            "Flores Astrais",
+            "Primavera nos dentes",
+            "Sangue latino"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "roberto-carlos--como-vai-voce",
+          "trackId": 72317949,
+          "altTrackIds": [
+            103468240
+          ],
+          "title": "Como Vai Você",
+          "artist": "Roberto Carlos",
+          "artistOptions": [
+            "Roberto Carlos",
+            "Peninha",
+            "Sidney Magal",
+            "Evaldo Braga"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Eu Te Darei o Céu",
+            "Cama Y Mesa (Cama e mesa)",
+            "Jesús Cristo",
+            "Como Vai Você"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        },
+        {
+          "songId": "martinho-da-vila--pelo-telefone",
+          "trackId": 13539966,
+          "altTrackIds": [
+            15413019,
+            63697729,
+            71231828,
+            72307615,
+            75105062,
+            103931280,
+            3082526821
+          ],
+          "title": "Pelo Telefone",
+          "artist": "Martinho da Vila",
+          "artistOptions": [
+            "Beth Carvalho",
+            "Cartola",
+            "Martinho da Vila",
+            "Originais do Samba"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Pelo Telefone",
+            "Canta Canta, Minha Gente",
+            "Aquarela Brasileira",
+            "Casa de Bamba"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        },
+        {
+          "songId": "paulinho-da-viola--coracao-leviano",
+          "trackId": 3312669,
+          "altTrackIds": [
+            3312108,
+            3312712,
+            3312851,
+            15453645,
+            15777323,
+            1116010082,
+            3177541441
+          ],
+          "title": "Coração Leviano",
+          "artist": "Paulinho da Viola",
+          "artistOptions": [
+            "Benito di Paula",
+            "Roberto Ribeiro",
+            "Paulinho da Viola",
+            "Originais do Samba"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Foi Um Rio Que Passou Em Minha Vida",
+            "Timoneiro",
+            "Coração Leviano",
+            "No Pagode Do Vavá"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 8
+        },
+        {
+          "songId": "beth-carvalho--o-mundo-e-um-moinho",
+          "trackId": 15403420,
+          "altTrackIds": [
+            13534663,
+            550329802
+          ],
+          "title": "O Mundo é um Moinho",
+          "artist": "Beth Carvalho",
+          "artistOptions": [
+            "Cartola",
+            "Originais do Samba",
+            "Beth Carvalho",
+            "Roberto Ribeiro"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Ainda E Tempo Pra Ser Feliz",
+            "O Mundo é um Moinho",
+            "O Show Tem Que Continuar",
+            "Samba De Arerê"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 9
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "gonzaguinha--comportamento-geral",
+          "trackId": 3476530,
+          "altTrackIds": [
+            3476568,
+            3476645,
+            3476672,
+            3542945,
+            3543610,
+            112660676,
+            1590370082,
+            3591526252
+          ],
+          "title": "Comportamento Geral",
+          "artist": "Gonzaguinha",
+          "artistOptions": [
+            "Gal Costa",
+            "Gonzaguinha",
+            "Antonio Carlos Jobim",
+            "Zé Ramalho"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Comportamento Geral",
+            "A Vida Do Viajante",
+            "Eu Apenas Queria Que Você Soubesse",
+            "Lindo Lago Do Amor"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 5
+        },
+        {
+          "songId": "beth-carvalho--vou-festejar",
+          "trackId": 15818623,
+          "altTrackIds": [
+            15413178,
+            71292163,
+            71526577,
+            108417064,
+            550329582,
+            550329782,
+            552811332
+          ],
+          "title": "Vou Festejar",
+          "artist": "Beth Carvalho",
+          "artistOptions": [
+            "Martinho da Vila",
+            "Beth Carvalho",
+            "Alcione",
+            "Clara Nunes"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Se a Fila Andar",
+            "Andança",
+            "Vou Festejar",
+            "O Mundo é um Moinho"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 12
+        },
+        {
+          "songId": "djavan--fato-consumado",
+          "trackId": 11494992,
+          "altTrackIds": [
+            11124892,
+            74636763,
+            85519172,
+            1667991812,
+            4235780652
+          ],
+          "title": "Fato Consumado",
+          "artist": "Djavan",
+          "artistOptions": [
+            "Simone",
+            "Djavan",
+            "Belchior",
+            "Gilberto Gil"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Um Amor Puro",
+            "Fato Consumado",
+            "Sina",
+            "Flor de Lis"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 2
+        },
+        {
+          "songId": "martinho-da-vila--aquarela-brasileira",
+          "trackId": 15406949,
+          "altTrackIds": [
+            14566693,
+            15348971,
+            15911583,
+            42188781,
+            71590454,
+            72307630,
+            103931266,
+            141894881,
+            1861528777,
+            3082527041
+          ],
+          "title": "Aquarela Brasileira",
+          "artist": "Martinho da Vila",
+          "artistOptions": [
+            "Roberto Ribeiro",
+            "Martinho da Vila",
+            "Originais do Samba",
+            "Cartola"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Aquarela Brasileira",
+            "Ex-Amor",
+            "Canta Canta, Minha Gente",
+            "Pelo Telefone"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        },
+        {
+          "songId": "peninha--que-pena",
+          "trackId": 413740572,
+          "altTrackIds": [],
+          "title": "Que Pena",
+          "artist": "Peninha",
+          "artistOptions": [
+            "Peninha",
+            "Amado Batista",
+            "Fernando Mendes",
+            "Lindomar Castilho"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Vou ganhar você",
+            "Matemática",
+            "Tá combinado",
+            "Que Pena"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "chico-buarque--essa-moca-ta-diferente",
+          "trackId": 112643400,
+          "altTrackIds": [
+            78761187
+          ],
+          "title": "Essa Moça Tá Diferente",
+          "artist": "Chico Buarque",
+          "artistOptions": [
+            "Toquinho",
+            "Chico Buarque",
+            "Beto Guedes",
+            "Vinicius de Moraes"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Essa Moça Tá Diferente",
+            "Construção",
+            "A Banda",
+            "Apesar De Você"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "caetano-veloso--o-leaozinho",
+          "trackId": 2445752,
+          "altTrackIds": [
+            881624,
+            883494,
+            916922,
+            4678282,
+            12335459,
+            15425363,
+            26898511,
+            56421531,
+            58496321,
+            564973052,
+            623723502,
+            3369383311
+          ],
+          "title": "O Leaozinho",
+          "artist": "Caetano Veloso",
+          "artistOptions": [
+            "Sérgio Sampaio",
+            "Gilberto Gil",
+            "Ednardo",
+            "Caetano Veloso"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Samba De Verão",
+            "O Leaozinho",
+            "Reconvexo",
+            "Queixa"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 6
+        },
+        {
+          "songId": "a-cor-do-som--abri-a-porta",
+          "trackId": 16093750,
+          "altTrackIds": [
+            13318935,
+            16094445,
+            126722173,
+            126850811,
+            126850837,
+            477945122,
+            541562682,
+            541565212,
+            3220602151
+          ],
+          "title": "Abri a porta",
+          "artist": "A Cor do Som",
+          "artistOptions": [
+            "Guilherme Arantes",
+            "Os Mutantes",
+            "14 Bis",
+            "A Cor do Som"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Abri a porta",
+            "Magia tropical",
+            "Palco",
+            "Menino Deus"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "gilberto-gil--realce",
+          "trackId": 3272022931,
+          "altTrackIds": [
+            2865870422,
+            3261208151,
+            3261275941,
+            3473482971,
+            4245419241
+          ],
+          "title": "Realce",
+          "artist": "Gilberto Gil",
+          "artistOptions": [
+            "Fagner",
+            "Gilberto Gil",
+            "Caetano Veloso",
+            "Ivan Lins"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Palco",
+            "Toda Menina Baiana",
+            "Realce",
+            "Andar com fé"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 10
+        },
+        {
+          "songId": "roberto-ribeiro--amei-demais",
+          "trackId": 991404852,
+          "altTrackIds": [],
+          "title": "Amei Demais",
+          "artist": "Roberto Ribeiro",
+          "artistOptions": [
+            "Beth Carvalho",
+            "Cartola",
+            "Roberto Ribeiro",
+            "Alcione"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Amor De Verdade",
+            "Estrela De Madureira",
+            "Acreditar",
+            "Amei Demais"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        }
+      ]
     }
   }
 }

@@ -15563,6 +15563,386 @@
           "clipStart": 12
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "baitaca--a-cavalo-na-verdade",
+          "trackId": 75500288,
+          "altTrackIds": [
+            75146052
+          ],
+          "title": "A Cavalo na Verdade",
+          "artist": "Baitaca",
+          "artistOptions": [
+            "Chiquito e Bordoneio",
+            "Walther Morais",
+            "Baitaca",
+            "Gaúcho da Fronteira"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "A Cavalo na Verdade",
+            "DA TEMPLA ANTIGA",
+            "NEGO BOM NÃO SE MISTURA",
+            "Secretário de Obra"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 15
+        },
+        {
+          "songId": "os-serranos--batendo-agua",
+          "trackId": 588232652,
+          "altTrackIds": [],
+          "title": "BATENDO ÁGUA",
+          "artist": "Os Serranos",
+          "artistOptions": [
+            "Joca Martins",
+            "Os Mirins",
+            "Os Serranos",
+            "Os Monarcas"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "DO FUNDO DA GROTA",
+            "BATENDO ÁGUA",
+            "Nossa Vanera",
+            "Vou Pra Santa Catarina"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "neto-fagundes--chamamecero",
+          "trackId": 388853521,
+          "altTrackIds": [],
+          "title": "CHAMAMECERO",
+          "artist": "Neto Fagundes",
+          "artistOptions": [
+            "Joca Martins",
+            "Mano Lima",
+            "Neto Fagundes",
+            "Tchê Guri"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "BEIRA DE RIO",
+            "O SUL POR VIDA",
+            "DE POUCA PROSA",
+            "CHAMAMECERO"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        },
+        {
+          "songId": "walther-morais--domando-a-cordeona",
+          "trackId": 414484472,
+          "altTrackIds": [
+            422538572
+          ],
+          "title": "Domando a Cordeona",
+          "artist": "Walther Morais",
+          "artistOptions": [
+            "Os 4 Gaudérios",
+            "Walther Morais",
+            "Grupo Rodeio",
+            "Renato Borghetti"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Criado Em Galpão",
+            "Domando a Cordeona",
+            "Tordilho Negro",
+            "Dia de Chuva"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 6
+        },
+        {
+          "songId": "chiquito-e-bordoneio--garrando-sentimento",
+          "trackId": 2915609201,
+          "altTrackIds": [],
+          "title": "Garrando Sentimento",
+          "artist": "Chiquito e Bordoneio",
+          "artistOptions": [
+            "Renato Borghetti",
+            "João Luiz Corrêa",
+            "Chiquito e Bordoneio",
+            "Os Fagundes"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Final de Tarde",
+            "Tudo Vem do Campo",
+            "Garrando Sentimento",
+            "Quem Sabe Amanhã"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "joao-luiz-correa--velha-morada",
+          "trackId": 145387092,
+          "altTrackIds": [
+            3234194401,
+            3294639271,
+            3450443511,
+            4172942082
+          ],
+          "title": "VELHA MORADA",
+          "artist": "João Luiz Corrêa",
+          "artistOptions": [
+            "César Oliveira e Rogério Melo",
+            "Grupo Portal Gaúcho",
+            "João Luiz Corrêa",
+            "Os 4 Gaudérios"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Quando Tapeia o Chapelão",
+            "Um Bagual Corcoveador",
+            "O Pau Que Dá Cavaco",
+            "VELHA MORADA"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 2
+        },
+        {
+          "songId": "teixeirinha--coracao-de-luto",
+          "trackId": 12334649,
+          "altTrackIds": [
+            9054688,
+            14644749,
+            14655957
+          ],
+          "title": "Coração de luto",
+          "artist": "Teixeirinha",
+          "artistOptions": [
+            "Teixeirinha",
+            "Renato Borghetti",
+            "Neto Fagundes",
+            "Oswaldir e Carlos Magrão"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Coração de luto",
+            "Cortando Estradão",
+            "Querência Amada",
+            "A gaita velha do seu Ary"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        },
+        {
+          "songId": "joca-martins--ceu-sol-sul-terra-e-cor",
+          "trackId": 67097286,
+          "altTrackIds": [
+            589342032,
+            2734771471,
+            2790607422,
+            3168512811,
+            3237794501,
+            3450317551,
+            4071802891
+          ],
+          "title": "CÉU, SOL, SUL, TERRA E COR",
+          "artist": "Joca Martins",
+          "artistOptions": [
+            "Cristiano Quevedo",
+            "Joca Martins",
+            "Os Fagundes",
+            "Oswaldir e Carlos Magrão"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "PIAZITO CARRETEIRO",
+            "PILCHAS",
+            "ÚLTIMA LEMBRANÇA",
+            "CÉU, SOL, SUL, TERRA E COR"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 2
+        },
+        {
+          "songId": "gaucho-da-fronteira--herdeiro-da-pampa-pobre",
+          "trackId": 3444300961,
+          "altTrackIds": [
+            725959092,
+            732965562
+          ],
+          "title": "Herdeiro da pampa pobre",
+          "artist": "Gaúcho da Fronteira",
+          "artistOptions": [
+            "Gaúcho da Fronteira",
+            "Os Fagundes",
+            "Tchê Barbaridade",
+            "Os Serranos"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Querência Amada",
+            "Herdeiro da pampa pobre",
+            "Ala Pucha Tchê",
+            "Churrasco na Brasa"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        },
+        {
+          "songId": "mano-lima--zaino-aporreado",
+          "trackId": 428817022,
+          "altTrackIds": [],
+          "title": "Zaino Aporreado",
+          "artist": "Mano Lima",
+          "artistOptions": [
+            "Sandro Coelho",
+            "Tchê Garotos",
+            "Os Mirins",
+            "Mano Lima"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Mal Parido",
+            "Rubens Colombo Lima",
+            "Maneando Porco",
+            "Zaino Aporreado"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "grupo-minuano--armada-da-paixao",
+          "trackId": 4076992321,
+          "altTrackIds": [
+            628129272
+          ],
+          "title": "Armada da Paixão",
+          "artist": "Grupo Minuano",
+          "artistOptions": [
+            "Grupo Minuano",
+            "Tchê Barbaridade",
+            "Porca Véia",
+            "João Luiz Corrêa"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Armada da Paixão",
+            "O Casamento da Doralícia",
+            "BOTA DE A PÁ",
+            "Milonga Abaixo de Mau Tempo"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "luiz-marenco--final-de-seca",
+          "trackId": 572324582,
+          "altTrackIds": [
+            65215461,
+            482309802,
+            3238284291,
+            3296323251,
+            3450344321,
+            4071861021
+          ],
+          "title": "Final de Seca",
+          "artist": "Luiz Marenco",
+          "artistOptions": [
+            "Garotos de Ouro",
+            "Luiz Marenco",
+            "Os Fagundes",
+            "Sandro Coelho"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "UM VISTAÇO NA TROPA",
+            "DOBRANDO OS PELEGOS",
+            "Final de Seca",
+            "CANTADOR DE CAMPANHA"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "teixeirinha--amor-de-gaucho",
+          "trackId": 14644755,
+          "altTrackIds": [
+            9054690,
+            85191578
+          ],
+          "title": "Amor de gaúcho",
+          "artist": "Teixeirinha",
+          "artistOptions": [
+            "Gaúcho da Fronteira",
+            "Tchê Garotos",
+            "Walther Morais",
+            "Teixeirinha"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Valsas Das Flores",
+            "Gaúcho amigo",
+            "Amor de gaúcho",
+            "Querência Amada"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 5
+        },
+        {
+          "songId": "oswaldir-e-carlos-magrao--castelhana",
+          "trackId": 144849356,
+          "altTrackIds": [],
+          "title": "CASTELHANA",
+          "artist": "Oswaldir e Carlos Magrão",
+          "artistOptions": [
+            "Grupo Carqueja",
+            "Oswaldir e Carlos Magrão",
+            "Os Mirins",
+            "Tchê Barbaridade"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "TERTÚLIA",
+            "CASTELHANA",
+            "Mocinho Aventureiro",
+            "É Disso Que o Velho Gosta"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 13
+        },
+        {
+          "songId": "tche-garotos--cachorro-perigoso",
+          "trackId": 17525632,
+          "altTrackIds": [
+            81753858
+          ],
+          "title": "Cachorro Perigoso",
+          "artist": "Tchê Garotos",
+          "artistOptions": [
+            "Chiquito e Bordoneio",
+            "Tchê Garotos",
+            "Os 4 Gaudérios",
+            "Tchê Barbaridade"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Menininha",
+            "É Lá Que Mora Ela",
+            "Cachorro Perigoso",
+            "Vamos Fazer Festa"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 5
+        }
+      ]
     }
   }
 }

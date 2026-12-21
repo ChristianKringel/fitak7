@@ -17657,6 +17657,439 @@
           "answerIndex": 2
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "os-atuais--barco-do-amor",
+          "trackId": 2457687865,
+          "altTrackIds": [
+            2357992335,
+            2457916515,
+            3226072511,
+            3227974251,
+            3886716051,
+            3886716201,
+            4266757882
+          ],
+          "title": "Barco Do Amor",
+          "artist": "Os Atuais",
+          "options": [
+            {
+              "title": "Destino",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Fora de Controle",
+              "artist": "Sétimo Sentido"
+            },
+            {
+              "title": "Atende o Celular",
+              "artist": "Flor da Serra"
+            },
+            {
+              "title": "Barco Do Amor",
+              "artist": "Os Atuais"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "corpo-e-alma--para-nao-fala",
+          "trackId": 1027417232,
+          "altTrackIds": [
+            1367868452,
+            2339415655
+          ],
+          "title": "Pára Não Fala",
+          "artist": "Corpo e Alma",
+          "options": [
+            {
+              "title": "Casa da Vovó",
+              "artist": "Banda Modelo"
+            },
+            {
+              "title": "Pára Não Fala",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "Força do Amor",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Quebrei a Cara",
+              "artist": "Musical San Francisco"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "musical-san-francisco--tapa-na-cara",
+          "trackId": 121471806,
+          "altTrackIds": [
+            3593503402,
+            3594493312
+          ],
+          "title": "Tapa na Cara",
+          "artist": "Musical San Francisco",
+          "options": [
+            {
+              "title": "NÃO PARA, NÃO",
+              "artist": "Musical Festerê"
+            },
+            {
+              "title": "Tapa na Cara",
+              "artist": "Musical San Francisco"
+            },
+            {
+              "title": "Dói",
+              "artist": "G10"
+            },
+            {
+              "title": "SE EU BEBO É POR ELA",
+              "artist": "Musical Festerê"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "brilha-som--sabor-morango",
+          "trackId": 4091842691,
+          "altTrackIds": [
+            3921074211
+          ],
+          "title": "Sabor Morango",
+          "artist": "Brilha Som",
+          "options": [
+            {
+              "title": "Por Te Amar Demais",
+              "artist": "Destaque Nacional"
+            },
+            {
+              "title": "Tapa na Cara",
+              "artist": "Musical San Francisco"
+            },
+            {
+              "title": "Sabor Morango",
+              "artist": "Brilha Som"
+            },
+            {
+              "title": "Parceiros no Amor",
+              "artist": "Sul Brass"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "nave-som--uma-dose-pra-lembrar",
+          "trackId": 3993040101,
+          "altTrackIds": [],
+          "title": "Uma Dose Pra Lembrar",
+          "artist": "Nave Som",
+          "options": [
+            {
+              "title": "Calamidade Emocional",
+              "artist": "Destaque Nacional"
+            },
+            {
+              "title": "Rosto Desmaquiado",
+              "artist": "Os Atuais"
+            },
+            {
+              "title": "Sofre Aí Mas Não Me Liga",
+              "artist": "Nave Som"
+            },
+            {
+              "title": "Uma Dose Pra Lembrar",
+              "artist": "Nave Som"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "os-atuais--pra-dizer",
+          "trackId": 2089608077,
+          "altTrackIds": [
+            4266819062
+          ],
+          "title": "Pra Dizer",
+          "artist": "Os Atuais",
+          "options": [
+            {
+              "title": "Você e Mais Ninguém",
+              "artist": "G10"
+            },
+            {
+              "title": "Feito de Aço - 30 Anos",
+              "artist": "Champion"
+            },
+            {
+              "title": "Pra Dizer",
+              "artist": "Os Atuais"
+            },
+            {
+              "title": "Algo Me Diz",
+              "artist": "San Marino"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "industria-musical--o-barbeiro",
+          "trackId": 2893619661,
+          "altTrackIds": [],
+          "title": "O Barbeiro",
+          "artist": "Indústria Musical",
+          "options": [
+            {
+              "title": "Amor Dividido",
+              "artist": "Rota Luminosa"
+            },
+            {
+              "title": "Mulher Transgênica",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Amor Verdadeiro",
+              "artist": "Rota Luminosa"
+            },
+            {
+              "title": "O Barbeiro",
+              "artist": "Indústria Musical"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "corpo-e-alma--pra-nao-pensar-em-voce-classe-a",
+          "trackId": 2866117412,
+          "altTrackIds": [],
+          "title": "Pra Não Pensar em Você - Classe A",
+          "artist": "Corpo e Alma",
+          "options": [
+            {
+              "title": "Pra Não Pensar em Você - Classe A",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "Por Muitas Razões Eu Te Quero",
+              "artist": "Wilceu Pause"
+            },
+            {
+              "title": "Volta Pra Mim",
+              "artist": "Indústria Musical"
+            },
+            {
+              "title": "É Mais Que Uma Mulher",
+              "artist": "Corpo e Alma"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "nave-som--sofre-ai-mas-nao-me-liga",
+          "trackId": 3992975291,
+          "altTrackIds": [],
+          "title": "Sofre Aí Mas Não Me Liga",
+          "artist": "Nave Som",
+          "options": [
+            {
+              "title": "Sofre Aí Mas Não Me Liga",
+              "artist": "Nave Som"
+            },
+            {
+              "title": "Cuidado Que Eu Te Supero",
+              "artist": "Indústria Musical"
+            },
+            {
+              "title": "Foto 3x4",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Tome um Copo de Cerveja",
+              "artist": "San Marino"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "terceira-dimensao--sereia",
+          "trackId": 422276272,
+          "altTrackIds": [],
+          "title": "Sereia",
+          "artist": "Terceira Dimensão",
+          "options": [
+            {
+              "title": "Calamidade Emocional",
+              "artist": "Destaque Nacional"
+            },
+            {
+              "title": "Sereia",
+              "artist": "Terceira Dimensão"
+            },
+            {
+              "title": "Se Essa Boca Fosse Minha",
+              "artist": "Rainha Musical"
+            },
+            {
+              "title": "A Procura da Felicidade",
+              "artist": "Musical JM"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "os-atuais--rosto-desmaquiado",
+          "trackId": 430320672,
+          "altTrackIds": [
+            449132632,
+            479288212,
+            2457687875,
+            2482031821,
+            3226072421,
+            3227974351,
+            3886715891,
+            3886716061
+          ],
+          "title": "Rosto Desmaquiado",
+          "artist": "Os Atuais",
+          "options": [
+            {
+              "title": "Rosto Desmaquiado",
+              "artist": "Os Atuais"
+            },
+            {
+              "title": "Pássaro Livre",
+              "artist": "Os Atuais"
+            },
+            {
+              "title": "Melhor Ficar Sozinho",
+              "artist": "Destaque Nacional"
+            },
+            {
+              "title": "Dois Amigos",
+              "artist": "Champion"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "champion--endereco-errado",
+          "trackId": 1988788677,
+          "altTrackIds": [
+            2240281317
+          ],
+          "title": "Endereço Errado",
+          "artist": "Champion",
+          "options": [
+            {
+              "title": "Fora de Controle",
+              "artist": "Sétimo Sentido"
+            },
+            {
+              "title": "Deixe o Amor nos Levar",
+              "artist": "Brilha Som"
+            },
+            {
+              "title": "Sabor Morango",
+              "artist": "Brilha Som"
+            },
+            {
+              "title": "Endereço Errado",
+              "artist": "Champion"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "banda-modelo--se-eu-nao-tivesse-bloqueado",
+          "trackId": 3972938221,
+          "altTrackIds": [],
+          "title": "Se Eu Não Tivesse Bloqueado",
+          "artist": "Banda Modelo",
+          "options": [
+            {
+              "title": "Se Eu Não Tivesse Bloqueado",
+              "artist": "Banda Modelo"
+            },
+            {
+              "title": "Motorista da Rodada",
+              "artist": "Sul Brass"
+            },
+            {
+              "title": "Indecisão",
+              "artist": "Banda Modelo"
+            },
+            {
+              "title": "Separação",
+              "artist": "Pérola Negra"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "rainha-musical--e-fogo",
+          "trackId": 3890323231,
+          "altTrackIds": [],
+          "title": "É Fogo",
+          "artist": "Rainha Musical",
+          "options": [
+            {
+              "title": "É Fogo",
+              "artist": "Rainha Musical"
+            },
+            {
+              "title": "Haja Pinga e Bateria",
+              "artist": "Destaque Nacional"
+            },
+            {
+              "title": "CHOREI DE SAUDADE",
+              "artist": "Musical San Francisco"
+            },
+            {
+              "title": "Forçando a Barra",
+              "artist": "Porto do Som"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "san-marino--pintou-uma-paixao",
+          "trackId": 430320522,
+          "altTrackIds": [
+            474392342
+          ],
+          "title": "Pintou uma Paixão",
+          "artist": "San Marino",
+          "options": [
+            {
+              "title": "Foto 3x4",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Pintou uma Paixão",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Cartas de Amor",
+              "artist": "Sul Brass"
+            },
+            {
+              "title": "Tatuador",
+              "artist": "Rainha Musical"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
     }
   }
 }

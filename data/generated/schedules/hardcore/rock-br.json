@@ -17053,6 +17053,414 @@
           "clipStart": 12
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "capital-inicial--depois-da-meia-noite",
+          "trackId": 6305040,
+          "altTrackIds": [
+            6891385,
+            6891632,
+            46148691,
+            71630130,
+            1877635957,
+            1990887717,
+            2421159345,
+            2853428042,
+            2862511402
+          ],
+          "title": "Depois da Meia Noite",
+          "artist": "Capital Inicial",
+          "artistOptions": [
+            "Secos & Molhados",
+            "Capital Inicial",
+            "Kid Abelha",
+            "RPM"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Depois da Meia Noite",
+            "Não Olhe pra Trás",
+            "Eu Vou Estar",
+            "Natasha"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 8
+        },
+        {
+          "songId": "nenhum-de-nos--o-astronauta-de-marmore",
+          "trackId": 1509997902,
+          "altTrackIds": [
+            678054022,
+            1509945802,
+            2572100962
+          ],
+          "title": "O Astronauta de Mármore",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Nação Zumbi",
+            "Nenhum de Nós",
+            "Mamonas Assassinas",
+            "CPM 22"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Um Girassol Da Cor Do Seu Cabelo",
+            "O Astronauta de Mármore",
+            "Amanhã ou Depois",
+            "Sobre o Tempo"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 7
+        },
+        {
+          "songId": "charlie-brown-jr--zoio-de-lula",
+          "trackId": 419953132,
+          "altTrackIds": [
+            659932622,
+            709616412,
+            971479872,
+            1321030052,
+            1422461802,
+            1440114802,
+            2020164707,
+            2020190327,
+            2431798595,
+            2732815601,
+            2864259802,
+            2864260162,
+            2992537951,
+            3105272111
+          ],
+          "title": "Zóio De Lula",
+          "artist": "Charlie Brown Jr.",
+          "artistOptions": [
+            "Legião Urbana",
+            "Charlie Brown Jr.",
+            "Capital Inicial",
+            "Ira!"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Hoje Sou Eu Que Não Mais Te Quero",
+            "Zóio De Lula",
+            "Me Encontra",
+            "Céu Azul"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 4
+        },
+        {
+          "songId": "matanza--pe-na-porta-soco-na-cara",
+          "trackId": 96219824,
+          "altTrackIds": [
+            96166262,
+            99559014
+          ],
+          "title": "Pé Na Porta, Soco Na Cara",
+          "artist": "Matanza",
+          "artistOptions": [
+            "Barão Vermelho",
+            "CPM 22",
+            "Matanza",
+            "Capital Inicial"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Ela Roubou Meu Caminhão",
+            "Clube Dos Canalhas",
+            "Eu Não Gosto de Ninguém",
+            "Pé Na Porta, Soco Na Cara"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        },
+        {
+          "songId": "legiao-urbana--sera",
+          "trackId": 3530207,
+          "altTrackIds": [
+            3530731,
+            3531581,
+            121126282,
+            121126320,
+            423088122
+          ],
+          "title": "Será",
+          "artist": "Legião Urbana",
+          "artistOptions": [
+            "RPM",
+            "Skank",
+            "Charlie Brown Jr.",
+            "Legião Urbana"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Que Pais É Este",
+            "Índios",
+            "Eduardo E Mônica",
+            "Será"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "skank--vou-deixar",
+          "trackId": 14896725,
+          "altTrackIds": [
+            7246257,
+            46211441,
+            63135950,
+            71292929,
+            2063267357
+          ],
+          "title": "Vou Deixar",
+          "artist": "Skank",
+          "artistOptions": [
+            "Raimundos",
+            "Ira!",
+            "Skank",
+            "Charlie Brown Jr."
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Vou Deixar",
+            "Acima do Sol",
+            "Ainda Gosto Dela",
+            "Sutilmente"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "engenheiros-do-hawaii--dom-quixote",
+          "trackId": 685828432,
+          "altTrackIds": [],
+          "title": "Dom Quixote",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Mamonas Assassinas",
+            "O Rappa",
+            "Titãs",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Infinita Highway",
+            "Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones",
+            "Dom Quixote",
+            "O Papa é Pop"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 15
+        },
+        {
+          "songId": "titas--o-mundo-e-bao-sebastiao",
+          "trackId": 13305100,
+          "altTrackIds": [],
+          "title": "O Mundo é Bão, Sebastião",
+          "artist": "Titãs",
+          "artistOptions": [
+            "Capital Inicial",
+            "Rita Lee",
+            "Novos Baianos",
+            "Titãs"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Marvin",
+            "O Mundo é Bão, Sebastião",
+            "Homem primata",
+            "Enquanto Houver Sol"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "rita-lee--minha-vida",
+          "trackId": 95948402,
+          "altTrackIds": [
+            3059129061
+          ],
+          "title": "Minha Vida",
+          "artist": "Rita Lee",
+          "artistOptions": [
+            "Mamonas Assassinas",
+            "Rita Lee",
+            "Os Mutantes",
+            "CPM 22"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Amor E Sexo",
+            "Ovelha Negra",
+            "Minha Vida",
+            "Mania De Você"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "nacao-zumbi--hoje-amanha-e-depois",
+          "trackId": 144430692,
+          "altTrackIds": [
+            1418852462
+          ],
+          "title": "Hoje, Amanhã e Depois",
+          "artist": "Nação Zumbi",
+          "artistOptions": [
+            "O Rappa",
+            "Los Hermanos",
+            "Nação Zumbi",
+            "Raimundos"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "A Melhor Hora da Praia",
+            "Hoje, Amanhã e Depois",
+            "Bossa Nostra",
+            "Sexual Healing"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "engenheiros-do-hawaii--era-um-garoto-que-como-eu-amava-os-beatles-e-os-rollings-stones-c-era-un-ragazzo-che-come-me-amava-i-beatles-e-i-rolling-stones",
+          "trackId": 685828652,
+          "altTrackIds": [],
+          "title": "Era Um Garoto Que Como Eu Amava Os Beatles E Os Rollings Stones (C'Era Un Ragazzo Che Come Me Amava I Beatles E I Rolling Stones)",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Raimundos",
+            "O Rappa",
+            "Nação Zumbi",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Dom Quixote",
+            "Somos Quem Podemos Ser",
+            "3 X 4",
+            "Era Um Garoto Que Como Eu Amava Os Beatles E Os Rollings Stones (C'Era Un Ragazzo Che Come Me Amava I Beatles E I Rolling Stones)"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 7
+        },
+        {
+          "songId": "nacao-zumbi--bossa-nostra",
+          "trackId": 96219480,
+          "altTrackIds": [
+            95953780,
+            1418852472
+          ],
+          "title": "Bossa Nostra",
+          "artist": "Nação Zumbi",
+          "artistOptions": [
+            "Titãs",
+            "Rita Lee",
+            "Nação Zumbi",
+            "O Rappa"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Hoje, Amanhã e Depois",
+            "Um Sonho",
+            "Bossa Nostra",
+            "Blunt Of Judah"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 6
+        },
+        {
+          "songId": "nenhum-de-nos--das-coisas-que-eu-entendo",
+          "trackId": 16988529,
+          "altTrackIds": [
+            142336479,
+            433201402,
+            1032625472
+          ],
+          "title": "Das Coisas Que Eu Entendo",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Nenhum de Nós",
+            "Ira!",
+            "Nação Zumbi",
+            "Los Hermanos"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Das Coisas Que Eu Entendo",
+            "Vou Deixar Que Você Se Vá",
+            "Você Vai Lembrar De Mim",
+            "Amanhã ou Depois"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 4
+        },
+        {
+          "songId": "os-paralamas-do-sucesso--caleidoscopio",
+          "trackId": 2371667505,
+          "altTrackIds": [
+            3317580,
+            421182892,
+            423567172,
+            696953092,
+            1544062032,
+            2439276805,
+            3419859311
+          ],
+          "title": "Caleidoscópio",
+          "artist": "Os Paralamas do Sucesso",
+          "artistOptions": [
+            "Nenhum de Nós",
+            "Os Paralamas do Sucesso",
+            "Ira!",
+            "Pitty"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Marvin",
+            "Vital E Sua Moto",
+            "Aonde Quer Que Eu Vá",
+            "Caleidoscópio"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        },
+        {
+          "songId": "o-rappa--hey-joe",
+          "trackId": 67320516,
+          "altTrackIds": [
+            800261,
+            63420115
+          ],
+          "title": "Hey Joe",
+          "artist": "O Rappa",
+          "artistOptions": [
+            "Roupa Nova",
+            "Pitty",
+            "O Rappa",
+            "Titãs"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Me deixa",
+            "Hey Joe",
+            "O que sobrou do céu",
+            "Anjos (Pra quem tem fé)"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 12
+        }
+      ]
     }
   }
 }

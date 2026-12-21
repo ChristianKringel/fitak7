@@ -18812,6 +18812,467 @@
           "answerIndex": 0
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "israel-novaes--ninguem-vai-sonhar",
+          "trackId": 2886662662,
+          "altTrackIds": [],
+          "title": "Ninguém Vai Sonhar",
+          "artist": "Israel Novaes",
+          "options": [
+            {
+              "title": "Plaque de 100",
+              "artist": "MC Guimê"
+            },
+            {
+              "title": "Te Esperando",
+              "artist": "Luan Santana"
+            },
+            {
+              "title": "Vem Ni Mim Dodge Ram",
+              "artist": "Israel Novaes"
+            },
+            {
+              "title": "Ninguém Vai Sonhar",
+              "artist": "Israel Novaes"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "vitor-kley--morena",
+          "trackId": 1522328652,
+          "altTrackIds": [
+            1522301052,
+            1522309602,
+            1522309902,
+            1522310182,
+            1522328772,
+            1522342132,
+            2456263325,
+            2503575051
+          ],
+          "title": "Morena",
+          "artist": "Vitor Kley",
+          "options": [
+            {
+              "title": "Fazer Falta",
+              "artist": "MC Livinho"
+            },
+            {
+              "title": "Tudo de Bom",
+              "artist": "MC Livinho"
+            },
+            {
+              "title": "Morena",
+              "artist": "Vitor Kley"
+            },
+            {
+              "title": "Ar Condicionado no 15",
+              "artist": "Wesley Safadão"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "psirico--danca-do-krau",
+          "trackId": 1431761742,
+          "altTrackIds": [
+            442784232,
+            513452062,
+            528804211,
+            547221712,
+            3587741821
+          ],
+          "title": "Dança do Krau",
+          "artist": "Psirico",
+          "options": [
+            {
+              "title": "Pesadão",
+              "artist": "Iza"
+            },
+            {
+              "title": "Dança do Krau",
+              "artist": "Psirico"
+            },
+            {
+              "title": "Elas Gostam (Popa da Bunda)",
+              "artist": "Psirico"
+            },
+            {
+              "title": "Tem Café",
+              "artist": "Gaab"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "luan-santana--tudo-que-voce-quiser",
+          "trackId": 71389707,
+          "altTrackIds": [
+            4097808641
+          ],
+          "title": "Tudo Que Você Quiser",
+          "artist": "Luan Santana",
+          "options": [
+            {
+              "title": "Tudo Que Você Quiser",
+              "artist": "Luan Santana"
+            },
+            {
+              "title": "Deixa Tudo Como Tá",
+              "artist": "Thiaguinho"
+            },
+            {
+              "title": "Refém",
+              "artist": "Dilsinho"
+            },
+            {
+              "title": "Te Esperando",
+              "artist": "Luan Santana"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "bruninho-e-davi--uisminofai",
+          "trackId": 77528175,
+          "altTrackIds": [],
+          "title": "Uisminofai",
+          "artist": "Bruninho & Davi",
+          "options": [
+            {
+              "title": "Uisminofai",
+              "artist": "Bruninho & Davi"
+            },
+            {
+              "title": "Aquele 1%",
+              "artist": "Marcos & Belutti"
+            },
+            {
+              "title": "Louquinha",
+              "artist": "MC K9"
+            },
+            {
+              "title": "Me Solta",
+              "artist": "Nego do Borel"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "ludmilla--cheguei",
+          "trackId": 131980072,
+          "altTrackIds": [
+            144457296,
+            338817661,
+            338817671,
+            381573201,
+            686652002
+          ],
+          "title": "Cheguei",
+          "artist": "Ludmilla",
+          "options": [
+            {
+              "title": "Um Pôr Do Sol Na Praia",
+              "artist": "Silva"
+            },
+            {
+              "title": "Cheguei",
+              "artist": "Ludmilla"
+            },
+            {
+              "title": "Presente - A COLORS SHOW",
+              "artist": "Liniker"
+            },
+            {
+              "title": "Na Conta da Loucura",
+              "artist": "Bruno & Marrone"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "bk--quadros",
+          "trackId": 3223329421,
+          "altTrackIds": [],
+          "title": "Quadros",
+          "artist": "BK'",
+          "options": [
+            {
+              "title": "Paralisa",
+              "artist": "MC Loma e as Gêmeas Lacração"
+            },
+            {
+              "title": "Amores, Vícios e Obsessões",
+              "artist": "BK'"
+            },
+            {
+              "title": "Quadros",
+              "artist": "BK'"
+            },
+            {
+              "title": "Coisa Boa",
+              "artist": "Gloria Groove"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "matheus-e-kauan--vou-ter-que-superar",
+          "trackId": 650483992,
+          "altTrackIds": [
+            754970382,
+            974410212,
+            1046909632,
+            1046910482,
+            1046910792,
+            1046911592,
+            2976687991,
+            3136514041,
+            3296707301,
+            3371112961,
+            4224073552
+          ],
+          "title": "Vou Ter Que Superar",
+          "artist": "Matheus & Kauan",
+          "options": [
+            {
+              "title": "Deixa em Off",
+              "artist": "Turma do Pagode"
+            },
+            {
+              "title": "Quarta Cadeira",
+              "artist": "Matheus & Kauan"
+            },
+            {
+              "title": "Primeiro Ponto",
+              "artist": "Aviões do Forró"
+            },
+            {
+              "title": "Vou Ter Que Superar",
+              "artist": "Matheus & Kauan"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "israel-novaes--vem-ni-mim-dodge-ram",
+          "trackId": 4299975162,
+          "altTrackIds": [
+            3315924951
+          ],
+          "title": "Vem Ni Mim Dodge Ram",
+          "artist": "Israel Novaes",
+          "options": [
+            {
+              "title": "Trovão",
+              "artist": "Dilsinho"
+            },
+            {
+              "title": "Paralisa",
+              "artist": "MC Loma e as Gêmeas Lacração"
+            },
+            {
+              "title": "Vem Ni Mim Dodge Ram",
+              "artist": "Israel Novaes"
+            },
+            {
+              "title": "Vou Largar de Barriga",
+              "artist": "MC Carol"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "munhoz-e-mariano--camaro-amarelo",
+          "trackId": 41170821,
+          "altTrackIds": [
+            61181682,
+            2490733021,
+            2572902922
+          ],
+          "title": "Camaro Amarelo",
+          "artist": "Munhoz & Mariano",
+          "options": [
+            {
+              "title": "Presente - A COLORS SHOW",
+              "artist": "Liniker"
+            },
+            {
+              "title": "Essa Eu Fiz Pro Nosso Amor",
+              "artist": "Jão"
+            },
+            {
+              "title": "Camaro Amarelo",
+              "artist": "Munhoz & Mariano"
+            },
+            {
+              "title": "Fugidinha",
+              "artist": "Exaltasamba"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "henrique-e-diego--raspao",
+          "trackId": 144388354,
+          "altTrackIds": [
+            138129103
+          ],
+          "title": "Raspão",
+          "artist": "Henrique & Diego",
+          "options": [
+            {
+              "title": "Treme Treme",
+              "artist": "MC Loma e as Gêmeas Lacração"
+            },
+            {
+              "title": "Monstros",
+              "artist": "Supercombo"
+            },
+            {
+              "title": "Piloto Automático",
+              "artist": "Supercombo"
+            },
+            {
+              "title": "Raspão",
+              "artist": "Henrique & Diego"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "mano-walter--fingindo-maturidade",
+          "trackId": 612531542,
+          "altTrackIds": [
+            639276702
+          ],
+          "title": "Fingindo Maturidade",
+          "artist": "Mano Walter",
+          "options": [
+            {
+              "title": "Deixa",
+              "artist": "Lagum"
+            },
+            {
+              "title": "Na Ponta Ela Fica",
+              "artist": "Delano"
+            },
+            {
+              "title": "Devagarinho",
+              "artist": "Delano"
+            },
+            {
+              "title": "Fingindo Maturidade",
+              "artist": "Mano Walter"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "alok--ocean",
+          "trackId": 487381372,
+          "altTrackIds": [],
+          "title": "Ocean",
+          "artist": "Alok",
+          "options": [
+            {
+              "title": "Casa Amarela",
+              "artist": "Guilherme & Santiago"
+            },
+            {
+              "title": "Envolvidão",
+              "artist": "Rael"
+            },
+            {
+              "title": "Hear Me Now",
+              "artist": "Alok"
+            },
+            {
+              "title": "Ocean",
+              "artist": "Alok"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "sorriso-maroto--ruinas",
+          "trackId": 651014802,
+          "altTrackIds": [
+            633922442,
+            3052330851,
+            3057841611,
+            3057843201,
+            3057843721,
+            3258690331,
+            3482839481,
+            4166842812
+          ],
+          "title": "Ruínas",
+          "artist": "Sorriso Maroto",
+          "options": [
+            {
+              "title": "Ruínas",
+              "artist": "Sorriso Maroto"
+            },
+            {
+              "title": "Lepo Lepo",
+              "artist": "Psirico"
+            },
+            {
+              "title": "Hoje",
+              "artist": "Ludmilla"
+            },
+            {
+              "title": "Dança do Krau",
+              "artist": "Psirico"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "cristiano-araujo--caso-indefinido",
+          "trackId": 70835779,
+          "altTrackIds": [
+            68840971,
+            89128923,
+            1214854372,
+            3440303931
+          ],
+          "title": "Caso Indefinido",
+          "artist": "Cristiano Araújo",
+          "options": [
+            {
+              "title": "Madri",
+              "artist": "Fernando & Sorocaba"
+            },
+            {
+              "title": "Cuida Bem Dela",
+              "artist": "Henrique & Juliano"
+            },
+            {
+              "title": "Pra você acreditar",
+              "artist": "Ferrugem"
+            },
+            {
+              "title": "Caso Indefinido",
+              "artist": "Cristiano Araújo"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
     }
   }
 }

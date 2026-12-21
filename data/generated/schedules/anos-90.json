@@ -19902,6 +19902,504 @@
           "answerIndex": 2
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "e-o-tchan--ralando-o-tchan-danca-do-ventre",
+          "trackId": 518490672,
+          "altTrackIds": [
+            518483062,
+            529383681,
+            1693006507,
+            1693008767
+          ],
+          "title": "Ralando O Tchan (Dança Do Ventre)",
+          "artist": "É o Tchan",
+          "options": [
+            {
+              "title": "Desafio",
+              "artist": "Harmonia do Samba"
+            },
+            {
+              "title": "Diga Que Valeu",
+              "artist": "Chiclete com Banana"
+            },
+            {
+              "title": "Ralando O Tchan (Dança Do Ventre)",
+              "artist": "É o Tchan"
+            },
+            {
+              "title": "Vem Neném",
+              "artist": "Harmonia do Samba"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "chico-cesar--a-primeira-vista",
+          "trackId": 1739664,
+          "altTrackIds": [
+            12514688,
+            40519591,
+            63990349,
+            87336629,
+            111257188,
+            1392714212,
+            3262561551
+          ],
+          "title": "À Primeira Vista",
+          "artist": "Chico César",
+          "options": [
+            {
+              "title": "Nada a Declarar",
+              "artist": "Ultraje a Rigor"
+            },
+            {
+              "title": "Muleca",
+              "artist": "Rick & Renner"
+            },
+            {
+              "title": "Só Voce",
+              "artist": "Latino"
+            },
+            {
+              "title": "À Primeira Vista",
+              "artist": "Chico César"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "planet-hemp--queimando-tudo",
+          "trackId": 144735158,
+          "altTrackIds": [
+            137275240,
+            3062572601,
+            3065868291
+          ],
+          "title": "Queimando Tudo",
+          "artist": "Planet Hemp",
+          "options": [
+            {
+              "title": "Supra Sumo Do Amor",
+              "artist": "Pique Novo"
+            },
+            {
+              "title": "Queimando Tudo",
+              "artist": "Planet Hemp"
+            },
+            {
+              "title": "Dig Dig Dig (Hempa)",
+              "artist": "Planet Hemp"
+            },
+            {
+              "title": "Se Melhorar Estraga",
+              "artist": "Karametade"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "titas--domingo",
+          "trackId": 36358821,
+          "altTrackIds": [
+            36362921,
+            60793315,
+            126723411
+          ],
+          "title": "Domingo",
+          "artist": "Titãs",
+          "options": [
+            {
+              "title": "Domingo",
+              "artist": "Titãs"
+            },
+            {
+              "title": "Margarida Perfumada",
+              "artist": "Timbalada"
+            },
+            {
+              "title": "Dançando Calypso",
+              "artist": "Banda Calypso"
+            },
+            {
+              "title": "Toneladas De Desejo",
+              "artist": "Timbalada"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "soweto--dere",
+          "trackId": 3265779,
+          "altTrackIds": [
+            3265122,
+            383888031,
+            548257272
+          ],
+          "title": "Derê",
+          "artist": "Soweto",
+          "options": [
+            {
+              "title": "Só Você",
+              "artist": "Fábio Jr."
+            },
+            {
+              "title": "Pareço um Menino",
+              "artist": "Fábio Jr."
+            },
+            {
+              "title": "Fera Ferida",
+              "artist": "Maria Bethânia"
+            },
+            {
+              "title": "Derê",
+              "artist": "Soweto"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "chitaozinho-e-xororo--alo",
+          "trackId": 7456218,
+          "altTrackIds": [
+            4685837,
+            102521220,
+            135869716,
+            141338797,
+            426043602,
+            437772072,
+            826866302,
+            2256519057
+          ],
+          "title": "Alô",
+          "artist": "Chitãozinho & Xororó",
+          "options": [
+            {
+              "title": "O Mundo",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "Alô",
+              "artist": "Chitãozinho & Xororó"
+            },
+            {
+              "title": "Evidências",
+              "artist": "Chitãozinho & Xororó"
+            },
+            {
+              "title": "Ainda Lembro",
+              "artist": "Marisa Monte"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "natiruts--presente-de-um-beija-flor",
+          "trackId": 518486982,
+          "altTrackIds": [
+            49946151,
+            75282510,
+            127678377,
+            518480852,
+            518492382,
+            559589632,
+            948003082,
+            948003722,
+            948011742,
+            1282217512,
+            2362592185,
+            2824068472,
+            2824069422,
+            2824076312
+          ],
+          "title": "Presente De Um Beija-Flor",
+          "artist": "Natiruts",
+          "options": [
+            {
+              "title": "Quando Chove",
+              "artist": "Patrícia Marx"
+            },
+            {
+              "title": "Diga Que Valeu",
+              "artist": "Chiclete com Banana"
+            },
+            {
+              "title": "Cara Caramba Sou Camaleão",
+              "artist": "Chiclete com Banana"
+            },
+            {
+              "title": "Presente De Um Beija-Flor",
+              "artist": "Natiruts"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "negritude-junior--beijo-geladinho",
+          "trackId": 3324833,
+          "altTrackIds": [
+            3324645,
+            3325257,
+            142343179,
+            420916682,
+            547815312,
+            1449860542
+          ],
+          "title": "Beijo Geladinho",
+          "artist": "Negritude Júnior",
+          "options": [
+            {
+              "title": "Estrela",
+              "artist": "Gilberto Gil"
+            },
+            {
+              "title": "Tanajura",
+              "artist": "Negritude Júnior"
+            },
+            {
+              "title": "A Estrada",
+              "artist": "Cidade Negra"
+            },
+            {
+              "title": "Beijo Geladinho",
+              "artist": "Negritude Júnior"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "terra-samba--carrinho-de-mao",
+          "trackId": 4681752,
+          "altTrackIds": [
+            2179676,
+            3030753141
+          ],
+          "title": "Carrinho De Mão",
+          "artist": "Terra Samba",
+          "options": [
+            {
+              "title": "Carrinho De Mão",
+              "artist": "Terra Samba"
+            },
+            {
+              "title": "Bagulho no Bumba",
+              "artist": "Virgulóides"
+            },
+            {
+              "title": "Tendo A Lua",
+              "artist": "Os Paralamas do Sucesso"
+            },
+            {
+              "title": "Amor meu grande amor",
+              "artist": "Barão Vermelho"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "fernanda-abreu--um-amor-um-lugar",
+          "trackId": 1401410962,
+          "altTrackIds": [
+            1080464412
+          ],
+          "title": "Um Amor, Um Lugar",
+          "artist": "Fernanda Abreu",
+          "options": [
+            {
+              "title": "Liberar Geral",
+              "artist": "Terra Samba"
+            },
+            {
+              "title": "Que Se Chama Amor",
+              "artist": "Só Pra Contrariar"
+            },
+            {
+              "title": "Um Amor, Um Lugar",
+              "artist": "Fernanda Abreu"
+            },
+            {
+              "title": "Carrinho De Mão",
+              "artist": "Terra Samba"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "lulu-santos--sereia",
+          "trackId": 13290475,
+          "altTrackIds": [
+            15445002,
+            60737881,
+            97456462,
+            136331858,
+            2043348567
+          ],
+          "title": "Sereia",
+          "artist": "Lulu Santos",
+          "options": [
+            {
+              "title": "Puro êxtase",
+              "artist": "Barão Vermelho"
+            },
+            {
+              "title": "Você Pra Mim",
+              "artist": "Fernanda Abreu"
+            },
+            {
+              "title": "Sereia",
+              "artist": "Lulu Santos"
+            },
+            {
+              "title": "Rap do Solitário",
+              "artist": "MC Marcinho"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "netinho--milla",
+          "trackId": 439717912,
+          "altTrackIds": [
+            3068126,
+            4701615,
+            70058289,
+            103624766,
+            439717922,
+            439717932,
+            439717942
+          ],
+          "title": "Milla",
+          "artist": "Netinho",
+          "options": [
+            {
+              "title": "Milla",
+              "artist": "Netinho"
+            },
+            {
+              "title": "O Papa é Pop",
+              "artist": "Engenheiros do Hawaii"
+            },
+            {
+              "title": "Garota Nacional",
+              "artist": "Skank"
+            },
+            {
+              "title": "Piano Bar",
+              "artist": "Engenheiros do Hawaii"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "zelia-duncan--catedral",
+          "trackId": 3902968,
+          "altTrackIds": [
+            126748143,
+            142839422,
+            142839438,
+            1842474937
+          ],
+          "title": "Catedral",
+          "artist": "Zélia Duncan",
+          "options": [
+            {
+              "title": "Verdade",
+              "artist": "Zeca Pagodinho"
+            },
+            {
+              "title": "Enquanto durmo",
+              "artist": "Zélia Duncan"
+            },
+            {
+              "title": "Catedral",
+              "artist": "Zélia Duncan"
+            },
+            {
+              "title": "Adoro amar você",
+              "artist": "Daniel"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "ed-motta--fora-da-lei",
+          "trackId": 2801344,
+          "altTrackIds": [
+            2801363,
+            2801368,
+            408626702,
+            408626722,
+            710622562
+          ],
+          "title": "Fora Da Lei",
+          "artist": "Ed Motta",
+          "options": [
+            {
+              "title": "Fora Da Lei",
+              "artist": "Ed Motta"
+            },
+            {
+              "title": "Disritmia",
+              "artist": "Zeca Baleiro"
+            },
+            {
+              "title": "Primeiro Beijo",
+              "artist": "Grupo Malícia"
+            },
+            {
+              "title": "Um violeiro toca",
+              "artist": "Sérgio Reis"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "zeca-pagodinho--seu-balance",
+          "trackId": 15425672,
+          "altTrackIds": [
+            16477140,
+            16630689,
+            107992312,
+            400733922,
+            725664892,
+            725664922,
+            1208889172,
+            1399675552,
+            2846560482
+          ],
+          "title": "Seu Balancê",
+          "artist": "Zeca Pagodinho",
+          "options": [
+            {
+              "title": "Seu Balancê",
+              "artist": "Zeca Pagodinho"
+            },
+            {
+              "title": "Uma Brasileira",
+              "artist": "Os Paralamas do Sucesso"
+            },
+            {
+              "title": "Ela Disse Adeus",
+              "artist": "Os Paralamas do Sucesso"
+            },
+            {
+              "title": "Xuxuzinho",
+              "artist": "Rita Lee"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ]
     }
   }
 }

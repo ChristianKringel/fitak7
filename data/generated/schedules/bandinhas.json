@@ -17036,6 +17036,414 @@
           "answerIndex": 1
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "monte-azul--dancando-com-a-imperial",
+          "trackId": 2814048622,
+          "altTrackIds": [],
+          "title": "Dançando Com A Imperial",
+          "artist": "Monte Azul",
+          "options": [
+            {
+              "title": "Até Amanhã",
+              "artist": "Os Futuristas"
+            },
+            {
+              "title": "Dançando Com A Imperial",
+              "artist": "Monte Azul"
+            },
+            {
+              "title": "Beija Seu Copo de Cerveja",
+              "artist": "Banda Munich"
+            },
+            {
+              "title": "Atardeser de cobre",
+              "artist": "Monte Azul"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "banda-cavalinho--alemao-de-blumenau",
+          "trackId": 451171692,
+          "altTrackIds": [],
+          "title": "Alemão de Blumenau",
+          "artist": "Banda Cavalinho",
+          "options": [
+            {
+              "title": "Oktoberfest",
+              "artist": "Banda Cavalinho"
+            },
+            {
+              "title": "Alemão de Blumenau",
+              "artist": "Banda Cavalinho"
+            },
+            {
+              "title": "Acorda Meu Amor",
+              "artist": "Os Futuristas"
+            },
+            {
+              "title": "Melô do Rolo",
+              "artist": "Super Banda Choppão"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "la-montanara--rosalinde",
+          "trackId": 374566851,
+          "altTrackIds": [],
+          "title": "ROSALINDE",
+          "artist": "La Montanara",
+          "options": [
+            {
+              "title": "ROSALINDE",
+              "artist": "La Montanara"
+            },
+            {
+              "title": "Agora é Lei, É se Divertir, Com o Bierhauptstadtwagen - (Com Sotaque - PARÓDIA: SARA PERCHE TI AMO)",
+              "artist": "Vox 3"
+            },
+            {
+              "title": "Maria Deli Qui Deli",
+              "artist": "Super Banda K'necus"
+            },
+            {
+              "title": "SAUF MA NO A MASS (Cover)",
+              "artist": "Super Banda Hopus"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "os-montanari--heyo-heyo",
+          "trackId": 3049792261,
+          "altTrackIds": [
+            82594856,
+            3129418931
+          ],
+          "title": "Heyo, Heyo",
+          "artist": "Os Montanari",
+          "options": [
+            {
+              "title": "Bailes Em Santa Cruz",
+              "artist": "Banda Ghermania"
+            },
+            {
+              "title": "Heyo, Heyo",
+              "artist": "Os Montanari"
+            },
+            {
+              "title": "Alemão Azarado",
+              "artist": "Monte Azul"
+            },
+            {
+              "title": "Ein Prosit",
+              "artist": "Banda Ghermania"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "vox-3--enchente-de-chopp",
+          "trackId": 480281292,
+          "altTrackIds": [],
+          "title": "Enchente de Chopp",
+          "artist": "Vox 3",
+          "options": [
+            {
+              "title": "Marie, Der Letzte Tanz Is Nur Fur Dich",
+              "artist": "Super Banda K'necus"
+            },
+            {
+              "title": "Beija Seu Copo de Cerveja",
+              "artist": "Banda Munich"
+            },
+            {
+              "title": "Vamos Colher",
+              "artist": "Super Banda Santa Cruz"
+            },
+            {
+              "title": "Enchente de Chopp",
+              "artist": "Vox 3"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "super-banda-choppao--zigge-zagge",
+          "trackId": 1395141502,
+          "altTrackIds": [],
+          "title": "Zigge Zagge",
+          "artist": "Super Banda Choppão",
+          "options": [
+            {
+              "title": "Klarineteen Muck`l",
+              "artist": "Super Musical Monte Carlo"
+            },
+            {
+              "title": "Zigge Zagge",
+              "artist": "Super Banda Choppão"
+            },
+            {
+              "title": "A Festa Vai Começar",
+              "artist": "Banda Munich"
+            },
+            {
+              "title": "VALSA DOS AMORES",
+              "artist": "Super Banda Choppão"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "monte-azul--olha-a-farra-do-cleomar",
+          "trackId": 2814048672,
+          "altTrackIds": [],
+          "title": "Olha A Farra do Cleomar",
+          "artist": "Monte Azul",
+          "options": [
+            {
+              "title": "Alegria pra Valer",
+              "artist": "Os Montanari"
+            },
+            {
+              "title": "Sucessos Monte Carlo",
+              "artist": "Super Musical Monte Carlo"
+            },
+            {
+              "title": "Olha A Farra do Cleomar",
+              "artist": "Monte Azul"
+            },
+            {
+              "title": "Novemberfest em Lucas",
+              "artist": "Super Banda K'necus"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "banda-munich--hey-baby",
+          "trackId": 2235846157,
+          "altTrackIds": [],
+          "title": "Hey Baby",
+          "artist": "Banda Munich",
+          "options": [
+            {
+              "title": "O Verão Sempre Vai Voltar",
+              "artist": "Os Montanari"
+            },
+            {
+              "title": "A Locopéia (Trem da Alegria)",
+              "artist": "Banda Cavalinho"
+            },
+            {
+              "title": "Hey Baby",
+              "artist": "Banda Munich"
+            },
+            {
+              "title": "Schluck Schluck",
+              "artist": "Banda Munich"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "os-futuristas--viva-o-kerb",
+          "trackId": 1431938412,
+          "altTrackIds": [
+            451173112,
+            481316712
+          ],
+          "title": "Viva o Kerb",
+          "artist": "Os Futuristas",
+          "options": [
+            {
+              "title": "Zic, Zac",
+              "artist": "Os Montanari"
+            },
+            {
+              "title": "Ela Só Quer Dançar",
+              "artist": "Super Musical Monte Carlo"
+            },
+            {
+              "title": "Acorda Meu Amor",
+              "artist": "Os Futuristas"
+            },
+            {
+              "title": "Viva o Kerb",
+              "artist": "Os Futuristas"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "super-banda-k-necus--gostinho-de-quero-bis",
+          "trackId": 2616128672,
+          "altTrackIds": [],
+          "title": "Gostinho de Quero Bis",
+          "artist": "Super Banda K'necus",
+          "options": [
+            {
+              "title": "Gostinho de Quero Bis",
+              "artist": "Super Banda K'necus"
+            },
+            {
+              "title": "Chora Seu Domingos",
+              "artist": "Os Futuristas"
+            },
+            {
+              "title": "Curtindo a Vida",
+              "artist": "La Montanara"
+            },
+            {
+              "title": "Beija Seu Copo de Cerveja",
+              "artist": "Banda Munich"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "super-banda-santa-cruz--tapa-na-cara",
+          "trackId": 1083004562,
+          "altTrackIds": [],
+          "title": "Tapa Na Cara",
+          "artist": "Super Banda Santa Cruz",
+          "options": [
+            {
+              "title": "Dona Hedi- Augusto Pestana",
+              "artist": "Super Musical Monte Carlo"
+            },
+            {
+              "title": "Tapa Na Cara",
+              "artist": "Super Banda Santa Cruz"
+            },
+            {
+              "title": "Meu Disfarce",
+              "artist": "Super Banda Santa Cruz"
+            },
+            {
+              "title": "Ivone",
+              "artist": "Os Futuristas"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "os-montanari--melo-do-rolo-wen-die-bayern-feyern",
+          "trackId": 456619282,
+          "altTrackIds": [],
+          "title": "Melô do Rolo (Wen Die Bayern Feyern)",
+          "artist": "Os Montanari",
+          "options": [
+            {
+              "title": "Se Chover Rosas",
+              "artist": "Banda Munich"
+            },
+            {
+              "title": "Melô do Rolo (Wen Die Bayern Feyern)",
+              "artist": "Os Montanari"
+            },
+            {
+              "title": "A Garota dos Meus Sonhos",
+              "artist": "Super Banda K'necus"
+            },
+            {
+              "title": "Maria Deli Qui Deli",
+              "artist": "Super Banda K'necus"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "vox-3--wurstwagen-hinos",
+          "trackId": 1939398827,
+          "altTrackIds": [],
+          "title": "Wurstwagen ( Hinos )",
+          "artist": "Vox 3",
+          "options": [
+            {
+              "title": "30 Anos de La Montanara",
+              "artist": "La Montanara"
+            },
+            {
+              "title": "Wurstwagen ( Hinos )",
+              "artist": "Vox 3"
+            },
+            {
+              "title": "A Marreca 2 - a Vingança",
+              "artist": "Banda Cavalinho"
+            },
+            {
+              "title": "Polka, Chope e Alegria",
+              "artist": "La Montanara"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "banda-cavalinho--fliegerlied",
+          "trackId": 2744739011,
+          "altTrackIds": [],
+          "title": "Fliegerlied",
+          "artist": "Banda Cavalinho",
+          "options": [
+            {
+              "title": "Fliegerlied",
+              "artist": "Banda Cavalinho"
+            },
+            {
+              "title": "Schluck Schluck",
+              "artist": "Banda Munich"
+            },
+            {
+              "title": "Dança da Mareca",
+              "artist": "Super Banda Choppão"
+            },
+            {
+              "title": "Rancho Grande",
+              "artist": "Banda Munich"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "monte-azul--nao-consigo-te-esquecer",
+          "trackId": 2814048632,
+          "altTrackIds": [],
+          "title": "Não Consigo Te Esquecer",
+          "artist": "Monte Azul",
+          "options": [
+            {
+              "title": "Me Pega Pra Fazer Amor",
+              "artist": "Super Musical Monte Carlo"
+            },
+            {
+              "title": "Não Consigo Te Esquecer",
+              "artist": "Monte Azul"
+            },
+            {
+              "title": "Alegria pra Valer",
+              "artist": "Os Montanari"
+            },
+            {
+              "title": "Olha A Farra do Cleomar",
+              "artist": "Monte Azul"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
     }
   }
 }

@@ -13954,6 +13954,353 @@
           "clipStart": 9
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "os-montanari--melo-do-rolo-wen-die-bayern-feyern",
+          "trackId": 456619282,
+          "altTrackIds": [],
+          "title": "Melô do Rolo (Wen Die Bayern Feyern)",
+          "artist": "Os Montanari",
+          "artistOptions": [
+            "Vox 3",
+            "Super Banda K'necus",
+            "Os Montanari",
+            "Banda Ghermania"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Festa em Treze Tílias",
+            "Bar do Stits",
+            "Melô do Rolo (Wen Die Bayern Feyern)",
+            "Revesburgen"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "vox-3--segue-a-frida-parodia-follow-the-leader",
+          "trackId": 2147397037,
+          "altTrackIds": [],
+          "title": "Segue a Frida ( Paródia Follow The Leader )",
+          "artist": "Vox 3",
+          "artistOptions": [
+            "Banda Cavalinho",
+            "Super Banda K'necus",
+            "Banda Munich",
+            "Vox 3"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Enchente de Chopp",
+            "Centopéia do Chopp",
+            "Segue a Frida ( Paródia Follow The Leader )",
+            "E - Wurstwagen"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        },
+        {
+          "songId": "super-musical-monte-carlo--feriado-nacional-eu-vou-morrer-de-amor",
+          "trackId": 3948862881,
+          "altTrackIds": [],
+          "title": "Feriado Nacional- Eu Vou Morrer de Amor",
+          "artist": "Super Musical Monte Carlo",
+          "artistOptions": [
+            "Vox 3",
+            "La Montanara",
+            "Banda Munich",
+            "Super Musical Monte Carlo"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Feriado Nacional- Eu Vou Morrer de Amor",
+            "Homem da Sua Vida",
+            "Klarineteen Muck`l",
+            "Chopinho Geladinho"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "os-futuristas--acorda-meu-amor",
+          "trackId": 2741132761,
+          "altTrackIds": [],
+          "title": "Acorda Meu Amor",
+          "artist": "Os Futuristas",
+          "artistOptions": [
+            "Banda Cavalinho",
+            "Super Banda Hopus",
+            "Monte Azul",
+            "Os Futuristas"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Viva o Kerb",
+            "Juracy",
+            "Até Amanhã",
+            "Acorda Meu Amor"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        },
+        {
+          "songId": "super-banda-santa-cruz--vamos-colher",
+          "trackId": 3131973601,
+          "altTrackIds": [],
+          "title": "Vamos Colher",
+          "artist": "Super Banda Santa Cruz",
+          "artistOptions": [
+            "Super Banda Choppão",
+            "Os Montanari",
+            "Super Banda K'necus",
+            "Super Banda Santa Cruz"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Ta Tudo Bem",
+            "Que Cara é Essa",
+            "Vamos Colher",
+            "Tapa Na Cara"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "vox-3--bela-vista-country-club",
+          "trackId": 3051161931,
+          "altTrackIds": [],
+          "title": "Bela Vista Country Club",
+          "artist": "Vox 3",
+          "artistOptions": [
+            "Vox 3",
+            "Super Banda K'necus",
+            "Monte Azul",
+            "Super Banda Hopus"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Trinca, Mas Não Trepa",
+            "Chopp e Schnaps",
+            "Bela Vista Country Club",
+            "E - Wurstwagen"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 3
+        },
+        {
+          "songId": "banda-cavalinho--oktoberfest",
+          "trackId": 451171752,
+          "altTrackIds": [],
+          "title": "Oktoberfest",
+          "artist": "Banda Cavalinho",
+          "artistOptions": [
+            "Vox 3",
+            "Os Montanari",
+            "Banda Cavalinho",
+            "Monte Azul"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "A Locopéia (Trem da Alegria)",
+            "Hey Blumenau",
+            "Marreca (A Dança da Marreca)",
+            "Oktoberfest"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 15
+        },
+        {
+          "songId": "super-musical-monte-carlo--amante-latino",
+          "trackId": 1618933642,
+          "altTrackIds": [],
+          "title": "AMANTE LATINO",
+          "artist": "Super Musical Monte Carlo",
+          "artistOptions": [
+            "Super Banda K'necus",
+            "Super Musical Monte Carlo",
+            "Vox 3",
+            "Super Banda Choppão"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Ela Só Quer Dançar",
+            "AMANTE LATINO",
+            "Biergarten Horizontina",
+            "Chopinho Geladinho"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 6
+        },
+        {
+          "songId": "os-montanari--zic-zac",
+          "trackId": 3049792271,
+          "altTrackIds": [
+            82594858,
+            3129418861
+          ],
+          "title": "Zic, Zac",
+          "artist": "Os Montanari",
+          "artistOptions": [
+            "Banda Munich",
+            "Os Montanari",
+            "Os Futuristas",
+            "Monte Azul"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Bar do Stits",
+            "Melô do Rolo",
+            "Zic, Zac",
+            "O Verão Sempre Vai Voltar"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        },
+        {
+          "songId": "monte-azul--dancando-com-a-imperial",
+          "trackId": 2814048622,
+          "altTrackIds": [],
+          "title": "Dançando Com A Imperial",
+          "artist": "Monte Azul",
+          "artistOptions": [
+            "Banda Cavalinho",
+            "Monte Azul",
+            "Os Montanari",
+            "La Montanara"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "El peso del silencio",
+            "Alemão Azarado",
+            "Dançando Com A Imperial",
+            "E Agora Seu Jacó"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 15
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "la-montanara--rosalinde",
+          "trackId": 374566851,
+          "altTrackIds": [],
+          "title": "ROSALINDE",
+          "artist": "La Montanara",
+          "artistOptions": [
+            "La Montanara",
+            "Banda Cavalinho",
+            "Super Musical Monte Carlo",
+            "Os Futuristas"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Bandida",
+            "Só Falta Você",
+            "ROSALINDE",
+            "Gross Sauferei"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "super-banda-hopus--bierwagen",
+          "trackId": 870879882,
+          "altTrackIds": [],
+          "title": "Bierwagen",
+          "artist": "Super Banda Hopus",
+          "artistOptions": [
+            "Banda Munich",
+            "Super Banda Hopus",
+            "Vox 3",
+            "Super Musical Monte Carlo"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Alerta Rancho Grande",
+            "Konis Hupen",
+            "Stein Haus Cervejaria",
+            "Bierwagen"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        },
+        {
+          "songId": "monte-azul--meu-anjo-lindo",
+          "trackId": 3617541482,
+          "altTrackIds": [
+            3617541582
+          ],
+          "title": "Meu Anjo Lindo",
+          "artist": "Monte Azul",
+          "artistOptions": [
+            "La Montanara",
+            "Banda Ghermania",
+            "Super Banda K'necus",
+            "Monte Azul"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Baile de Alemão",
+            "El peso del silencio",
+            "Meu Anjo Lindo",
+            "Alemão Azarado"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 8
+        },
+        {
+          "songId": "banda-munich--hey-baby",
+          "trackId": 2235846157,
+          "altTrackIds": [],
+          "title": "Hey Baby",
+          "artist": "Banda Munich",
+          "artistOptions": [
+            "Banda Munich",
+            "Super Banda K'necus",
+            "Super Musical Monte Carlo",
+            "Banda Ghermania"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Se Chover Rosas",
+            "Hey Baby",
+            "Munique em Festa",
+            "Noites Quentes"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 2
+        },
+        {
+          "songId": "vox-3--e-wurstwagen",
+          "trackId": 3547546801,
+          "altTrackIds": [],
+          "title": "E - Wurstwagen",
+          "artist": "Vox 3",
+          "artistOptions": [
+            "Banda Ghermania",
+            "Super Banda K'necus",
+            "Vox 3",
+            "Os Montanari"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Das Geht Nach Blumenau",
+            "E - Wurstwagen",
+            "Segue a Frida ( Paródia Follow The Leader )",
+            "Alemão de Blumenau"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 2
+        }
+      ]
     }
   }
 }

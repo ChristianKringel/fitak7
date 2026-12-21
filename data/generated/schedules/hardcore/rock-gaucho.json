@@ -16106,6 +16106,397 @@
           "clipStart": 15
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "engenheiros-do-hawaii--o-preco",
+          "trackId": 685828422,
+          "altTrackIds": [],
+          "title": "O Preço",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Os Replicantes",
+            "Cachorro Grande",
+            "Graforréia Xilarmônica",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Somos Quem Podemos Ser",
+            "Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones",
+            "O Preço",
+            "Pra Ser Sincero"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 4
+        },
+        {
+          "songId": "nenhum-de-nos--o-astronauta-de-marmore-starman",
+          "trackId": 16988518,
+          "altTrackIds": [
+            142337041,
+            142337055,
+            142337057,
+            142337059,
+            142337061,
+            4139165441
+          ],
+          "title": "O Astronauta de Mármore (Starman)",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Engenheiros do Hawaii",
+            "Cachorro Grande",
+            "Comunidade Nin-Jitsu",
+            "Nenhum de Nós"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Você Vai Lembrar De Mim",
+            "O Astronauta de Mármore (Starman)",
+            "Vou Deixar Que Você Se Vá",
+            "Eu Caminhava"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "tnt--voce-me-deixa-insano",
+          "trackId": 2888511492,
+          "altTrackIds": [],
+          "title": "Você Me Deixa Insano",
+          "artist": "TNT",
+          "artistOptions": [
+            "TNT",
+            "Os Replicantes",
+            "Nenhum de Nós",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Irmã Dr. Robert",
+            "Não Sei",
+            "Você Me Deixa Insano",
+            "Estou Na Mão"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 15
+        },
+        {
+          "songId": "os-replicantes--porque-nao",
+          "trackId": 13310377,
+          "altTrackIds": [
+            651564932
+          ],
+          "title": "Porque Não",
+          "artist": "Os Replicantes",
+          "artistOptions": [
+            "Os Replicantes",
+            "Cachorro Grande",
+            "TNT",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Festa Punk",
+            "Ele Quer Ser Punk",
+            "Astronauta",
+            "Porque Não"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 12
+        },
+        {
+          "songId": "comunidade-nin-jitsu--borracho-y-loco",
+          "trackId": 4170305312,
+          "altTrackIds": [
+            2164107507
+          ],
+          "title": "Borracho Y Loco",
+          "artist": "Comunidade Nin-Jitsu",
+          "artistOptions": [
+            "Engenheiros do Hawaii",
+            "Comunidade Nin-Jitsu",
+            "Graforréia Xilarmônica",
+            "Bidê ou Balde"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Borracho Y Loco",
+            "Carburou",
+            "Detetive",
+            "Merda de Bar"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "papas-da-lingua--lua-cheia",
+          "trackId": 66342246,
+          "altTrackIds": [
+            3947977571,
+            4034238771
+          ],
+          "title": "Lua Cheia",
+          "artist": "Papas da Língua",
+          "artistOptions": [
+            "Nenhum de Nós",
+            "Papas da Língua",
+            "Engenheiros do Hawaii",
+            "Graforréia Xilarmônica"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Sorte",
+            "Calor Da Hora",
+            "Viajar",
+            "Lua Cheia"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        },
+        {
+          "songId": "cachorro-grande--voce-me-faz-continuar",
+          "trackId": 96004146,
+          "altTrackIds": [
+            96004582,
+            99053738,
+            1110456912
+          ],
+          "title": "Você Me Faz Continuar",
+          "artist": "Cachorro Grande",
+          "artistOptions": [
+            "Cachorro Grande",
+            "Bidê ou Balde",
+            "TNT",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Dia Perfeito",
+            "Você Me Faz Continuar",
+            "Sexperienced",
+            "Que Loucura!"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "comunidade-nin-jitsu--abra-a-sua-cabeca",
+          "trackId": 2992499601,
+          "altTrackIds": [],
+          "title": "ABRA A SUA CABEÇA",
+          "artist": "Comunidade Nin-Jitsu",
+          "artistOptions": [
+            "Cachorro Grande",
+            "Comunidade Nin-Jitsu",
+            "Papas da Língua",
+            "Graforréia Xilarmônica"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Detetive",
+            "ABRA A SUA CABEÇA",
+            "Cowboy",
+            "Borracho Y Loco"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 6
+        },
+        {
+          "songId": "nenhum-de-nos--tente-outra-vez",
+          "trackId": 142336551,
+          "altTrackIds": [
+            16988540,
+            16991478
+          ],
+          "title": "Tente Outra Vez",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Comunidade Nin-Jitsu",
+            "Nenhum de Nós",
+            "Bidê ou Balde",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "O Astronauta de Mármore (Starman)",
+            "Tente Outra Vez",
+            "Um Girassol Da Cor Do Seu Cabelo",
+            "Você Vai Lembrar De Mim"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 7
+        },
+        {
+          "songId": "engenheiros-do-hawaii--3-x-4",
+          "trackId": 685828462,
+          "altTrackIds": [],
+          "title": "3 X 4",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Cachorro Grande",
+            "Engenheiros do Hawaii",
+            "Comunidade Nin-Jitsu",
+            "TNT"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Refrão de Bolero",
+            "3 X 4",
+            "Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones",
+            "Pra Ser Sincero"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 7
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "cachorro-grande--voce-nao-sabe-o-que-perdeu",
+          "trackId": 96004584,
+          "altTrackIds": [
+            96008340,
+            99053736,
+            548278132,
+            548399722,
+            548400332,
+            561345292,
+            3305967121
+          ],
+          "title": "Você Não Sabe o Que Perdeu",
+          "artist": "Cachorro Grande",
+          "artistOptions": [
+            "Papas da Língua",
+            "TNT",
+            "Cachorro Grande",
+            "Graforréia Xilarmônica"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Sinceramente",
+            "Você Não Sabe o Que Perdeu",
+            "Que Loucura!",
+            "Dia Perfeito"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 6
+        },
+        {
+          "songId": "os-replicantes--hippie-punk-rajneesh",
+          "trackId": 13310371,
+          "altTrackIds": [
+            651564822,
+            3725240342
+          ],
+          "title": "Hippie-Punk-Rajneesh",
+          "artist": "Os Replicantes",
+          "artistOptions": [
+            "Nenhum de Nós",
+            "Engenheiros do Hawaii",
+            "TNT",
+            "Os Replicantes"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Sandina",
+            "Punk de Boutique",
+            "Porque Não",
+            "Hippie-Punk-Rajneesh"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        },
+        {
+          "songId": "comunidade-nin-jitsu--toda-molhada-casa-do-sol",
+          "trackId": 1167106982,
+          "altTrackIds": [
+            1170774362,
+            1732090947,
+            1803353937
+          ],
+          "title": "Toda Molhada (Casa do Sol)",
+          "artist": "Comunidade Nin-Jitsu",
+          "artistOptions": [
+            "Comunidade Nin-Jitsu",
+            "TNT",
+            "Engenheiros do Hawaii",
+            "Os Replicantes"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Detetive",
+            "Ah! Eu Tô Sem Erva",
+            "Toda Molhada (Casa do Sol)",
+            "Carburou"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 6
+        },
+        {
+          "songId": "engenheiros-do-hawaii--infinita-highway",
+          "trackId": 13310165,
+          "altTrackIds": [
+            3574063,
+            13310130,
+            70086909,
+            72290887,
+            122316340,
+            122316388,
+            685828372,
+            1564486062,
+            1564486872,
+            1564488332
+          ],
+          "title": "Infinita Highway",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Comunidade Nin-Jitsu",
+            "Engenheiros do Hawaii",
+            "Nenhum de Nós",
+            "Bidê ou Balde"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Dom Quixote",
+            "Infinita Highway",
+            "Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones",
+            "Até O Fim"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 6
+        },
+        {
+          "songId": "nenhum-de-nos--eu-nao-entendo",
+          "trackId": 1509997802,
+          "altTrackIds": [
+            1032625482
+          ],
+          "title": "Eu não entendo",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Os Replicantes",
+            "Nenhum de Nós",
+            "Graforréia Xilarmônica",
+            "Comunidade Nin-Jitsu"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "O Astronauta de Mármore (Starman)",
+            "Amanhã ou Depois",
+            "Eu Caminhava",
+            "Eu não entendo"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 9
+        }
+      ]
     }
   }
 }

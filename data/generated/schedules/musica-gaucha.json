@@ -18573,6 +18573,471 @@
           "answerIndex": 1
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "tche-barbaridade--ao-som-de-um-gaitaco",
+          "trackId": 428813042,
+          "altTrackIds": [
+            425694642,
+            428454552,
+            513005952,
+            1435019412
+          ],
+          "title": "Ao Som de um Gaitaço",
+          "artist": "Tchê Barbaridade",
+          "options": [
+            {
+              "title": "Ao Som de um Gaitaço",
+              "artist": "Tchê Barbaridade"
+            },
+            {
+              "title": "CLARÃO DA LUA",
+              "artist": "Garotos de Ouro"
+            },
+            {
+              "title": "A GAITA DO BELIZÁRIO",
+              "artist": "Garotos de Ouro"
+            },
+            {
+              "title": "Vestido de Seda",
+              "artist": "Os 4 Gaudérios"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "tche-guri--costela-gaucha",
+          "trackId": 657333622,
+          "altTrackIds": [],
+          "title": "Costela Gaucha",
+          "artist": "Tchê Guri",
+          "options": [
+            {
+              "title": "Contraponto",
+              "artist": "Cristiano Quevedo"
+            },
+            {
+              "title": "De Tanto Pelear",
+              "artist": "Grupo Rodeio"
+            },
+            {
+              "title": "Baile da Serra",
+              "artist": "Os Serranos"
+            },
+            {
+              "title": "Costela Gaucha",
+              "artist": "Tchê Guri"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "garotos-de-ouro--um-bagual-corcoveador",
+          "trackId": 361293741,
+          "altTrackIds": [
+            779785852,
+            2334869435,
+            2976599761,
+            3067401781,
+            3223355651,
+            3294600791,
+            3503936321
+          ],
+          "title": "UM BAGUAL CORCOVEADOR",
+          "artist": "Garotos de Ouro",
+          "options": [
+            {
+              "title": "UM BAGUAL CORCOVEADOR",
+              "artist": "Garotos de Ouro"
+            },
+            {
+              "title": "CAÇADOR DE CORAÇÕES",
+              "artist": "Grupo Minuano"
+            },
+            {
+              "title": "Pra Sacudí As Muié",
+              "artist": "Grupo Minuano"
+            },
+            {
+              "title": "Bica Que Bica",
+              "artist": "Tchê Guri"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "teixeirinha--amor-de-gaucho",
+          "trackId": 14644755,
+          "altTrackIds": [
+            9054690,
+            85191578
+          ],
+          "title": "Amor de gaúcho",
+          "artist": "Teixeirinha",
+          "options": [
+            {
+              "title": "Lida Campeira",
+              "artist": "Os 4 Gaudérios"
+            },
+            {
+              "title": "Amor de gaúcho",
+              "artist": "Teixeirinha"
+            },
+            {
+              "title": "To Que To",
+              "artist": "Os 4 Gaudérios"
+            },
+            {
+              "title": "Floreios Pra um Peão de Campo",
+              "artist": "César Oliveira e Rogério Melo"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "grupo-rodeio--deus-gaucho",
+          "trackId": 430228062,
+          "altTrackIds": [
+            423116032,
+            479113222
+          ],
+          "title": "Deus Gaúcho",
+          "artist": "Grupo Rodeio",
+          "options": [
+            {
+              "title": "Deus Gaúcho",
+              "artist": "Grupo Rodeio"
+            },
+            {
+              "title": "Gauderiada",
+              "artist": "Chiquito e Bordoneio"
+            },
+            {
+              "title": "Xote Laranjeira",
+              "artist": "Os Mirins"
+            },
+            {
+              "title": "Madrugada",
+              "artist": "Os Mirins"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "walther-morais--bagual-picaco",
+          "trackId": 415297952,
+          "altTrackIds": [],
+          "title": "Bagual Picaço",
+          "artist": "Walther Morais",
+          "options": [
+            {
+              "title": "Bagual Picaço",
+              "artist": "Walther Morais"
+            },
+            {
+              "title": "De Gaúchos e Cavalos",
+              "artist": "Walther Morais"
+            },
+            {
+              "title": "Trabalho Honrado",
+              "artist": "Cristiano Quevedo"
+            },
+            {
+              "title": "HINO DO RIO-GRANDE",
+              "artist": "Luiz Marenco"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "tche-barbaridade--foguete-nao-tem-re",
+          "trackId": 1647007262,
+          "altTrackIds": [
+            1687515397,
+            2104538497
+          ],
+          "title": "Foguete Não Tem Ré",
+          "artist": "Tchê Barbaridade",
+          "options": [
+            {
+              "title": "Entreveiro das Bailantas",
+              "artist": "Grupo Minuano"
+            },
+            {
+              "title": "Chega de Bole-Bole",
+              "artist": "Grupo Minuano"
+            },
+            {
+              "title": "Foguete Não Tem Ré",
+              "artist": "Tchê Barbaridade"
+            },
+            {
+              "title": "Descendo a Serra",
+              "artist": "Os Nativos"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "mano-lima--maneando-porco",
+          "trackId": 416207472,
+          "altTrackIds": [
+            416206372,
+            2310379775
+          ],
+          "title": "Maneando Porco",
+          "artist": "Mano Lima",
+          "options": [
+            {
+              "title": "Paleteada",
+              "artist": "César Oliveira e Rogério Melo"
+            },
+            {
+              "title": "Regional",
+              "artist": "César Oliveira e Rogério Melo"
+            },
+            {
+              "title": "Tropeiro Velho",
+              "artist": "Os Fagundes"
+            },
+            {
+              "title": "Maneando Porco",
+              "artist": "Mano Lima"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "grupo-minuano--o-casamento-da-doralicia",
+          "trackId": 429724092,
+          "altTrackIds": [
+            367350511,
+            449138702,
+            3462048691,
+            4071712441
+          ],
+          "title": "O Casamento da Doralícia",
+          "artist": "Grupo Minuano",
+          "options": [
+            {
+              "title": "O Casamento da Doralícia",
+              "artist": "Grupo Minuano"
+            },
+            {
+              "title": "Coração de luto",
+              "artist": "Teixeirinha"
+            },
+            {
+              "title": "Tordilho Negro",
+              "artist": "Walther Morais"
+            },
+            {
+              "title": "LEMBRANÇAS",
+              "artist": "Porca Véia"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "renato-borghetti--setima-do-pontal",
+          "trackId": 526322022,
+          "altTrackIds": [
+            2989671,
+            13620708,
+            16288915,
+            17138855,
+            68839650,
+            413213102,
+            1456914212,
+            1643052932,
+            1675693347,
+            3677254072
+          ],
+          "title": "Sétima do Pontal",
+          "artist": "Renato Borghetti",
+          "options": [
+            {
+              "title": "BUGIO NOVO",
+              "artist": "Os Serranos"
+            },
+            {
+              "title": "Os Ginetes do Brasil",
+              "artist": "Tchê Barbaridade"
+            },
+            {
+              "title": "A Estampa do Rio Grande",
+              "artist": "Os Serranos"
+            },
+            {
+              "title": "Sétima do Pontal",
+              "artist": "Renato Borghetti"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "baitaca--lamento-de-pobre",
+          "trackId": 482107112,
+          "altTrackIds": [
+            2893136131,
+            3130695191,
+            3223358711,
+            3287634701,
+            3484870541,
+            3981776921,
+            4071830561
+          ],
+          "title": "LAMENTO DE POBRE",
+          "artist": "Baitaca",
+          "options": [
+            {
+              "title": "China Atrevida",
+              "artist": "Oswaldir e Carlos Magrão"
+            },
+            {
+              "title": "RECUERDOS DA VINTE & OITO",
+              "artist": "Joca Martins"
+            },
+            {
+              "title": "LAMENTO DE POBRE",
+              "artist": "Baitaca"
+            },
+            {
+              "title": "MEUS AMORES",
+              "artist": "Joca Martins"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "porca-veia--baile-da-serra",
+          "trackId": 517825662,
+          "altTrackIds": [
+            452913782,
+            604441682,
+            2893195281,
+            3066313841,
+            3123066731,
+            3214287321,
+            3221866041,
+            3296389111
+          ],
+          "title": "BAILE DA SERRA",
+          "artist": "Porca Véia",
+          "options": [
+            {
+              "title": "BAILE DA SERRA",
+              "artist": "Porca Véia"
+            },
+            {
+              "title": "LEMBRANÇAS",
+              "artist": "Porca Véia"
+            },
+            {
+              "title": "Percalços da Vida",
+              "artist": "Grupo Carqueja"
+            },
+            {
+              "title": "Pé No Estribo",
+              "artist": "Cristiano Quevedo"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "gaucho-da-fronteira--churrasco-na-brasa",
+          "trackId": 849477682,
+          "altTrackIds": [],
+          "title": "Churrasco na Brasa",
+          "artist": "Gaúcho da Fronteira",
+          "options": [
+            {
+              "title": "Churrasco na Brasa",
+              "artist": "Gaúcho da Fronteira"
+            },
+            {
+              "title": "O SUL POR VIDA",
+              "artist": "Neto Fagundes"
+            },
+            {
+              "title": "Adeus Mariana",
+              "artist": "Oswaldir e Carlos Magrão"
+            },
+            {
+              "title": "Lobisomem do Arvorado",
+              "artist": "Mano Lima"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "grupo-rodeio--iguaria-campeira",
+          "trackId": 430228022,
+          "altTrackIds": [
+            423115982,
+            482761442
+          ],
+          "title": "Iguaria Campeira",
+          "artist": "Grupo Rodeio",
+          "options": [
+            {
+              "title": "Iguaria Campeira",
+              "artist": "Grupo Rodeio"
+            },
+            {
+              "title": "A Doma de um Amor Perfeito",
+              "artist": "Os 4 Gaudérios"
+            },
+            {
+              "title": "Abram Cancha Pro Rio Grande",
+              "artist": "Grupo Rodeio"
+            },
+            {
+              "title": "CANTO ALEGRETENSE",
+              "artist": "Joca Martins"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "teixeirinha--tordilho-negro",
+          "trackId": 12334652,
+          "altTrackIds": [
+            14644751
+          ],
+          "title": "Tordilho negro",
+          "artist": "Teixeirinha",
+          "options": [
+            {
+              "title": "Regresso Farroupilha",
+              "artist": "Cristiano Quevedo"
+            },
+            {
+              "title": "Adeus Mariana",
+              "artist": "Gaúcho da Fronteira"
+            },
+            {
+              "title": "Tordilho negro",
+              "artist": "Teixeirinha"
+            },
+            {
+              "title": "Praga",
+              "artist": "Sandro Coelho"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
     }
   }
 }

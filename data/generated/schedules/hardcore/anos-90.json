@@ -17138,6 +17138,425 @@
           "clipStart": 3
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "engenheiros-do-hawaii--o-papa-e-pop",
+          "trackId": 13252217,
+          "altTrackIds": [
+            70086904,
+            72290896,
+            122316416,
+            685828332,
+            1564486132,
+            1564486882,
+            1564488342
+          ],
+          "title": "O Papa é Pop",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Virgulóides",
+            "Ultraje a Rigor",
+            "Engenheiros do Hawaii",
+            "Titãs"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones",
+            "3 X 4",
+            "Toda Forma De Poder",
+            "O Papa é Pop"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        },
+        {
+          "songId": "planet-hemp--dig-dig-dig-hempa",
+          "trackId": 144735120,
+          "altTrackIds": [
+            137275250,
+            437571402
+          ],
+          "title": "Dig Dig Dig (Hempa)",
+          "artist": "Planet Hemp",
+          "artistOptions": [
+            "MC Marcinho",
+            "Gabriel o Pensador",
+            "Sampa Crew",
+            "Planet Hemp"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Fazendo a Cabeça",
+            "Legalize Já Versão 2017",
+            "Dig Dig Dig (Hempa)",
+            "Ex-Quadrilha da Fumaça"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 4
+        },
+        {
+          "songId": "mc-marcinho--princesa",
+          "trackId": 553853792,
+          "altTrackIds": [
+            1336105912
+          ],
+          "title": "Princesa",
+          "artist": "MC Marcinho",
+          "artistOptions": [
+            "Planet Hemp",
+            "MC Marcinho",
+            "Claudinho & Buchecha",
+            "Sampa Crew"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Princesa",
+            "Favela",
+            "Quero Seu Amor",
+            "Garota Nota 100"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 14
+        },
+        {
+          "songId": "nenhum-de-nos--o-astronauta-de-marmore-starman",
+          "trackId": 16988518,
+          "altTrackIds": [
+            142337041,
+            142337055,
+            142337057,
+            142337059,
+            142337061,
+            4139165441
+          ],
+          "title": "O Astronauta de Mármore (Starman)",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Titãs",
+            "Nenhum de Nós",
+            "Legião Urbana",
+            "Rita Lee"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Um Girassol Da Cor Do Seu Cabelo",
+            "Camila, Camila",
+            "O Astronauta de Mármore (Starman)",
+            "Sobre o Tempo"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 9
+        },
+        {
+          "songId": "katinguele--recado-a-minha-amada",
+          "trackId": 112580446,
+          "altTrackIds": [
+            540876522,
+            564336182,
+            1713852117,
+            1957722967,
+            1959963657,
+            2681070162,
+            3164337541,
+            3508964341
+          ],
+          "title": "Recado a minha amada",
+          "artist": "Katinguelê",
+          "artistOptions": [
+            "Katinguelê",
+            "Os Morenos",
+            "Karametade",
+            "Soweto"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Minha deusa",
+            "Recado a minha amada",
+            "Mundo dos sonhos",
+            "No compasso do criador"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "leonardo--eu-juro",
+          "trackId": 826866232,
+          "altTrackIds": [
+            2387443805
+          ],
+          "title": "Eu Juro",
+          "artist": "Leonardo",
+          "artistOptions": [
+            "Chrystian & Ralf",
+            "Leonardo",
+            "Roberta Miranda",
+            "João Paulo & Daniel"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Decida",
+            "Eu Juro",
+            "Não Aprendi A Dizer Adeus",
+            "Último Adeus"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 12
+        },
+        {
+          "songId": "banda-calypso--dancando-calypso",
+          "trackId": 1742369787,
+          "altTrackIds": [
+            2812439012
+          ],
+          "title": "Dançando Calypso",
+          "artist": "Banda Calypso",
+          "artistOptions": [
+            "Daniel",
+            "João Mineiro & Marciano",
+            "Roberta Miranda",
+            "Banda Calypso"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Dançando Calypso",
+            "Vamos Ficar de Bem",
+            "Passe de Mágica",
+            "Vem Meu Amor (Xa na na)"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "lenine--jack-soul-brasileiro",
+          "trackId": 72227516,
+          "altTrackIds": [
+            93115328,
+            3252882701,
+            3260899231
+          ],
+          "title": "Jack Soul Brasileiro",
+          "artist": "Lenine",
+          "artistOptions": [
+            "Marisa Monte",
+            "Gilberto Gil",
+            "Lenine",
+            "Ney Matogrosso"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Simples Assim",
+            "O Silêncio Das Estrelas",
+            "Leve e Suave",
+            "Jack Soul Brasileiro"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        },
+        {
+          "songId": "terra-samba--ta-tirando-onda",
+          "trackId": 1506805082,
+          "altTrackIds": [
+            2179665,
+            4681758
+          ],
+          "title": "Tá Tirando Onda",
+          "artist": "Terra Samba",
+          "artistOptions": [
+            "Ara Ketu",
+            "Timbalada",
+            "Terra Samba",
+            "Netinho"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Treme Terra",
+            "Tá Tirando Onda",
+            "Carrinho De Mão",
+            "Abc do Terra"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 2
+        },
+        {
+          "songId": "netinho--pra-te-ter-aqui",
+          "trackId": 3060898,
+          "altTrackIds": [
+            3068136,
+            70058299,
+            142343299,
+            526936092,
+            4008164151
+          ],
+          "title": "Pra Te Ter Aqui",
+          "artist": "Netinho",
+          "artistOptions": [
+            "Netinho",
+            "Olodum",
+            "Chiclete com Banana",
+            "Daniela Mercury"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Pra Te Ter Aqui",
+            "Beijo Na Boca",
+            "Fim De Semana",
+            "Estrela Primeira (Amor Eu Fico)"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 5
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "soweto--farol-das-estrelas",
+          "trackId": 3265349,
+          "altTrackIds": [
+            3265780,
+            548257322
+          ],
+          "title": "Farol Das Estrelas",
+          "artist": "Soweto",
+          "artistOptions": [
+            "Exaltasamba",
+            "Kiloucura",
+            "Os Morenos",
+            "Soweto"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Tempo De Aprender",
+            "Fora de Moda",
+            "Farol Das Estrelas",
+            "Refém Do Coração"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        },
+        {
+          "songId": "e-o-tchan--danca-da-cordinha",
+          "trackId": 518490662,
+          "altTrackIds": [
+            518483012,
+            537420522,
+            1516413122,
+            1693004977,
+            1693006457,
+            1693008057
+          ],
+          "title": "Dança Da Cordinha",
+          "artist": "É o Tchan",
+          "artistOptions": [
+            "Banda Beijo",
+            "As Meninas",
+            "É o Tchan",
+            "Chiclete com Banana"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Dança Da Cordinha",
+            "A Nova Loira Do Tchan",
+            "Danca Do Poe Poe",
+            "A Dança Do Bumbum"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 9
+        },
+        {
+          "songId": "chico-buarque--futuros-amantes",
+          "trackId": 559707302,
+          "altTrackIds": [
+            988369,
+            10972641,
+            34952781,
+            43563871,
+            559707422,
+            559707852,
+            577221492,
+            586765392,
+            698433672,
+            2545314271
+          ],
+          "title": "Futuros Amantes",
+          "artist": "Chico Buarque",
+          "artistOptions": [
+            "Gilberto Gil",
+            "Chico Buarque",
+            "Maria Bethânia",
+            "Lenine"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Essa Moça Tá Diferente",
+            "Futuros Amantes",
+            "Construção",
+            "Cotidiano"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "chico-cesar--mama-africa",
+          "trackId": 1739655,
+          "altTrackIds": [
+            12514694,
+            40519571,
+            63990345,
+            87336619,
+            111257186,
+            1392714272,
+            3292467521
+          ],
+          "title": "Mama África",
+          "artist": "Chico César",
+          "artistOptions": [
+            "Ana Carolina",
+            "Chico Buarque",
+            "Chico César",
+            "Ney Matogrosso"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Pensar Em Você",
+            "Dislike",
+            "Mama África",
+            "Deus Me Proteja"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 14
+        },
+        {
+          "songId": "los-hermanos--primavera",
+          "trackId": 13305152,
+          "altTrackIds": [
+            62224581
+          ],
+          "title": "Primavera",
+          "artist": "Los Hermanos",
+          "artistOptions": [
+            "Los Hermanos",
+            "Titãs",
+            "Engenheiros do Hawaii",
+            "Barão Vermelho"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Sentimental",
+            "Anna Júlia",
+            "Conversa de Botas Batidas",
+            "Primavera"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        }
+      ]
     }
   }
 }

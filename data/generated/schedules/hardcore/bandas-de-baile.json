@@ -14833,6 +14833,379 @@
           "clipStart": 15
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "champion--e-so-dizer-o-preco",
+          "trackId": 1771199077,
+          "altTrackIds": [
+            1945689567,
+            2235617767,
+            2732415491
+          ],
+          "title": "É Só Dizer o Preço",
+          "artist": "Champion",
+          "artistOptions": [
+            "Banda Modelo",
+            "Flávio Dalcin e Banda Ouro",
+            "Passarela",
+            "Champion"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "É Só Dizer o Preço",
+            "Batom 24 Horas",
+            "Paixão Bandida",
+            "Dois Amigos"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 2
+        },
+        {
+          "songId": "os-atuais--moca",
+          "trackId": 3227974441,
+          "altTrackIds": [],
+          "title": "Moça",
+          "artist": "Os Atuais",
+          "artistOptions": [
+            "Musical JM",
+            "Portal da Serra",
+            "Porto do Som",
+            "Os Atuais"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Moça",
+            "Mississipi",
+            "Do Outro Lado da Cidade",
+            "Fim De Semana"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 5
+        },
+        {
+          "songId": "corpo-e-alma--gotas-de-amor",
+          "trackId": 2414542405,
+          "altTrackIds": [],
+          "title": "Gotas de Amor",
+          "artist": "Corpo e Alma",
+          "artistOptions": [
+            "Musical San Francisco",
+            "San Marino",
+            "Corpo e Alma",
+            "G10"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Nosso Amor Terminou (Corpo e Alma 50 anos)",
+            "Gotas de Amor",
+            "Mega Funk Perigosa e Linda",
+            "Data Especial"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 4
+        },
+        {
+          "songId": "wilceu-pause--o-primeiro-aviao",
+          "trackId": 2152947587,
+          "altTrackIds": [],
+          "title": "O Primeiro Avião",
+          "artist": "Wilceu Pause",
+          "artistOptions": [
+            "Porto do Som",
+            "Corpo e Alma",
+            "Sétimo Sentido",
+            "Wilceu Pause"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "O Primeiro Avião",
+            "Como eu te quero - Dance",
+            "Você Fica Ou Vai",
+            "Guarde Seu Amor Só Para Mim"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 9
+        },
+        {
+          "songId": "banda-modelo--perdi-o-onibus-do-baile",
+          "trackId": 422097162,
+          "altTrackIds": [],
+          "title": "Perdi o Ônibus do Baile",
+          "artist": "Banda Modelo",
+          "artistOptions": [
+            "Musical Festerê",
+            "Passarela",
+            "Banda Modelo",
+            "Indústria Musical"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Pedaço de Papel",
+            "Se Eu Não Tivesse Bloqueado",
+            "Indecisão",
+            "Perdi o Ônibus do Baile"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 15
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "nave-som--eu-vou-eu-volto",
+          "trackId": 3992975301,
+          "altTrackIds": [],
+          "title": "Eu Vou Eu Volto",
+          "artist": "Nave Som",
+          "artistOptions": [
+            "Pérola Negra",
+            "Destaque Nacional",
+            "Nave Som",
+            "Sétimo Sentido"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "É Sério",
+            "Eu Vou Eu Volto",
+            "Por Essas e Outras",
+            "Uma Dose Pra Lembrar"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "rainha-musical--teu-nome-na-boca",
+          "trackId": 3876527281,
+          "altTrackIds": [],
+          "title": "Teu Nome na Boca",
+          "artist": "Rainha Musical",
+          "artistOptions": [
+            "Musical San Francisco",
+            "Musical JM",
+            "Passarela",
+            "Rainha Musical"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "A Moça do Supermercado",
+            "Se Essa Boca Fosse Minha",
+            "Teu Nome na Boca",
+            "Jbl"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "os-atuais--amada-minha",
+          "trackId": 2457688035,
+          "altTrackIds": [
+            2457916415,
+            3226072471,
+            3227974391,
+            3886715721
+          ],
+          "title": "Amada Minha",
+          "artist": "Os Atuais",
+          "artistOptions": [
+            "Indústria Musical",
+            "Os Atuais",
+            "Passarela",
+            "G10"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Antes de Ir Embora",
+            "Barco Do Amor",
+            "Rio Azul",
+            "Amada Minha"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 7
+        },
+        {
+          "songId": "corpo-e-alma--eu-vou-embora",
+          "trackId": 1110553082,
+          "altTrackIds": [
+            3142897791
+          ],
+          "title": "Eu Vou Embora",
+          "artist": "Corpo e Alma",
+          "artistOptions": [
+            "Indústria Musical",
+            "Corpo e Alma",
+            "Musical Festerê",
+            "Porto do Som"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Nosso Amor Terminou (Corpo e Alma 50 anos)",
+            "Eu Vou Embora",
+            "Ta Faltando Beijos",
+            "Aquela dos Olhos Negros"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 4
+        },
+        {
+          "songId": "champion--batom-24-horas",
+          "trackId": 1771199177,
+          "altTrackIds": [
+            429724582,
+            478381952,
+            1945689507,
+            2238726757,
+            2732415591
+          ],
+          "title": "Batom 24 Horas",
+          "artist": "Champion",
+          "artistOptions": [
+            "Rota Luminosa",
+            "G10",
+            "Champion",
+            "Corpo e Alma"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Dois Amigos",
+            "Onde Anda Minha Namorada",
+            "É Só Dizer o Preço",
+            "Batom 24 Horas"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 2
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "setimo-sentido--abc-do-meu-viver",
+          "trackId": 4138845461,
+          "altTrackIds": [],
+          "title": "Abc do Meu Viver",
+          "artist": "Sétimo Sentido",
+          "artistOptions": [
+            "Portal da Serra",
+            "Nave Som",
+            "Musical JM",
+            "Sétimo Sentido"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Toalha Molhada",
+            "O Gosto de Amar",
+            "Química do Amor",
+            "Abc do Meu Viver"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        },
+        {
+          "songId": "flor-da-serra--fiasco-no-bar",
+          "trackId": 2153080297,
+          "altTrackIds": [
+            3413527701
+          ],
+          "title": "Fiasco no Bar",
+          "artist": "Flor da Serra",
+          "artistOptions": [
+            "Flor da Serra",
+            "Sétimo Sentido",
+            "Nave Som",
+            "Musical JM"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Uma Mulher Quando Ama",
+            "Pra Te Fazer Lembrar",
+            "Café é Igual Mulher",
+            "Fiasco no Bar"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        },
+        {
+          "songId": "os-atuais--fim-de-semana",
+          "trackId": 2457688125,
+          "altTrackIds": [
+            474455092,
+            2457916395,
+            3226072411,
+            3227974331,
+            3886715811
+          ],
+          "title": "Fim De Semana",
+          "artist": "Os Atuais",
+          "artistOptions": [
+            "Rota Luminosa",
+            "Os Atuais",
+            "Champion",
+            "Pérola Negra"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Rio Azul",
+            "Rosto Desmaquiado",
+            "Paloma Blanca",
+            "Fim De Semana"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        },
+        {
+          "songId": "musical-jm--meu-nome-nao-e-pedro",
+          "trackId": 1812249167,
+          "altTrackIds": [
+            445910552,
+            1812222737
+          ],
+          "title": "Meu Nome Não É Pedro",
+          "artist": "Musical JM",
+          "artistOptions": [
+            "Musical JM",
+            "Pérola Negra",
+            "Flor da Serra",
+            "Nave Som"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Primeiro Baile",
+            "Pegando o Ônibus",
+            "O Último Baile",
+            "Meu Nome Não É Pedro"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        },
+        {
+          "songId": "corpo-e-alma--para-nao-fala",
+          "trackId": 1027417232,
+          "altTrackIds": [
+            1367868452,
+            2339415655
+          ],
+          "title": "Pára Não Fala",
+          "artist": "Corpo e Alma",
+          "artistOptions": [
+            "Rogério Magrão e Banda",
+            "Corpo e Alma",
+            "Flávio Dalcin e Banda Ouro",
+            "Pérola Negra"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Pára Não Fala",
+            "Aquela dos Olhos Negros",
+            "Nosso Amor Terminou (Corpo e Alma 50 anos)",
+            "Três Vícios"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 5
+        }
+      ]
     }
   }
 }

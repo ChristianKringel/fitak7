@@ -18352,6 +18352,458 @@
           "answerIndex": 1
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "luisa-sonza--modo-turbo",
+          "trackId": 1262398772,
+          "altTrackIds": [
+            1177800012,
+            1537412492
+          ],
+          "title": "MODO TURBO",
+          "artist": "Luísa Sonza",
+          "options": [
+            {
+              "title": "Sagrado Profano",
+              "artist": "Luísa Sonza"
+            },
+            {
+              "title": "Aí Eu Bebo",
+              "artist": "Maiara & Maraisa"
+            },
+            {
+              "title": "Músicas de amor nunca mais",
+              "artist": "BK'"
+            },
+            {
+              "title": "MODO TURBO",
+              "artist": "Luísa Sonza"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "ana-castela--solteiro-forcado-boiadeira-internacional",
+          "trackId": 2324778865,
+          "altTrackIds": [
+            2424114085
+          ],
+          "title": "Solteiro Forçado (Boiadeira Internacional)",
+          "artist": "Ana Castela",
+          "options": [
+            {
+              "title": "Cantada Boba",
+              "artist": "Jorge & Mateus"
+            },
+            {
+              "title": "Xonei",
+              "artist": "Jorge & Mateus"
+            },
+            {
+              "title": "Solteiro Forçado (Boiadeira Internacional)",
+              "artist": "Ana Castela"
+            },
+            {
+              "title": "Weak",
+              "artist": "Vintage Culture"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "ze-vaqueiro--pergunta-boba",
+          "trackId": 3648071202,
+          "altTrackIds": [],
+          "title": "Pergunta Boba",
+          "artist": "Zé Vaqueiro",
+          "options": [
+            {
+              "title": "Pergunta Boba",
+              "artist": "Zé Vaqueiro"
+            },
+            {
+              "title": "Maliciosa",
+              "artist": "Ludmilla"
+            },
+            {
+              "title": "Cacos De Vidro (sample: Esperar pra Ver)",
+              "artist": "BK'"
+            },
+            {
+              "title": "Termina Comigo Antes",
+              "artist": "Gusttavo Lima"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "mari-fernandez--pagina-de-ex",
+          "trackId": 2806948292,
+          "altTrackIds": [
+            2755387101,
+            3113633661,
+            3207270701,
+            3302725601,
+            3723051052,
+            3759193782,
+            4083927171
+          ],
+          "title": "Página De Ex",
+          "artist": "Mari Fernandez",
+          "options": [
+            {
+              "title": "Não Era O Vinho",
+              "artist": "Mari Fernandez"
+            },
+            {
+              "title": "Preservê",
+              "artist": "Gaab"
+            },
+            {
+              "title": "Será",
+              "artist": "Lagum"
+            },
+            {
+              "title": "Página De Ex",
+              "artist": "Mari Fernandez"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "murilo-huff--deixa-eu",
+          "trackId": 3486261391,
+          "altTrackIds": [
+            3772530832
+          ],
+          "title": "Deixa Eu",
+          "artist": "Murilo Huff",
+          "options": [
+            {
+              "title": "Não Sei Se Tô Solteiro",
+              "artist": "Matheus & Kauan"
+            },
+            {
+              "title": "Deixa Eu",
+              "artist": "Murilo Huff"
+            },
+            {
+              "title": "penumbra",
+              "artist": "Djonga"
+            },
+            {
+              "title": "Qual é seu desejo?",
+              "artist": "Tz da Coronel"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "ivete-sangalo--por-inteiro",
+          "trackId": 3650995182,
+          "altTrackIds": [
+            3567275441,
+            3593267932
+          ],
+          "title": "Por Inteiro",
+          "artist": "Ivete Sangalo",
+          "options": [
+            {
+              "title": "Coração de Vaqueiro",
+              "artist": "João Gomes"
+            },
+            {
+              "title": "Leão",
+              "artist": "Xamã"
+            },
+            {
+              "title": "Por Inteiro",
+              "artist": "Ivete Sangalo"
+            },
+            {
+              "title": "Lembrei de Nós",
+              "artist": "João Gomes"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "gustavo-mioto--despedida-de-casal",
+          "trackId": 1302897002,
+          "altTrackIds": [
+            1143565352,
+            1196159482,
+            1668041342,
+            2064180217,
+            2330276745,
+            2644045292,
+            3033498891,
+            3138993801,
+            3450852721
+          ],
+          "title": "Despedida De Casal",
+          "artist": "Gustavo Mioto",
+          "options": [
+            {
+              "title": "Talvez você precise de mim",
+              "artist": "Veigh"
+            },
+            {
+              "title": "Despedida De Casal",
+              "artist": "Gustavo Mioto"
+            },
+            {
+              "title": "Pergunta Boba",
+              "artist": "Zé Vaqueiro"
+            },
+            {
+              "title": "Gratidão",
+              "artist": "L7nnon"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "matue--backstage",
+          "trackId": 3700579852,
+          "altTrackIds": [],
+          "title": "BACKSTAGE",
+          "artist": "Matuê",
+          "options": [
+            {
+              "title": "BACKSTAGE",
+              "artist": "Matuê"
+            },
+            {
+              "title": "Ele É Ele, Eu Sou Eu",
+              "artist": "Wesley Safadão"
+            },
+            {
+              "title": "Mó Loucura",
+              "artist": "Ivete Sangalo"
+            },
+            {
+              "title": "Deixa Eu",
+              "artist": "Murilo Huff"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "ana-gabriela--nao-te-largo-nao-te-troco",
+          "trackId": 999664722,
+          "altTrackIds": [
+            2483812751,
+            2531318161
+          ],
+          "title": "Não Te Largo, Não Te Troco",
+          "artist": "Ana Gabriela",
+          "options": [
+            {
+              "title": "Choro, Gelo e Gin",
+              "artist": "Mari Fernandez"
+            },
+            {
+              "title": "Não Te Largo, Não Te Troco",
+              "artist": "Ana Gabriela"
+            },
+            {
+              "title": "No Escuro",
+              "artist": "Ana Gabriela"
+            },
+            {
+              "title": "Coração e Cadeado",
+              "artist": "Pixote"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "marina-sena--numa-ilha",
+          "trackId": 3285897981,
+          "altTrackIds": [
+            3105231981,
+            3215929791,
+            3215929801,
+            3564332371,
+            4252826861
+          ],
+          "title": "Numa Ilha",
+          "artist": "Marina Sena",
+          "options": [
+            {
+              "title": "SOLITÁRIO",
+              "artist": "MC Cabelinho"
+            },
+            {
+              "title": "Cabelo De Anjo",
+              "artist": "Melim"
+            },
+            {
+              "title": "Numa Ilha",
+              "artist": "Marina Sena"
+            },
+            {
+              "title": "Interessante",
+              "artist": "Ferrugem"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "thiaguinho--em-busca-da-minha-sorte",
+          "trackId": 2728135791,
+          "altTrackIds": [
+            2728135861,
+            2816364782,
+            2951101141,
+            3127043371
+          ],
+          "title": "Em Busca Da Minha Sorte",
+          "artist": "Thiaguinho",
+          "options": [
+            {
+              "title": "Seja Ex",
+              "artist": "Henrique & Juliano"
+            },
+            {
+              "title": "Em Busca Da Minha Sorte",
+              "artist": "Thiaguinho"
+            },
+            {
+              "title": "Melhor Só",
+              "artist": "Kayblack"
+            },
+            {
+              "title": "Proteção de Tela",
+              "artist": "Tarcísio do Acordeon"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "guilherme-e-benuto--grau-de-maluca",
+          "trackId": 3546991501,
+          "altTrackIds": [
+            3427845441
+          ],
+          "title": "Grau de Maluca",
+          "artist": "Guilherme & Benuto",
+          "options": [
+            {
+              "title": "20 Ligações",
+              "artist": "Baco Exu do Blues"
+            },
+            {
+              "title": "Suposto Namorado",
+              "artist": "Turma do Pagode"
+            },
+            {
+              "title": "Grau de Maluca",
+              "artist": "Guilherme & Benuto"
+            },
+            {
+              "title": "Fechando o Circo",
+              "artist": "Guilherme & Benuto"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "mc-ryan-sp--namora-ai",
+          "trackId": 2046781487,
+          "altTrackIds": [
+            2057306007
+          ],
+          "title": "Namora Aí",
+          "artist": "MC Ryan SP",
+          "options": [
+            {
+              "title": "Suposto Namorado",
+              "artist": "Turma do Pagode"
+            },
+            {
+              "title": "Mentira Estampada",
+              "artist": "Wesley Safadão"
+            },
+            {
+              "title": "Namora Aí",
+              "artist": "MC Ryan SP"
+            },
+            {
+              "title": "Tu Xera",
+              "artist": "Wesley Safadão"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "jeninho--peao-todo-tatuado",
+          "trackId": 3893226711,
+          "altTrackIds": [
+            3893257681
+          ],
+          "title": "Peão Todo Tatuado",
+          "artist": "Jeninho",
+          "options": [
+            {
+              "title": "Veneno",
+              "artist": "Murilo Huff"
+            },
+            {
+              "title": "Alguns Defeitos",
+              "artist": "Léo Foguete"
+            },
+            {
+              "title": "Fé",
+              "artist": "Iza"
+            },
+            {
+              "title": "Peão Todo Tatuado",
+              "artist": "Jeninho"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "filipe-ret--kgl-s",
+          "trackId": 3450782901,
+          "altTrackIds": [
+            3463709231
+          ],
+          "title": "KGL's",
+          "artist": "Filipe Ret",
+          "options": [
+            {
+              "title": "Amor Livre",
+              "artist": "Filipe Ret"
+            },
+            {
+              "title": "KGL's",
+              "artist": "Filipe Ret"
+            },
+            {
+              "title": "Facas",
+              "artist": "Diego & Victor Hugo"
+            },
+            {
+              "title": "Lembrei de Nós",
+              "artist": "João Gomes"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
     }
   }
 }

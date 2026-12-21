@@ -19012,6 +19012,481 @@
           "answerIndex": 2
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "falamansa--xote-dos-milagres",
+          "trackId": 96003894,
+          "altTrackIds": [
+            96005670,
+            96218280,
+            98593120,
+            2552989722,
+            2812903752,
+            3294467451,
+            4005363531
+          ],
+          "title": "Xote Dos Milagres",
+          "artist": "Falamansa",
+          "options": [
+            {
+              "title": "Xote Dos Milagres",
+              "artist": "Falamansa"
+            },
+            {
+              "title": "Epitáfio",
+              "artist": "Titãs"
+            },
+            {
+              "title": "Além do Horizonte",
+              "artist": "Jota Quest"
+            },
+            {
+              "title": "Zaroia",
+              "artist": "O Surto"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "gabriel-o-pensador--racismo-e-burrice",
+          "trackId": 15283350,
+          "altTrackIds": [],
+          "title": "Racismo é Burrice",
+          "artist": "Gabriel o Pensador",
+          "options": [
+            {
+              "title": "Que Ves",
+              "artist": "Tihuana"
+            },
+            {
+              "title": "Racismo é Burrice",
+              "artist": "Gabriel o Pensador"
+            },
+            {
+              "title": "Como Um Anjo",
+              "artist": "César Menotti & Fabiano"
+            },
+            {
+              "title": "Ciumenta",
+              "artist": "César Menotti & Fabiano"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "diogo-nogueira--espelho",
+          "trackId": 3251287801,
+          "altTrackIds": [],
+          "title": "Espelho",
+          "artist": "Diogo Nogueira",
+          "options": [
+            {
+              "title": "A Santa",
+              "artist": "Parangolé"
+            },
+            {
+              "title": "Espelho",
+              "artist": "Diogo Nogueira"
+            },
+            {
+              "title": "Rebolation",
+              "artist": "Parangolé"
+            },
+            {
+              "title": "Tropa De Elite",
+              "artist": "Tihuana"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "claudia-leitte--beijar-na-boca",
+          "trackId": 2238664,
+          "altTrackIds": [
+            5137003,
+            24951571,
+            64107759
+          ],
+          "title": "Beijar Na Boca",
+          "artist": "Claudia Leitte",
+          "options": [
+            {
+              "title": "Aonde Quer Que Eu Vá",
+              "artist": "Os Paralamas do Sucesso"
+            },
+            {
+              "title": "Beijar Na Boca",
+              "artist": "Claudia Leitte"
+            },
+            {
+              "title": "Sem Parar",
+              "artist": "Fat Family"
+            },
+            {
+              "title": "Pra Onde For, Me Leve",
+              "artist": "Fat Family"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "rionegro-e-solimoes--lenha",
+          "trackId": 691647192,
+          "altTrackIds": [
+            406496162,
+            1222674822,
+            2586834372,
+            3360577331
+          ],
+          "title": "Lenha",
+          "artist": "Rionegro & Solimões",
+          "options": [
+            {
+              "title": "Outra Noite Que Se Vai",
+              "artist": "Armandinho"
+            },
+            {
+              "title": "Me Adora",
+              "artist": "Pitty"
+            },
+            {
+              "title": "Lenha",
+              "artist": "Rionegro & Solimões"
+            },
+            {
+              "title": "Nem Aí",
+              "artist": "Rodriguinho"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "charlie-brown-jr--so-os-loucos-sabem",
+          "trackId": 15738365,
+          "altTrackIds": [
+            1294859172,
+            1509938152,
+            1509945342,
+            2020164657,
+            2020190277,
+            2572113112,
+            2864259812,
+            2864260132
+          ],
+          "title": "Só Os Loucos Sabem",
+          "artist": "Charlie Brown Jr.",
+          "options": [
+            {
+              "title": "Só Os Loucos Sabem",
+              "artist": "Charlie Brown Jr."
+            },
+            {
+              "title": "Voz no Ouvido",
+              "artist": "Pedro Mariano"
+            },
+            {
+              "title": "Quando A Chuva Passar",
+              "artist": "Ivete Sangalo"
+            },
+            {
+              "title": "Quase Amor",
+              "artist": "Pedro Mariano"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "babado-novo--amor-perfeito",
+          "trackId": 44419081,
+          "altTrackIds": [
+            4669566,
+            10394782,
+            71650840,
+            437103142,
+            2317478025
+          ],
+          "title": "Amor Perfeito",
+          "artist": "Babado Novo",
+          "options": [
+            {
+              "title": "Tô por Aí",
+              "artist": "Rionegro & Solimões"
+            },
+            {
+              "title": "Amor Perfeito",
+              "artist": "Babado Novo"
+            },
+            {
+              "title": "Dia Perfeito",
+              "artist": "Cachorro Grande"
+            },
+            {
+              "title": "Lenha",
+              "artist": "Rionegro & Solimões"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "zeca-pagodinho--deixa-a-vida-me-levar",
+          "trackId": 519125932,
+          "altTrackIds": [
+            15425726,
+            16477138,
+            112660002,
+            400733962,
+            720627192,
+            725664842,
+            725664882,
+            2846560522
+          ],
+          "title": "Deixa A Vida Me Levar",
+          "artist": "Zeca Pagodinho",
+          "options": [
+            {
+              "title": "Amor pra recomeçar",
+              "artist": "Frejat"
+            },
+            {
+              "title": "Segredos",
+              "artist": "Frejat"
+            },
+            {
+              "title": "Brilha La Luna",
+              "artist": "Rouge"
+            },
+            {
+              "title": "Deixa A Vida Me Levar",
+              "artist": "Zeca Pagodinho"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "klb--a-dor-desse-amor",
+          "trackId": 1006222812,
+          "altTrackIds": [
+            1103769642,
+            1111566562,
+            1781983967,
+            2586845242
+          ],
+          "title": "A Dor Desse Amor",
+          "artist": "KLB",
+          "options": [
+            {
+              "title": "A Dor Desse Amor",
+              "artist": "KLB"
+            },
+            {
+              "title": "Alta Estação",
+              "artist": "Aviões do Forró"
+            },
+            {
+              "title": "Um Minuto Para O Fim Do Mundo",
+              "artist": "CPM 22"
+            },
+            {
+              "title": "Ela Não Está Aqui",
+              "artist": "KLB"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "pitty--equalize",
+          "trackId": 95987830,
+          "altTrackIds": [
+            95987712,
+            1148121772,
+            1257635242,
+            2578279922,
+            2630690432,
+            2654658772
+          ],
+          "title": "Equalize",
+          "artist": "Pitty",
+          "options": [
+            {
+              "title": "Não Dá Pra Resistir (Irresistable)",
+              "artist": "Rouge"
+            },
+            {
+              "title": "Equalize",
+              "artist": "Pitty"
+            },
+            {
+              "title": "Brilha La Luna",
+              "artist": "Rouge"
+            },
+            {
+              "title": "Racismo é Burrice",
+              "artist": "Gabriel o Pensador"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "pedro-mariano--quase-amor",
+          "trackId": 3559256991,
+          "altTrackIds": [
+            3041224
+          ],
+          "title": "Quase Amor",
+          "artist": "Pedro Mariano",
+          "options": [
+            {
+              "title": "Contregum",
+              "artist": "Psirico"
+            },
+            {
+              "title": "Reinventar",
+              "artist": "Belo"
+            },
+            {
+              "title": "Pra Ver o Sol Brilhar",
+              "artist": "Belo"
+            },
+            {
+              "title": "Quase Amor",
+              "artist": "Pedro Mariano"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "bruno-e-marrone--por-um-minuto-por-un-minuto",
+          "trackId": 13304717,
+          "altTrackIds": [
+            13304049,
+            70024828,
+            106542172,
+            135869770,
+            963118822,
+            2752443711
+          ],
+          "title": "Por um Minuto (Por un Minuto)",
+          "artist": "Bruno & Marrone",
+          "options": [
+            {
+              "title": "Berreco",
+              "artist": "Claudinho & Buchecha"
+            },
+            {
+              "title": "Por um Minuto (Por un Minuto)",
+              "artist": "Bruno & Marrone"
+            },
+            {
+              "title": "Pega Ladrão!",
+              "artist": "Gabriel o Pensador"
+            },
+            {
+              "title": "Encostar na Tua",
+              "artist": "Ana Carolina"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "diogo-nogueira--to-fazendo-a-minha-parte",
+          "trackId": 3851924,
+          "altTrackIds": [
+            79083769
+          ],
+          "title": "Tô Fazendo A Minha Parte",
+          "artist": "Diogo Nogueira",
+          "options": [
+            {
+              "title": "Sem Você",
+              "artist": "Paula Fernandes"
+            },
+            {
+              "title": "Hidropônica",
+              "artist": "Forfun"
+            },
+            {
+              "title": "Tô Fazendo A Minha Parte",
+              "artist": "Diogo Nogueira"
+            },
+            {
+              "title": "Jeito De Mato",
+              "artist": "Paula Fernandes"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "biquini-cavadao--o-astronauta-de-marmore",
+          "trackId": 432832362,
+          "altTrackIds": [],
+          "title": "O Astronauta de Mármore",
+          "artist": "Biquini Cavadão",
+          "options": [
+            {
+              "title": "Nem Mais uma Dúvida",
+              "artist": "Zezé Di Camargo & Luciano"
+            },
+            {
+              "title": "Totalmente Demais",
+              "artist": "Perlla"
+            },
+            {
+              "title": "Fim De Tarde",
+              "artist": "Fat Family"
+            },
+            {
+              "title": "O Astronauta de Mármore",
+              "artist": "Biquini Cavadão"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "jeito-moleque--eu-nunca-amei-assim",
+          "trackId": 670826902,
+          "altTrackIds": [
+            101033984,
+            380065721,
+            440294012,
+            2016091587,
+            2136240167,
+            2294931375,
+            3188988921,
+            3496937751
+          ],
+          "title": "Eu Nunca Amei Assim",
+          "artist": "Jeito Moleque",
+          "options": [
+            {
+              "title": "Tô Mal",
+              "artist": "Rionegro & Solimões"
+            },
+            {
+              "title": "A Amizade É Tudo",
+              "artist": "Jeito Moleque"
+            },
+            {
+              "title": "Saber Voar",
+              "artist": "Chimarruts"
+            },
+            {
+              "title": "Eu Nunca Amei Assim",
+              "artist": "Jeito Moleque"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
     }
   }
 }

@@ -16116,6 +16116,399 @@
           "clipStart": 9
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "jorge-e-mateus--paredes",
+          "trackId": 118424918,
+          "altTrackIds": [
+            2287569197,
+            3909276961
+          ],
+          "title": "Paredes",
+          "artist": "Jorge & Mateus",
+          "artistOptions": [
+            "Marcos & Belutti",
+            "Jorge & Mateus",
+            "Israel & Rodolffo",
+            "Maiara & Maraisa"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Paredes",
+            "Vou Fazer Pirraça",
+            "Haverá Sinais",
+            "Xonei"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "ivete-sangalo--azul-da-cor-do-mar",
+          "trackId": 104274602,
+          "altTrackIds": [],
+          "title": "Azul Da Cor Do Mar",
+          "artist": "Ivete Sangalo",
+          "artistOptions": [
+            "Claudia Leitte",
+            "Léo Santana",
+            "Ivete Sangalo",
+            "Psirico"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Azul Da Cor Do Mar",
+            "Macetando",
+            "Cria Da Ivete",
+            "Por Inteiro"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "mc-loma-e-as-gemeas-lacracao--passinho-do-japones",
+          "trackId": 1567857032,
+          "altTrackIds": [],
+          "title": "Passinho do Japonês",
+          "artist": "MC Loma e as Gêmeas Lacração",
+          "artistOptions": [
+            "MC Loma e as Gêmeas Lacração",
+            "Pocah",
+            "Valesca Popozuda",
+            "MC Carol"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Passinho do Japonês",
+            "Paralisa",
+            "Ela Me Usa e Abusa",
+            "Treme Treme"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 9
+        },
+        {
+          "songId": "sorriso-maroto--ela",
+          "trackId": 1360287582,
+          "altTrackIds": [
+            1360287922,
+            2436043225,
+            2439696485,
+            2517913601,
+            2944825211,
+            3052330461,
+            3057841321,
+            3057842981,
+            3057843481,
+            3258690091,
+            3482839261,
+            3482839581,
+            3718075222,
+            3718090982
+          ],
+          "title": "Ela",
+          "artist": "Sorriso Maroto",
+          "artistOptions": [
+            "Sorriso Maroto",
+            "Turma do Pagode",
+            "Belo",
+            "Dilsinho"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Vai Me Esquecer Também",
+            "Ela",
+            "Sinais",
+            "Não Mereço Ser Amante"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        },
+        {
+          "songId": "marcos-e-belutti--eu-era",
+          "trackId": 357711641,
+          "altTrackIds": [
+            345377621,
+            577634592,
+            963271062,
+            963278532,
+            963284362,
+            963292522,
+            3904294591,
+            3904294671
+          ],
+          "title": "Eu Era",
+          "artist": "Marcos & Belutti",
+          "artistOptions": [
+            "Thaeme & Thiago",
+            "Marcos & Belutti",
+            "Bruno & Marrone",
+            "Paula Fernandes"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Aquele 1%",
+            "Pena Que Cê Já Namora",
+            "Tão Feliz",
+            "Eu Era"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "exaltasamba--fugidinha",
+          "trackId": 100327070,
+          "altTrackIds": [],
+          "title": "Fugidinha",
+          "artist": "Exaltasamba",
+          "artistOptions": [
+            "Sorriso Maroto",
+            "Exaltasamba",
+            "Dilsinho",
+            "Thiaguinho"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "A Carta",
+            "Fugidinha",
+            "Gamei",
+            "Telegrama"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 6
+        },
+        {
+          "songId": "nego-do-borel--me-solta",
+          "trackId": 507073112,
+          "altTrackIds": [],
+          "title": "Me Solta",
+          "artist": "Nego do Borel",
+          "artistOptions": [
+            "MC Guimê",
+            "Nego do Borel",
+            "Valesca Popozuda",
+            "Dennis DJ"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Os Cara do Momento",
+            "Não Me Deixe Sozinho",
+            "Me Solta",
+            "Princesa"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 6
+        },
+        {
+          "songId": "marcelo-falcao--viver",
+          "trackId": 631694392,
+          "altTrackIds": [
+            581156902
+          ],
+          "title": "Viver",
+          "artist": "Marcelo Falcão",
+          "artistOptions": [
+            "Supercombo",
+            "Scalene",
+            "Marcelo Falcão",
+            "Malta"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Legado",
+            "Vitória",
+            "Voar, flutuar",
+            "Viver"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 15
+        },
+        {
+          "songId": "iza--dona-de-mim",
+          "trackId": 487611532,
+          "altTrackIds": [
+            559182752,
+            1263218992,
+            3355324881
+          ],
+          "title": "Dona de mim",
+          "artist": "Iza",
+          "artistOptions": [
+            "Anitta",
+            "Iza",
+            "Banda Uó",
+            "Vitor Kley"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Ginga",
+            "Sem Filtro",
+            "Gueto",
+            "Dona de mim"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 8
+        },
+        {
+          "songId": "cristiano-araujo--efeitos",
+          "trackId": 80685728,
+          "altTrackIds": [
+            33560791,
+            1214854442,
+            1357773032,
+            1389655822,
+            3703565022
+          ],
+          "title": "Efeitos",
+          "artist": "Cristiano Araújo",
+          "artistOptions": [
+            "Naiara Azevedo",
+            "Cristiano Araújo",
+            "João Neto & Frederico",
+            "Lucas Lucco"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "É Com Ela Que Eu Estou",
+            "Você Mudou (Making Love Out Of Nothing At All)",
+            "Efeitos",
+            "Caso Indefinido"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "victor-e-leo--nao-me-perdoei",
+          "trackId": 46239981,
+          "altTrackIds": [
+            62470571,
+            63249878
+          ],
+          "title": "Não Me Perdoei",
+          "artist": "Victor & Leo",
+          "artistOptions": [
+            "Victor & Leo",
+            "Henrique & Diego",
+            "Naiara Azevedo",
+            "Guilherme & Santiago"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Lembranças de Amor",
+            "Amigo Apaixonado",
+            "Não Me Perdoei",
+            "Borboletas"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 14
+        },
+        {
+          "songId": "leo-santana--contatinho",
+          "trackId": 796350812,
+          "altTrackIds": [
+            744602852,
+            951818672,
+            1297498892,
+            3676413862
+          ],
+          "title": "Contatinho",
+          "artist": "Léo Santana",
+          "artistOptions": [
+            "Psirico",
+            "Claudia Leitte",
+            "Léo Santana",
+            "Ivete Sangalo"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Áudio Que Te Entrega",
+            "Contatinho",
+            "Academia",
+            "Marquinha De Fitinha"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 6
+        },
+        {
+          "songId": "jao--essa-eu-fiz-pro-nosso-amor",
+          "trackId": 769508752,
+          "altTrackIds": [
+            1031903622
+          ],
+          "title": "Essa Eu Fiz Pro Nosso Amor",
+          "artist": "Jão",
+          "artistOptions": [
+            "Lexa",
+            "Jão",
+            "Banda Uó",
+            "Pabllo Vittar"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Essa Eu Fiz Pro Nosso Amor",
+            "Por Você",
+            "Eu Sempre Volto",
+            "Pilantra"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 9
+        },
+        {
+          "songId": "henrique-e-juliano--cuida-bem-dela",
+          "trackId": 3878854351,
+          "altTrackIds": [],
+          "title": "Cuida Bem Dela",
+          "artist": "Henrique & Juliano",
+          "artistOptions": [
+            "Maiara & Maraisa",
+            "Zé Neto & Cristiano",
+            "Michel Teló",
+            "Henrique & Juliano"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Cuida Bem Dela",
+            "Logo Logo",
+            "Saudade De Quem Eu Sou",
+            "Última Saudade"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 4
+        },
+        {
+          "songId": "mumuzinho--a-loba",
+          "trackId": 572761302,
+          "altTrackIds": [
+            3054766921
+          ],
+          "title": "A Loba",
+          "artist": "Mumuzinho",
+          "artistOptions": [
+            "Sorriso Maroto",
+            "Mumuzinho",
+            "Imaginasamba",
+            "Turma do Pagode"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "A Loba",
+            "Fechadão Com O Amor",
+            "Eu Mereço Ser Feliz",
+            "A Três"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        }
+      ]
     }
   }
 }

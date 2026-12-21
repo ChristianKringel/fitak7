@@ -15599,6 +15599,427 @@
           "clipStart": 3
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "matheus-e-kauan--gatilho",
+          "trackId": 1682726817,
+          "altTrackIds": [
+            2265318477,
+            2598561602,
+            2660048312,
+            2976688071,
+            3038609891,
+            3136514201
+          ],
+          "title": "Gatilho",
+          "artist": "Matheus & Kauan",
+          "artistOptions": [
+            "Ana Castela",
+            "Zé Felipe",
+            "Matheus & Kauan",
+            "Clayton & Romário"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Pactos",
+            "Gatilho",
+            "Carona",
+            "Não Vitalício (Nunca Mais)"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "nattan--homem-e-homem-moleque-e-moleque",
+          "trackId": 3661339692,
+          "altTrackIds": [
+            3752399592,
+            3890790351,
+            3940726921
+          ],
+          "title": "Homem É Homem, Moleque É Moleque",
+          "artist": "Nattan",
+          "artistOptions": [
+            "Nattan",
+            "Zé Vaqueiro",
+            "Mari Fernandez",
+            "Tarcísio do Acordeon"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Cuidado Que Eu Te Supero",
+            "Aproveita Que Eu Tô Brigado",
+            "Homem É Homem, Moleque É Moleque",
+            "Menina Eu Quero Teu Amor"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 15
+        },
+        {
+          "songId": "leo-santana--zona-de-perigo",
+          "trackId": 2281044897,
+          "altTrackIds": [
+            2074433447,
+            2626431572,
+            2757052521,
+            2829910662,
+            2893604941,
+            2959660691,
+            3138566461,
+            3186642131,
+            3250902371,
+            3676413852,
+            3801885232
+          ],
+          "title": "Zona De Perigo",
+          "artist": "Léo Santana",
+          "artistOptions": [
+            "Mumuzinho",
+            "Léo Santana",
+            "Ivete Sangalo",
+            "Grupo Revelação"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Áudio Que Te Entrega",
+            "Zona De Perigo",
+            "Posturado E Calmo",
+            "Desliza (\"Ólhinho\" No Corpinho)"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "mc-hariel--maca-verde",
+          "trackId": 1097278102,
+          "altTrackIds": [
+            1653587132
+          ],
+          "title": "Maçã Verde",
+          "artist": "MC Hariel",
+          "artistOptions": [
+            "MC Cabelinho",
+            "MC Hariel",
+            "MC Daniel",
+            "MC Ryan SP"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Ilusão (Cracolândia)",
+            "Maçã Verde",
+            "Vida Louca, Bela e Curta",
+            "Lei do Retorno"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 4
+        },
+        {
+          "songId": "leo-foguete--ultima-noite-solo",
+          "trackId": 3145741261,
+          "altTrackIds": [
+            2988266421
+          ],
+          "title": "Última Noite (Solo)",
+          "artist": "Léo Foguete",
+          "artistOptions": [
+            "Felipe Amorim",
+            "Wesley Safadão",
+            "Tarcísio do Acordeon",
+            "Léo Foguete"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Alguns Defeitos",
+            "Deixo",
+            "Última Noite (Solo)",
+            "Cópia Proibida"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 4
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "pixote--coracao-e-cadeado",
+          "trackId": 3608026302,
+          "altTrackIds": [
+            3299377361
+          ],
+          "title": "Coração e Cadeado",
+          "artist": "Pixote",
+          "artistOptions": [
+            "Gaab",
+            "Turma do Pagode",
+            "Pixote",
+            "Dilsinho"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Coração e Cadeado",
+            "Meu Amor",
+            "Insegurança",
+            "Amor e Fé"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "pedro-sampaio--dancarina",
+          "trackId": 1638787832,
+          "altTrackIds": [
+            1656817732,
+            1776731677
+          ],
+          "title": "DANÇARINA",
+          "artist": "Pedro Sampaio",
+          "artistOptions": [
+            "Ludmilla",
+            "MC Cabelinho",
+            "MC Daniel",
+            "Pedro Sampaio"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "DANÇARINA",
+            "SEQUÊNCIA CUNT",
+            "ESCADA DO PRÉDIO",
+            "SEQUÊNCIA FEITICEIRA"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 15
+        },
+        {
+          "songId": "lagum--ninguem-me-ensinou",
+          "trackId": 1551637772,
+          "altTrackIds": [
+            1088891412,
+            2576420042,
+            4060657301
+          ],
+          "title": "NINGUÉM ME ENSINOU",
+          "artist": "Lagum",
+          "artistOptions": [
+            "Vitor Kley",
+            "Gloria Groove",
+            "Lagum",
+            "Marina Sena"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "A Cidade",
+            "NINGUÉM ME ENSINOU",
+            "MUSA DO INVERNO",
+            "CAIXA POSTAL"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 6
+        },
+        {
+          "songId": "diego-e-victor-hugo--facas",
+          "trackId": 1438959482,
+          "altTrackIds": [
+            1100416582,
+            1548243172,
+            1548246662,
+            1548250552,
+            1624617512,
+            2102084207,
+            3041658001,
+            3041662511,
+            3041667711,
+            3041669171,
+            3041673291,
+            3041676441,
+            3340363381
+          ],
+          "title": "Facas",
+          "artist": "Diego & Victor Hugo",
+          "artistOptions": [
+            "Simone Mendes",
+            "George Henrique & Rodrigo",
+            "Luan Santana",
+            "Diego & Victor Hugo"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Errado o Triplo (Ôh Perigo)",
+            "Acabou o Assunto",
+            "Facas",
+            "Camisola e Fio"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "dilsinho--nao-vai-embora",
+          "trackId": 882338722,
+          "altTrackIds": [],
+          "title": "Não Vai Embora",
+          "artist": "Dilsinho",
+          "artistOptions": [
+            "Pixote",
+            "Dilsinho",
+            "Ferrugem",
+            "Grupo Revelação"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Diferentão",
+            "Sou Pagodeiro (Love Yourself)",
+            "Some",
+            "Não Vai Embora"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "diego-e-victor-hugo--desbloqueado",
+          "trackId": 1438959432,
+          "altTrackIds": [
+            1548243182,
+            1548246672,
+            1548250572,
+            2102084157,
+            2367032035,
+            3041657901,
+            3041662381,
+            3041667471,
+            3041668991,
+            3041673151,
+            3041676121,
+            3122852791,
+            3202479911,
+            3340363161
+          ],
+          "title": "Desbloqueado",
+          "artist": "Diego & Victor Hugo",
+          "artistOptions": [
+            "Diego & Victor Hugo",
+            "George Henrique & Rodrigo",
+            "Henrique & Juliano",
+            "Leonardo"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Andar de Baixo",
+            "Entregador de Flor",
+            "Facas",
+            "Desbloqueado"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        },
+        {
+          "songId": "felipe-araujo--eu-nunca-amei-assim",
+          "trackId": 1530479932,
+          "altTrackIds": [
+            1689905477,
+            1694070987,
+            1750150687
+          ],
+          "title": "Eu Nunca Amei Assim",
+          "artist": "Felipe Araújo",
+          "artistOptions": [
+            "Murilo Huff",
+            "George Henrique & Rodrigo",
+            "Maiara & Maraisa",
+            "Felipe Araújo"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Copo Americano",
+            "Amor Da Sua Cama",
+            "A Mala É Falsa",
+            "Eu Nunca Amei Assim"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        },
+        {
+          "songId": "kayblack--melhor-so",
+          "trackId": 2203364927,
+          "altTrackIds": [
+            2206154247
+          ],
+          "title": "Melhor Só",
+          "artist": "Kayblack",
+          "artistOptions": [
+            "Teto",
+            "Jeninho",
+            "Kayblack",
+            "Matuê"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Melhor Só",
+            "Discreto",
+            "Preferida",
+            "FLORES ?"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        },
+        {
+          "songId": "ze-neto-e-cristiano--barulho-do-foguete",
+          "trackId": 2346446755,
+          "altTrackIds": [
+            2471537971,
+            2557357172,
+            3685345852,
+            3685357382,
+            3806996182,
+            3873405251,
+            4081315611
+          ],
+          "title": "Barulho Do Foguete",
+          "artist": "Zé Neto & Cristiano",
+          "artistOptions": [
+            "Gustavo Mioto",
+            "Jorge & Mateus",
+            "Zé Neto & Cristiano",
+            "Diego & Victor Hugo"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Oi Balde",
+            "Barulho Do Foguete",
+            "Escondendo o Ouro",
+            "Plano C"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "jao--por-voce",
+          "trackId": 4170795642,
+          "altTrackIds": [],
+          "title": "Por Você",
+          "artist": "Jão",
+          "artistOptions": [
+            "Jão",
+            "Marina Sena",
+            "Thiago Pantaleão",
+            "Priscilla"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Por Você",
+            "Eu Sempre Volto",
+            "Aurora",
+            "Catedral"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        }
+      ]
     }
   }
 }

@@ -20352,6 +20352,504 @@
           "answerIndex": 2
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "guilherme-arantes--um-dia-um-adeus",
+          "trackId": 13655507,
+          "altTrackIds": [
+            13262233,
+            36527551,
+            61365259,
+            71101591,
+            71381520,
+            101199260,
+            118489382,
+            135370190,
+            135371200,
+            1809891097,
+            1861568377,
+            2442161225
+          ],
+          "title": "Um Dia, Um Adeus",
+          "artist": "Guilherme Arantes",
+          "options": [
+            {
+              "title": "Fui Eu",
+              "artist": "José Augusto"
+            },
+            {
+              "title": "Preciso Me Encontrar",
+              "artist": "Marisa Monte"
+            },
+            {
+              "title": "Sábado",
+              "artist": "José Augusto"
+            },
+            {
+              "title": "Um Dia, Um Adeus",
+              "artist": "Guilherme Arantes"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "milionario-e-jose-rico--sonhei-com-voce",
+          "trackId": 4113598,
+          "altTrackIds": [
+            4112160,
+            4113651,
+            4113663,
+            98836578,
+            3421071601
+          ],
+          "title": "Sonhei com você",
+          "artist": "Milionário & José Rico",
+          "options": [
+            {
+              "title": "Pra dizer adeus",
+              "artist": "Titãs"
+            },
+            {
+              "title": "Se Me Chamar Eu Vou",
+              "artist": "Chiclete com Banana"
+            },
+            {
+              "title": "Homem primata",
+              "artist": "Titãs"
+            },
+            {
+              "title": "Sonhei com você",
+              "artist": "Milionário & José Rico"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "kaoma--melodie-d-amour",
+          "trackId": 309176,
+          "altTrackIds": [
+            3930298,
+            377434111,
+            433287952,
+            461330232,
+            461330282
+          ],
+          "title": "Mélodie d'amour",
+          "artist": "Kaoma",
+          "options": [
+            {
+              "title": "Eu Sou Free",
+              "artist": "Sempre Livre"
+            },
+            {
+              "title": "Menino do Rio",
+              "artist": "Baby do Brasil"
+            },
+            {
+              "title": "Mélodie d'amour",
+              "artist": "Kaoma"
+            },
+            {
+              "title": "Uma Barata Chamada Kafka",
+              "artist": "Inimigos do Rei"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "toquinho--escravo-da-alegria",
+          "trackId": 4675901,
+          "altTrackIds": [
+            68557110,
+            106770268,
+            418597632
+          ],
+          "title": "Escravo Da Alegria",
+          "artist": "Toquinho",
+          "options": [
+            {
+              "title": "Aventura",
+              "artist": "Eduardo Dusek"
+            },
+            {
+              "title": "Escravo Da Alegria",
+              "artist": "Toquinho"
+            },
+            {
+              "title": "Vamos dançar",
+              "artist": "Ed Motta"
+            },
+            {
+              "title": "Lágrimas e chuva",
+              "artist": "Kid Abelha"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "rpm--olhar-43",
+          "trackId": 13265547,
+          "altTrackIds": [
+            13265455,
+            15415956,
+            61307802,
+            61307816,
+            72245911,
+            128595949,
+            2140692497
+          ],
+          "title": "Olhar 43",
+          "artist": "RPM",
+          "options": [
+            {
+              "title": "Dança da Solidão",
+              "artist": "Beth Carvalho"
+            },
+            {
+              "title": "Canção Agalopada",
+              "artist": "Zé Ramalho"
+            },
+            {
+              "title": "Olhar 43",
+              "artist": "RPM"
+            },
+            {
+              "title": "Quando o povo entra na dança",
+              "artist": "Beth Carvalho"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "sempre-livre--eu-sou-free",
+          "trackId": 13340799,
+          "altTrackIds": [
+            345992651
+          ],
+          "title": "Eu Sou Free",
+          "artist": "Sempre Livre",
+          "options": [
+            {
+              "title": "Eu Sou Free",
+              "artist": "Sempre Livre"
+            },
+            {
+              "title": "Reizado",
+              "artist": "Fagner"
+            },
+            {
+              "title": "Sândalo De Dandi",
+              "artist": "Metrô"
+            },
+            {
+              "title": "Cartaz",
+              "artist": "Fagner"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "fundo-de-quintal--te-gosto",
+          "trackId": 108414456,
+          "altTrackIds": [],
+          "title": "Te Gosto",
+          "artist": "Fundo de Quintal",
+          "options": [
+            {
+              "title": "Te Gosto",
+              "artist": "Fundo de Quintal"
+            },
+            {
+              "title": "Bye Bye Tristeza",
+              "artist": "Sandra de Sá"
+            },
+            {
+              "title": "Dias Vermelhos",
+              "artist": "Uns e Outros"
+            },
+            {
+              "title": "Carta aos Missionários",
+              "artist": "Uns e Outros"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "sergio-reis--couro-de-boi",
+          "trackId": 15403119,
+          "altTrackIds": [],
+          "title": "Couro de Boi",
+          "artist": "Sérgio Reis",
+          "options": [
+            {
+              "title": "Reconvexo",
+              "artist": "Maria Bethânia"
+            },
+            {
+              "title": "Eternamente",
+              "artist": "Gal Costa"
+            },
+            {
+              "title": "Couro de Boi",
+              "artist": "Sérgio Reis"
+            },
+            {
+              "title": "Capim Guiné",
+              "artist": "Raul Seixas"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "roberta-miranda--meu-dengo",
+          "trackId": 3460256891,
+          "altTrackIds": [
+            137275410,
+            367579951,
+            952896652
+          ],
+          "title": "Meu dengo",
+          "artist": "Roberta Miranda",
+          "options": [
+            {
+              "title": "Coisa de Pele",
+              "artist": "Jorge Aragão"
+            },
+            {
+              "title": "Meu dengo",
+              "artist": "Roberta Miranda"
+            },
+            {
+              "title": "Me Chama",
+              "artist": "Lobão"
+            },
+            {
+              "title": "A Semente",
+              "artist": "Bezerra da Silva"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "alceu-valenca--como-dois-animais",
+          "trackId": 121670148,
+          "altTrackIds": [
+            1581837,
+            44399821,
+            112660380,
+            398061862,
+            418305732,
+            1426012132,
+            1863417537,
+            2294783195
+          ],
+          "title": "Como Dois Animais",
+          "artist": "Alceu Valença",
+          "options": [
+            {
+              "title": "Como Dois Animais",
+              "artist": "Alceu Valença"
+            },
+            {
+              "title": "Amante Profissional",
+              "artist": "Herva Doce"
+            },
+            {
+              "title": "Tempo Perdido",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "Um Sonho a Dois",
+              "artist": "Joanna"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "cazuza--exagerado",
+          "trackId": 103599774,
+          "altTrackIds": [
+            2760123,
+            16099036,
+            16821186,
+            16821289,
+            34556811,
+            69323110,
+            406495792,
+            1479152652,
+            1666432062,
+            1758924107,
+            3638486042,
+            3638486142,
+            3697121602,
+            3720525162
+          ],
+          "title": "Exagerado",
+          "artist": "Cazuza",
+          "options": [
+            {
+              "title": "No Mundo Da Lua",
+              "artist": "Biquini Cavadão"
+            },
+            {
+              "title": "Tédio",
+              "artist": "Biquini Cavadão"
+            },
+            {
+              "title": "Menino do Rio",
+              "artist": "Baby do Brasil"
+            },
+            {
+              "title": "Exagerado",
+              "artist": "Cazuza"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "xuxa--parabens-da-xuxa",
+          "trackId": 109662772,
+          "altTrackIds": [
+            108216534,
+            1814428177,
+            3638325922,
+            3913543601
+          ],
+          "title": "Parabéns da Xuxa",
+          "artist": "Xuxa",
+          "options": [
+            {
+              "title": "Último Adeus",
+              "artist": "Trio Parada Dura"
+            },
+            {
+              "title": "Brincar De Viver",
+              "artist": "Maria Bethânia"
+            },
+            {
+              "title": "Parabéns da Xuxa",
+              "artist": "Xuxa"
+            },
+            {
+              "title": "Ilariê",
+              "artist": "Xuxa"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "sandra-de-sa--olhos-coloridos",
+          "trackId": 119547886,
+          "altTrackIds": [
+            4682400,
+            12601818,
+            15410275,
+            32903141,
+            32903241,
+            128436073,
+            416688572,
+            1054523032,
+            1054529742,
+            1054887252
+          ],
+          "title": "Olhos Coloridos",
+          "artist": "Sandra de Sá",
+          "options": [
+            {
+              "title": "Olhos Coloridos",
+              "artist": "Sandra de Sá"
+            },
+            {
+              "title": "Ilariê",
+              "artist": "Xuxa"
+            },
+            {
+              "title": "Uma Barata Chamada Kafka",
+              "artist": "Inimigos do Rei"
+            },
+            {
+              "title": "Parabéns da Xuxa",
+              "artist": "Xuxa"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "dalto--espelhos-d-agua",
+          "trackId": 3428723,
+          "altTrackIds": [
+            3427991,
+            3428661,
+            3428747,
+            29102571,
+            49583321,
+            414148452,
+            3422805841,
+            3601928612
+          ],
+          "title": "Espelhos D'Água",
+          "artist": "Dalto",
+          "options": [
+            {
+              "title": "Pessoa",
+              "artist": "Dalto"
+            },
+            {
+              "title": "O Tempo Não Pára",
+              "artist": "Cazuza"
+            },
+            {
+              "title": "Espelhos D'Água",
+              "artist": "Dalto"
+            },
+            {
+              "title": "Dona",
+              "artist": "Roupa Nova"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "fafa-de-belem--memorias",
+          "trackId": 570835832,
+          "altTrackIds": [
+            7447078,
+            15354510,
+            2947474671
+          ],
+          "title": "Memórias",
+          "artist": "Fafá de Belém",
+          "options": [
+            {
+              "title": "O Show Tem Que Continuar",
+              "artist": "Fundo de Quintal"
+            },
+            {
+              "title": "Memórias",
+              "artist": "Fafá de Belém"
+            },
+            {
+              "title": "Fricote",
+              "artist": "Luiz Caldas"
+            },
+            {
+              "title": "Chico Mineiro",
+              "artist": "Sérgio Reis"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
     }
   }
 }

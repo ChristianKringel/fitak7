@@ -20569,6 +20569,545 @@
           "answerIndex": 1
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "beto-guedes--sol-de-primavera",
+          "trackId": 15354450,
+          "altTrackIds": [
+            3395517,
+            3395733,
+            3395836,
+            3395860,
+            3395940,
+            3396117,
+            3396194,
+            15354718,
+            31058761,
+            3805960852
+          ],
+          "title": "Sol De Primavera",
+          "artist": "Beto Guedes",
+          "options": [
+            {
+              "title": "Sol De Primavera",
+              "artist": "Beto Guedes"
+            },
+            {
+              "title": "Uma Vida Só (Pare De Tomar A Pílula)",
+              "artist": "Odair José"
+            },
+            {
+              "title": "Top Top",
+              "artist": "Os Mutantes"
+            },
+            {
+              "title": "Amor De Índio",
+              "artist": "Beto Guedes"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "benito-di-paula--retalhos-de-cetim",
+          "trackId": 37182741,
+          "altTrackIds": [
+            3394619,
+            3394660,
+            3394715,
+            3394764,
+            3395004,
+            3395029,
+            3395162,
+            3395175,
+            4284928,
+            559441232,
+            4045256261
+          ],
+          "title": "Retalhos de cetim",
+          "artist": "Benito di Paula",
+          "options": [
+            {
+              "title": "Retalhos de cetim",
+              "artist": "Benito di Paula"
+            },
+            {
+              "title": "Canta Canta, Minha Gente",
+              "artist": "Martinho da Vila"
+            },
+            {
+              "title": "Oração Ao Tempo",
+              "artist": "Caetano Veloso"
+            },
+            {
+              "title": "Na Rua, Na Chuva, Na Fazenda (Casinha De Sapê)",
+              "artist": "Hyldon"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "banda-black-rio--vidigal",
+          "trackId": 13235961,
+          "altTrackIds": [],
+          "title": "Vidigal",
+          "artist": "Banda Black Rio",
+          "options": [
+            {
+              "title": "Chega Mais (Imaginei Você Dançando)",
+              "artist": "Banda Black Rio"
+            },
+            {
+              "title": "Vou Festejar",
+              "artist": "Beth Carvalho"
+            },
+            {
+              "title": "Tenta Esquecer",
+              "artist": "Reginaldo Rossi"
+            },
+            {
+              "title": "Vidigal",
+              "artist": "Banda Black Rio"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "gonzaguinha--comecaria-tudo-outra-vez",
+          "trackId": 3476548,
+          "altTrackIds": [
+            3476663,
+            3476814,
+            3476990,
+            3543643,
+            79084187,
+            106481690,
+            106700414,
+            112660674,
+            1590369992,
+            3591526242
+          ],
+          "title": "Começaria Tudo Outra Vez",
+          "artist": "Gonzaguinha",
+          "options": [
+            {
+              "title": "Começaria Tudo Outra Vez",
+              "artist": "Gonzaguinha"
+            },
+            {
+              "title": "Preciso Me Encontrar",
+              "artist": "Cartola"
+            },
+            {
+              "title": "Apesar De Você",
+              "artist": "Chico Buarque"
+            },
+            {
+              "title": "Construção",
+              "artist": "Chico Buarque"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "gilberto-gil--toda-menina-baiana",
+          "trackId": 3272023001,
+          "altTrackIds": [
+            810961,
+            904670062,
+            2832565632,
+            2865870392,
+            3260815601,
+            3260815611,
+            3260896151,
+            3713048152,
+            3722409292
+          ],
+          "title": "Toda Menina Baiana",
+          "artist": "Gilberto Gil",
+          "options": [
+            {
+              "title": "Aquarela Brasileira",
+              "artist": "Martinho da Vila"
+            },
+            {
+              "title": "Chão de Giz",
+              "artist": "Zé Ramalho"
+            },
+            {
+              "title": "Toda Menina Baiana",
+              "artist": "Gilberto Gil"
+            },
+            {
+              "title": "Pelo Telefone",
+              "artist": "Martinho da Vila"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "ze-ramalho--chao-de-giz",
+          "trackId": 81632096,
+          "altTrackIds": [
+            13268578,
+            13268586,
+            13290073,
+            13304674,
+            13350357,
+            67465899,
+            70097307,
+            70259390,
+            71735629,
+            127149631,
+            127149675,
+            420825262,
+            422322202,
+            422322262,
+            497515032,
+            497516552,
+            600190912,
+            756748572,
+            770180632,
+            770180712,
+            830508302,
+            1282026882,
+            1343892892,
+            1403136202,
+            2331265775,
+            2331265985,
+            2331266395,
+            2331266555,
+            2490970591,
+            2511193571,
+            3055727751,
+            3055728121,
+            3382403781,
+            3538931331
+          ],
+          "title": "Chão de Giz",
+          "artist": "Zé Ramalho",
+          "options": [
+            {
+              "title": "Avôhai",
+              "artist": "Zé Ramalho"
+            },
+            {
+              "title": "Ovelha Negra",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Chão de Giz",
+              "artist": "Zé Ramalho"
+            },
+            {
+              "title": "Congênito",
+              "artist": "Luiz Melodia"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "hyldon--as-dores-do-mundo",
+          "trackId": 35462911,
+          "altTrackIds": [
+            44585921,
+            44585991,
+            2434936555
+          ],
+          "title": "As Dores Do Mundo",
+          "artist": "Hyldon",
+          "options": [
+            {
+              "title": "As Dores Do Mundo",
+              "artist": "Hyldon"
+            },
+            {
+              "title": "Feira De Mangaio",
+              "artist": "Clara Nunes"
+            },
+            {
+              "title": "Moça",
+              "artist": "Wando"
+            },
+            {
+              "title": "Sorria Sorria",
+              "artist": "Evaldo Braga"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "jorge-ben-jor--o-telefone-tocou-novamente",
+          "trackId": 17345615,
+          "altTrackIds": [
+            405765592,
+            518481972,
+            537441312
+          ],
+          "title": "O Telefone Tocou Novamente",
+          "artist": "Jorge Ben Jor",
+          "options": [
+            {
+              "title": "Feira De Mangaio",
+              "artist": "Clara Nunes"
+            },
+            {
+              "title": "O Telefone Tocou Novamente",
+              "artist": "Jorge Ben Jor"
+            },
+            {
+              "title": "Como Vai Você",
+              "artist": "Antônio Marcos"
+            },
+            {
+              "title": "Mas, Que Nada!",
+              "artist": "Jorge Ben Jor"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "alcione--figa-de-guine",
+          "trackId": 133103320,
+          "altTrackIds": [],
+          "title": "Figa De Guiné",
+          "artist": "Alcione",
+          "options": [
+            {
+              "title": "Figa De Guiné",
+              "artist": "Alcione"
+            },
+            {
+              "title": "A Lua E Eu",
+              "artist": "Cassiano"
+            },
+            {
+              "title": "Não Deixe O Samba Morrer",
+              "artist": "Alcione"
+            },
+            {
+              "title": "Samba in preludio",
+              "artist": "Vinicius de Moraes"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "secos-e-molhados--fala",
+          "trackId": 710508102,
+          "altTrackIds": [
+            3880013,
+            3882291,
+            438213362,
+            1300249382,
+            3482707371,
+            4170910972
+          ],
+          "title": "Fala",
+          "artist": "Secos & Molhados",
+          "options": [
+            {
+              "title": "O Bêbado e a Equilibrista",
+              "artist": "João Bosco"
+            },
+            {
+              "title": "Fala",
+              "artist": "Secos & Molhados"
+            },
+            {
+              "title": "Velho casarão",
+              "artist": "Teixeirinha"
+            },
+            {
+              "title": "Admirável Gado Novo",
+              "artist": "Zé Ramalho"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "sergio-reis--rei-do-gado",
+          "trackId": 13320201,
+          "altTrackIds": [
+            14838346,
+            989006872,
+            989153722,
+            2043355207
+          ],
+          "title": "Rei do Gado",
+          "artist": "Sérgio Reis",
+          "options": [
+            {
+              "title": "Incompatibilidade de Gênios",
+              "artist": "João Bosco"
+            },
+            {
+              "title": "Rei do Gado",
+              "artist": "Sérgio Reis"
+            },
+            {
+              "title": "Kid Cavaquinho",
+              "artist": "João Bosco"
+            },
+            {
+              "title": "Samba in preludio",
+              "artist": "Vinicius de Moraes"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "fagner--revelacao",
+          "trackId": 16977031,
+          "altTrackIds": [
+            15418650,
+            71037001,
+            71308693,
+            108374114,
+            450675422,
+            531044581,
+            768202332,
+            3382402821
+          ],
+          "title": "Revelação",
+          "artist": "Fagner",
+          "options": [
+            {
+              "title": "Coleção",
+              "artist": "Cassiano"
+            },
+            {
+              "title": "Vou Morar No Ar",
+              "artist": "Casa das Máquinas"
+            },
+            {
+              "title": "O fruto do nosso amor (Amor perfeito)",
+              "artist": "Amado Batista"
+            },
+            {
+              "title": "Revelação",
+              "artist": "Fagner"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "alcione--sufoco",
+          "trackId": 4680321,
+          "altTrackIds": [
+            44346241,
+            112660924,
+            133103344,
+            133104024,
+            427260302,
+            437771582
+          ],
+          "title": "Sufoco",
+          "artist": "Alcione",
+          "options": [
+            {
+              "title": "Mulher Brasileira",
+              "artist": "Benito di Paula"
+            },
+            {
+              "title": "Incompatibilidade de Gênios",
+              "artist": "João Bosco"
+            },
+            {
+              "title": "Samba in preludio",
+              "artist": "Vinicius de Moraes"
+            },
+            {
+              "title": "Sufoco",
+              "artist": "Alcione"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "peninha--que-pena",
+          "trackId": 413740572,
+          "altTrackIds": [],
+          "title": "Que Pena",
+          "artist": "Peninha",
+          "options": [
+            {
+              "title": "Que Pena",
+              "artist": "Peninha"
+            },
+            {
+              "title": "Como nossos pais",
+              "artist": "Elis Regina"
+            },
+            {
+              "title": "Sujeito De Sorte",
+              "artist": "Belchior"
+            },
+            {
+              "title": "Serenata",
+              "artist": "Amado Batista"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "belchior--apenas-um-rapaz-latino-americano",
+          "trackId": 4103930,
+          "altTrackIds": [
+            4104027,
+            4112017,
+            4685335,
+            5496166,
+            12334584,
+            16093676,
+            39056591,
+            82492178,
+            126721775,
+            133583606,
+            375242231,
+            402732122,
+            455819202,
+            469819982,
+            469823422,
+            546819142,
+            1161245452,
+            1780742547,
+            2216713787,
+            2224884057,
+            2231768327
+          ],
+          "title": "Apenas um rapaz latino americano",
+          "artist": "Belchior",
+          "options": [
+            {
+              "title": "Coleção",
+              "artist": "Cassiano"
+            },
+            {
+              "title": "Foi Um Rio Que Passou Em Minha Vida",
+              "artist": "Paulinho da Viola"
+            },
+            {
+              "title": "Apenas um rapaz latino americano",
+              "artist": "Belchior"
+            },
+            {
+              "title": "Mas, Que Nada!",
+              "artist": "Jorge Ben Jor"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
     }
   }
 }

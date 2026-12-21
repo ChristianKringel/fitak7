@@ -16281,6 +16281,420 @@
           "clipStart": 9
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "leoni--por-que-nao-eu",
+          "trackId": 398136052,
+          "altTrackIds": [],
+          "title": "Por Que Não Eu?",
+          "artist": "Leoni",
+          "artistOptions": [
+            "Biquini Cavadão",
+            "Tihuana",
+            "Leoni",
+            "Frejat"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Por Que Não Eu?",
+            "Só Pro Meu Prazer",
+            "Melhor Pra mim",
+            "50 Receitas"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        },
+        {
+          "songId": "ivete-sangalo--deixo",
+          "trackId": 1147047,
+          "altTrackIds": [
+            71561342,
+            405551492
+          ],
+          "title": "Deixo",
+          "artist": "Ivete Sangalo",
+          "artistOptions": [
+            "Parangolé",
+            "Claudia Leitte",
+            "Psirico",
+            "Ivete Sangalo"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Energia de Gostosa",
+            "Se Eu Não Te Amasse Tanto Assim",
+            "Cria Da Ivete",
+            "Deixo"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 2
+        },
+        {
+          "songId": "latino--festa-no-ape-dragostea-din-tei",
+          "trackId": 11493295,
+          "altTrackIds": [
+            3529174,
+            6305019,
+            6305038,
+            6331115,
+            7222841,
+            7222852,
+            1147310152,
+            1147310162,
+            1147310172,
+            1147310182,
+            1147310192
+          ],
+          "title": "Festa No Apê (Dragostea Din Tei)",
+          "artist": "Latino",
+          "artistOptions": [
+            "Latino",
+            "Jota Quest",
+            "Sandy & Junior",
+            "Rouge"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Me Leva",
+            "Vitrine",
+            "Festa No Apê (Dragostea Din Tei)",
+            "Não Adianta Chorar"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        },
+        {
+          "songId": "rouge--nao-da-pra-resistir-irresistable",
+          "trackId": 433394122,
+          "altTrackIds": [
+            623296502
+          ],
+          "title": "Não Dá Pra Resistir (Irresistable)",
+          "artist": "Rouge",
+          "artistOptions": [
+            "KLB",
+            "Jota Quest",
+            "Latino",
+            "Rouge"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Não Dá Pra Resistir (Irresistable)",
+            "Um Anjo Veio me Falar (Angel in my Heart)",
+            "Sem Você (No Dejo de Sentir)",
+            "Beijo Molhado (Strawberry Kisses)"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 12
+        },
+        {
+          "songId": "falamansa--xote-da-alegria",
+          "trackId": 96003904,
+          "altTrackIds": [
+            96011390,
+            96218288,
+            98593116,
+            3064995781,
+            4005358501,
+            4005363431
+          ],
+          "title": "Xote da Alegria",
+          "artist": "Falamansa",
+          "artistOptions": [
+            "Banda Calypso",
+            "Calcinha Preta",
+            "Aviões do Forró",
+            "Falamansa"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Medo de Escuro",
+            "Xote Dos Milagres",
+            "Xote da Alegria",
+            "Confidência"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 10
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "skank--vamos-fugir",
+          "trackId": 71292931,
+          "altTrackIds": [
+            7246261,
+            46211761,
+            63135949
+          ],
+          "title": "Vamos Fugir",
+          "artist": "Skank",
+          "artistOptions": [
+            "Skank",
+            "O Surto",
+            "Cássia Eller",
+            "Charlie Brown Jr."
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Resposta",
+            "Garota Nacional",
+            "Vou Deixar",
+            "Vamos Fugir"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 15
+        },
+        {
+          "songId": "psirico--mulher-brasileira",
+          "trackId": 3586976091,
+          "altTrackIds": [
+            142466319,
+            403529862,
+            547221772,
+            3586890311,
+            3587631491,
+            3587648411,
+            3607825302
+          ],
+          "title": "Mulher Brasileira",
+          "artist": "Psirico",
+          "artistOptions": [
+            "Claudia Leitte",
+            "Psirico",
+            "Chiclete com Banana",
+            "Ivete Sangalo"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Inclinadinho",
+            "Elas Gostam (Popa da Bunda)",
+            "Mulher Brasileira",
+            "Dança do Krau"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        },
+        {
+          "songId": "sorriso-maroto--loucura-do-seu-coracao",
+          "trackId": 96004374,
+          "altTrackIds": [
+            7718609,
+            2944825181,
+            3718075342,
+            3718091092
+          ],
+          "title": "Loucura do Seu Coração",
+          "artist": "Sorriso Maroto",
+          "artistOptions": [
+            "Diogo Nogueira",
+            "Pixote",
+            "Só Pra Contrariar",
+            "Sorriso Maroto"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Não Mereço Ser Amante",
+            "Amar Você",
+            "Loucura do Seu Coração",
+            "Limite"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "claudia-leitte--beijar-na-boca",
+          "trackId": 2238664,
+          "altTrackIds": [
+            5137003,
+            24951571,
+            64107759
+          ],
+          "title": "Beijar Na Boca",
+          "artist": "Claudia Leitte",
+          "artistOptions": [
+            "Parangolé",
+            "Claudia Leitte",
+            "Chiclete com Banana",
+            "Ivete Sangalo"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Pensando Em Você",
+            "agradece",
+            "Beijar Na Boca",
+            "Falando Sério"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 15
+        },
+        {
+          "songId": "sandy-e-junior--nao-da-pra-nao-pensar",
+          "trackId": 4680341,
+          "altTrackIds": [],
+          "title": "Não Dá Pra Não Pensar",
+          "artist": "Sandy & Junior",
+          "artistOptions": [
+            "Sandy & Junior",
+            "Restart",
+            "Wanessa Camargo",
+            "Jota Quest"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Desperdiçou",
+            "O Amor Faz",
+            "Não Dá Pra Não Pensar",
+            "A Estrela Que Mais Brilhar"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "babado-novo--amor-perfeito",
+          "trackId": 44419081,
+          "altTrackIds": [
+            4669566,
+            10394782,
+            71650840,
+            437103142,
+            2317478025
+          ],
+          "title": "Amor Perfeito",
+          "artist": "Babado Novo",
+          "artistOptions": [
+            "Psirico",
+            "Ivete Sangalo",
+            "Claudia Leitte",
+            "Babado Novo"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Caranguejo (Cata Caranguejo)",
+            "Amor Perfeito",
+            "Eu Fico",
+            "Pensando Em Você"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 15
+        },
+        {
+          "songId": "fresno--alguem-que-te-faz-sorrir",
+          "trackId": 24969641,
+          "altTrackIds": [
+            5471182,
+            98688118,
+            3717825792,
+            3717826432,
+            3802022072
+          ],
+          "title": "Alguém Que Te Faz Sorrir",
+          "artist": "Fresno",
+          "artistOptions": [
+            "CPM 22",
+            "Pitty",
+            "Fresno",
+            "Ira!"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Uma Música",
+            "Pessoa",
+            "Alguém Que Te Faz Sorrir",
+            "Quebre As Correntes"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "perlla--tremendo-vacilao",
+          "trackId": 95946500,
+          "altTrackIds": [],
+          "title": "Tremendo Vacilão",
+          "artist": "Perlla",
+          "artistOptions": [
+            "Claudinho & Buchecha",
+            "Perlla",
+            "Bonde do Tigrão",
+            "MC Marcinho"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Entende ou não",
+            "Jeová Jireh",
+            "Menina Linda",
+            "Tremendo Vacilão"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        },
+        {
+          "songId": "charlie-brown-jr--so-os-loucos-sabem",
+          "trackId": 15738365,
+          "altTrackIds": [
+            1294859172,
+            1509938152,
+            1509945342,
+            2020164657,
+            2020190277,
+            2572113112,
+            2864259812,
+            2864260132
+          ],
+          "title": "Só Os Loucos Sabem",
+          "artist": "Charlie Brown Jr.",
+          "artistOptions": [
+            "Charlie Brown Jr.",
+            "Raimundos",
+            "Frejat",
+            "Cássia Eller"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Céu Azul",
+            "Só Os Loucos Sabem",
+            "Vícios E Virtudes",
+            "Como Tudo Deve Ser"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "cachorro-grande--dia-perfeito",
+          "trackId": 96219814,
+          "altTrackIds": [
+            96004594,
+            99053752,
+            548278112,
+            1110456902,
+            2571042492
+          ],
+          "title": "Dia Perfeito",
+          "artist": "Cachorro Grande",
+          "artistOptions": [
+            "Raimundos",
+            "Cachorro Grande",
+            "Dibob",
+            "O Surto"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Que Loucura!",
+            "Agora Eu Tô Bem Louco",
+            "Dia Perfeito",
+            "Sexperienced"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 3
+        }
+      ]
     }
   }
 }

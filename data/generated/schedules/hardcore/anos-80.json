@@ -17499,6 +17499,434 @@
           "clipStart": 7
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "fagner--deslizes",
+          "trackId": 13534726,
+          "altTrackIds": [
+            108374124,
+            450675442,
+            531044591
+          ],
+          "title": "Deslizes",
+          "artist": "Fagner",
+          "artistOptions": [
+            "Gilberto Gil",
+            "Fagner",
+            "Simone",
+            "Maria Bethânia"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Deslizes",
+            "Chão de Giz",
+            "Garoto de Aluguel (Taxi Boy)",
+            "Noturno (Coração Alado)"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 2
+        },
+        {
+          "songId": "pepeu-gomes--mil-e-uma-noites-de-amor",
+          "trackId": 72245692,
+          "altTrackIds": [
+            135991498,
+            432329982,
+            451544322,
+            2562588892,
+            3042408611,
+            3663353782,
+            3685712082
+          ],
+          "title": "Mil E Uma Noites De Amor",
+          "artist": "Pepeu Gomes",
+          "artistOptions": [
+            "Kid Abelha",
+            "Pepeu Gomes",
+            "Ultraje a Rigor",
+            "Blitz"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Um raio laser",
+            "Masculino E Feminino",
+            "Mil E Uma Noites De Amor",
+            "Planeta Vênus"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 14
+        },
+        {
+          "songId": "radio-taxi--eva",
+          "trackId": 4139165511,
+          "altTrackIds": [
+            523190372,
+            548398912,
+            1596522472
+          ],
+          "title": "Eva",
+          "artist": "Rádio Táxi",
+          "artistOptions": [
+            "Sempre Livre",
+            "Os Paralamas do Sucesso",
+            "Rádio Táxi",
+            "Blitz"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Um Amor De Verão",
+            "Tempos Difíceis",
+            "Eva",
+            "Coisas De Casal"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 6
+        },
+        {
+          "songId": "dalto--espelhos-d-agua",
+          "trackId": 3428723,
+          "altTrackIds": [
+            3427991,
+            3428661,
+            3428747,
+            29102571,
+            49583321,
+            414148452,
+            3422805841,
+            3601928612
+          ],
+          "title": "Espelhos D'Água",
+          "artist": "Dalto",
+          "artistOptions": [
+            "Dalto",
+            "Roupa Nova",
+            "Gretchen",
+            "14 Bis"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Flash-Back",
+            "Bem Te Vi",
+            "Muito Estranho (Cuida Bem de Mim)",
+            "Espelhos D'Água"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        },
+        {
+          "songId": "jose-augusto--fui-eu",
+          "trackId": 1755461427,
+          "altTrackIds": [
+            1832523557
+          ],
+          "title": "Fui Eu",
+          "artist": "José Augusto",
+          "artistOptions": [
+            "José Augusto",
+            "Reginaldo Rossi",
+            "Rosana",
+            "Joanna"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Fui Eu",
+            "A Minha Historia",
+            "Evidencias",
+            "Sábado"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "marina-lima--a-francesa",
+          "trackId": 13657814,
+          "altTrackIds": [
+            17345543,
+            623718332,
+            1728144897,
+            3821650701
+          ],
+          "title": "À Francesa",
+          "artist": "Marina Lima",
+          "artistOptions": [
+            "Guilherme Arantes",
+            "Gretchen",
+            "Lulu Santos",
+            "Marina Lima"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Charme Do Mundo",
+            "À Francesa",
+            "O Chamado",
+            "Não Sei Dançar"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 11
+        },
+        {
+          "songId": "marisa-monte--lenda-das-sereias-rainha-do-mar",
+          "trackId": 953857312,
+          "altTrackIds": [],
+          "title": "Lenda das Sereias, Rainha do Mar",
+          "artist": "Marisa Monte",
+          "artistOptions": [
+            "Marisa Monte",
+            "Zé Ramalho",
+            "Emílio Santiago",
+            "Baby do Brasil"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Beija Eu",
+            "Lenda das Sereias, Rainha do Mar",
+            "Bem Que Se Quis",
+            "Vilarejo"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 2
+        },
+        {
+          "songId": "ultraje-a-rigor--inutil",
+          "trackId": 63652994,
+          "altTrackIds": [
+            796388,
+            3859543,
+            17135768,
+            85143564,
+            85143722,
+            95681862,
+            96168064,
+            99524260,
+            126748187,
+            137275458,
+            424036272,
+            3921824471,
+            3921824531,
+            3921824581,
+            3921824881,
+            3921825141,
+            3921978141,
+            3926294851,
+            3926294911,
+            3926294961
+          ],
+          "title": "Inútil",
+          "artist": "Ultraje a Rigor",
+          "artistOptions": [
+            "Herva Doce",
+            "Raul Seixas",
+            "Kiko Zambianchi",
+            "Ultraje a Rigor"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Nós vamos invadir sua praia",
+            "Eu me amo",
+            "Inútil",
+            "Nada a Declarar"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 6
+        },
+        {
+          "songId": "wando--fogo-e-paixao",
+          "trackId": 16581879,
+          "altTrackIds": [
+            3978278,
+            145430874,
+            145434846,
+            380069871
+          ],
+          "title": "Fogo E Paixão",
+          "artist": "Wando",
+          "artistOptions": [
+            "Reginaldo Rossi",
+            "Joanna",
+            "Wando",
+            "Roberto Carlos"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Deus Te Proteja de Mim",
+            "Fogo E Paixão",
+            "Chora Coração",
+            "Mordida Na Maçã"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 12
+        },
+        {
+          "songId": "leandro-e-leonardo--teu-olhar",
+          "trackId": 4090988,
+          "altTrackIds": [],
+          "title": "Teu olhar",
+          "artist": "Leandro & Leonardo",
+          "artistOptions": [
+            "Roberta Miranda",
+            "Milionário & José Rico",
+            "Leandro & Leonardo",
+            "Pena Branca & Xavantinho"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Teu olhar",
+            "Cumade e Cumpade",
+            "Deu Medo",
+            "Rumo à Goiânia"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 14
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "alceu-valenca--coracao-bobo",
+          "trackId": 1581853,
+          "altTrackIds": [
+            3007797,
+            13290064,
+            67465890,
+            95946332,
+            112660360,
+            137726335,
+            398061852,
+            822123312,
+            1526909592,
+            1541733312,
+            2294783185
+          ],
+          "title": "Coração Bobo",
+          "artist": "Alceu Valença",
+          "artistOptions": [
+            "Gilberto Gil",
+            "Djavan",
+            "Caetano Veloso",
+            "Alceu Valença"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Sabiá",
+            "La Belle De Jour",
+            "Como Dois Animais",
+            "Coração Bobo"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        },
+        {
+          "songId": "erasmo-carlos--mulher-sexo-fragil",
+          "trackId": 537426632,
+          "altTrackIds": [
+            1387408712,
+            3185196271
+          ],
+          "title": "Mulher (Sexo Fragil)",
+          "artist": "Erasmo Carlos",
+          "artistOptions": [
+            "Erasmo Carlos",
+            "Heróis da Resistência",
+            "Capital Inicial",
+            "Léo Jaime"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Minha Superstar",
+            "Do Fundo Do Meu Coração",
+            "Além Do Horizonte",
+            "Mulher (Sexo Fragil)"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 7
+        },
+        {
+          "songId": "trem-da-alegria--he-man",
+          "trackId": 566424852,
+          "altTrackIds": [
+            962014132
+          ],
+          "title": "He-Man",
+          "artist": "Trem da Alegria",
+          "artistOptions": [
+            "Trem da Alegria",
+            "Xuxa",
+            "Guilherme Arantes",
+            "A Turma do Balão Mágico"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "A Orquestra dos Bichos",
+            "Dona Felicidade",
+            "Pra Ver Se Cola",
+            "He-Man"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 2
+        },
+        {
+          "songId": "sergio-reis--panela-velha",
+          "trackId": 13304179,
+          "altTrackIds": [
+            14838347,
+            15403124,
+            72294584,
+            2043355107,
+            2572786182,
+            2669422042
+          ],
+          "title": "Panela Velha",
+          "artist": "Sérgio Reis",
+          "artistOptions": [
+            "Roberta Miranda",
+            "Sérgio Reis",
+            "Pena Branca & Xavantinho",
+            "Leandro & Leonardo"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Couro de Boi",
+            "Panela Velha",
+            "Todas as Manhãs",
+            "Disparada"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "ritchie--pelo-interfone",
+          "trackId": 14924895,
+          "altTrackIds": [
+            804973422,
+            807496572,
+            2170900457
+          ],
+          "title": "Pelo Interfone",
+          "artist": "Ritchie",
+          "artistOptions": [
+            "Lulu Santos",
+            "14 Bis",
+            "Ritchie",
+            "Roupa Nova"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Mi Niña Veneno (Menina Veneno) Spanish",
+            "Menina Veneno",
+            "Preço do Prazer",
+            "Pelo Interfone"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        }
+      ]
     }
   }
 }

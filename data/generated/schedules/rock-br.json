@@ -20252,6 +20252,472 @@
           "answerIndex": 2
         }
       ]
+    },
+    "2027-02-16": {
+      "rounds": [
+        {
+          "songId": "ira--e-assim-que-me-querem",
+          "trackId": 1280735972,
+          "altTrackIds": [
+            96076556
+          ],
+          "title": "É Assim Que Me Querem",
+          "artist": "Ira!",
+          "options": [
+            {
+              "title": "Linguagem do alunte",
+              "artist": "Novos Baianos"
+            },
+            {
+              "title": "Foi de Amor",
+              "artist": "Nação Zumbi"
+            },
+            {
+              "title": "É Assim Que Me Querem",
+              "artist": "Ira!"
+            },
+            {
+              "title": "Eu sou o caso deles",
+              "artist": "Novos Baianos"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "rita-lee--cor-de-rosa-choque",
+          "trackId": 104914336,
+          "altTrackIds": [
+            1303651422
+          ],
+          "title": "Cor De Rosa Choque",
+          "artist": "Rita Lee",
+          "options": [
+            {
+              "title": "Coisas Da Vida",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Eu Não Sei (Can't Explain)",
+              "artist": "Ultraje a Rigor"
+            },
+            {
+              "title": "Aluga-se",
+              "artist": "Titãs"
+            },
+            {
+              "title": "Cor De Rosa Choque",
+              "artist": "Rita Lee"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "matanza--meio-psicopata",
+          "trackId": 96188834,
+          "altTrackIds": [
+            96166244
+          ],
+          "title": "Meio Psicopata",
+          "artist": "Matanza",
+          "options": [
+            {
+              "title": "Meio Psicopata",
+              "artist": "Matanza"
+            },
+            {
+              "title": "Vento No Litoral",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "O poeta está vivo",
+              "artist": "Barão Vermelho"
+            },
+            {
+              "title": "Remédios Demais",
+              "artist": "Matanza"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "os-paralamas-do-sucesso--meu-erro",
+          "trackId": 2371667485,
+          "altTrackIds": [
+            3316719,
+            421182782,
+            423089372,
+            423441532,
+            423567072,
+            1544061942,
+            3419859251
+          ],
+          "title": "Meu Erro",
+          "artist": "Os Paralamas do Sucesso",
+          "options": [
+            {
+              "title": "Balada do Amor Inabalável",
+              "artist": "Skank"
+            },
+            {
+              "title": "Eu Protesto",
+              "artist": "Charlie Brown Jr."
+            },
+            {
+              "title": "Eu Era Um Lobisomem Juvenil",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "Meu Erro",
+              "artist": "Os Paralamas do Sucesso"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "roupa-nova--a-flor-da-pele",
+          "trackId": 780697292,
+          "altTrackIds": [
+            2252952517,
+            2255253567
+          ],
+          "title": "À Flor da Pele",
+          "artist": "Roupa Nova",
+          "options": [
+            {
+              "title": "Tente outra vez",
+              "artist": "Barão Vermelho"
+            },
+            {
+              "title": "Na frente do reto",
+              "artist": "O Rappa"
+            },
+            {
+              "title": "Sapato Velho",
+              "artist": "Roupa Nova"
+            },
+            {
+              "title": "À Flor da Pele",
+              "artist": "Roupa Nova"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-17": {
+      "rounds": [
+        {
+          "songId": "o-rappa--hey-joe",
+          "trackId": 67320516,
+          "altTrackIds": [
+            800261,
+            63420115
+          ],
+          "title": "Hey Joe",
+          "artist": "O Rappa",
+          "options": [
+            {
+              "title": "Hey Joe",
+              "artist": "O Rappa"
+            },
+            {
+              "title": "Tendo A Lua",
+              "artist": "Os Paralamas do Sucesso"
+            },
+            {
+              "title": "É preciso saber viver",
+              "artist": "Titãs"
+            },
+            {
+              "title": "Me Adora",
+              "artist": "Pitty"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "pitty--sobremesa",
+          "trackId": 4257086441,
+          "altTrackIds": [],
+          "title": "Sobremesa",
+          "artist": "Pitty",
+          "options": [
+            {
+              "title": "Foi de Amor",
+              "artist": "Nação Zumbi"
+            },
+            {
+              "title": "Sobremesa",
+              "artist": "Pitty"
+            },
+            {
+              "title": "Nada Sei (Apnéia)",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "As curvas da estrada de Santos",
+              "artist": "Kid Abelha"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "capital-inicial--fatima",
+          "trackId": 70036096,
+          "altTrackIds": [
+            46148881,
+            71630132,
+            137199472,
+            1006478612,
+            1877635977,
+            1990887737,
+            2411022435,
+            2853427982,
+            2862511332,
+            3418036111
+          ],
+          "title": "Fátima",
+          "artist": "Capital Inicial",
+          "options": [
+            {
+              "title": "Lourinha Bombril",
+              "artist": "Os Paralamas do Sucesso"
+            },
+            {
+              "title": "Nao Peide Aqui, Baby",
+              "artist": "Mamonas Assassinas"
+            },
+            {
+              "title": "Primeiros Erros",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "Fátima",
+              "artist": "Capital Inicial"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "raimundos--i-saw-you-saying-that-you-say-that-you-saw",
+          "trackId": 3895377,
+          "altTrackIds": [
+            34626151,
+            78522936,
+            80135018,
+            350038471,
+            370317331
+          ],
+          "title": "I Saw You Saying (That You Say That You Saw)",
+          "artist": "Raimundos",
+          "options": [
+            {
+              "title": "I Saw You Saying (That You Say That You Saw)",
+              "artist": "Raimundos"
+            },
+            {
+              "title": "Mulher de fases",
+              "artist": "Raimundos"
+            },
+            {
+              "title": "A Viagem",
+              "artist": "Roupa Nova"
+            },
+            {
+              "title": "Minha alma (A paz que eu não quero)",
+              "artist": "O Rappa"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "nenhum-de-nos--voce-vai-lembrar-de-mim",
+          "trackId": 1379588922,
+          "altTrackIds": [
+            678053982,
+            1032625462,
+            1132216752,
+            1509945762,
+            1509997752,
+            2572100982,
+            2572101032,
+            4139165471
+          ],
+          "title": "Você Vai Lembrar De Mim",
+          "artist": "Nenhum de Nós",
+          "options": [
+            {
+              "title": "Amor meu grande amor",
+              "artist": "Barão Vermelho"
+            },
+            {
+              "title": "Nada a Declarar",
+              "artist": "Ultraje a Rigor"
+            },
+            {
+              "title": "Pra Ser Sincero",
+              "artist": "Engenheiros do Hawaii"
+            },
+            {
+              "title": "Você Vai Lembrar De Mim",
+              "artist": "Nenhum de Nós"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-18": {
+      "rounds": [
+        {
+          "songId": "los-hermanos--o-vento",
+          "trackId": 13309062,
+          "altTrackIds": [
+            62224623,
+            62224633,
+            70282175,
+            958373162
+          ],
+          "title": "O Vento",
+          "artist": "Los Hermanos",
+          "options": [
+            {
+              "title": "Amor E Sexo",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Que País É Este",
+              "artist": "CPM 22"
+            },
+            {
+              "title": "O Vento",
+              "artist": "Los Hermanos"
+            },
+            {
+              "title": "Panis Et Circenses",
+              "artist": "Os Mutantes"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "charlie-brown-jr--eu-protesto",
+          "trackId": 3412830,
+          "altTrackIds": [
+            2431798075
+          ],
+          "title": "Eu Protesto",
+          "artist": "Charlie Brown Jr.",
+          "options": [
+            {
+              "title": "Noites Traiçoeiras",
+              "artist": "Roupa Nova"
+            },
+            {
+              "title": "Monte Castelo",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "60 Segundos",
+              "artist": "CPM 22"
+            },
+            {
+              "title": "Eu Protesto",
+              "artist": "Charlie Brown Jr."
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "kid-abelha--grand-hotel",
+          "trackId": 433508992,
+          "altTrackIds": [
+            54333771,
+            54619771,
+            58067211,
+            98692214,
+            126772999,
+            433509292,
+            434271292,
+            458937742
+          ],
+          "title": "Grand' hotel",
+          "artist": "Kid Abelha",
+          "options": [
+            {
+              "title": "Dança do Tempo",
+              "artist": "Nenhum de Nós"
+            },
+            {
+              "title": "Grand' hotel",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "Na frente do reto",
+              "artist": "O Rappa"
+            },
+            {
+              "title": "Vagabundo não é fácil",
+              "artist": "Novos Baianos"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "rita-lee--xuxuzinho",
+          "trackId": 1140484232,
+          "altTrackIds": [],
+          "title": "Xuxuzinho",
+          "artist": "Rita Lee",
+          "options": [
+            {
+              "title": "Eu Sei",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "Xuxuzinho",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Veja Bem Meu Bem",
+              "artist": "Los Hermanos"
+            },
+            {
+              "title": "Descoberta",
+              "artist": "Los Hermanos"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "capital-inicial--primeiros-erros",
+          "trackId": 1990887687,
+          "altTrackIds": [
+            1915578757
+          ],
+          "title": "Primeiros Erros",
+          "artist": "Capital Inicial",
+          "options": [
+            {
+              "title": "Vida ou Morte",
+              "artist": "CPM 22"
+            },
+            {
+              "title": "Primeiros Erros",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "Blunt Of Judah",
+              "artist": "Nação Zumbi"
+            },
+            {
+              "title": "Bala Perdida",
+              "artist": "Nação Zumbi"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
     }
   }
 }
