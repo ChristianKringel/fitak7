@@ -16695,6 +16695,988 @@
           "clipStart": 3
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "ivete-sangalo--quando-a-chuva-passar",
+          "trackId": 4680996,
+          "altTrackIds": [
+            1147046,
+            7384134,
+            71561343,
+            405551402
+          ],
+          "title": "Quando A Chuva Passar",
+          "artist": "Ivete Sangalo",
+          "artistOptions": [
+            "Ivete Sangalo",
+            "Babado Novo",
+            "Psirico",
+            "Chiclete com Banana"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Não Precisa Mudar",
+            "Por Inteiro",
+            "Vampirinha",
+            "Quando A Chuva Passar"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        },
+        {
+          "songId": "raimundos--20-e-poucos-anos",
+          "trackId": 34626251,
+          "altTrackIds": [
+            370317601
+          ],
+          "title": "20 e poucos anos",
+          "artist": "Raimundos",
+          "artistOptions": [
+            "Frejat",
+            "O Surto",
+            "Raimundos",
+            "O Rappa"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Me lambe",
+            "I Saw You Saying (That You Say That You Saw)",
+            "Lugar Ao Sol",
+            "20 e poucos anos"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        },
+        {
+          "songId": "exaltasamba--jogo-de-seducao",
+          "trackId": 3458226,
+          "altTrackIds": [],
+          "title": "Jogo De Sedução",
+          "artist": "Exaltasamba",
+          "artistOptions": [
+            "Exaltasamba",
+            "Zeca Pagodinho",
+            "Jeito Moleque",
+            "Diogo Nogueira"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Jogo De Sedução",
+            "Fugidinha",
+            "Me Apaixonei Pela Pessoa Errada",
+            "Tá Vendo Aquela Lua"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 15
+        },
+        {
+          "songId": "belo--pra-ver-o-sol-brilhar",
+          "trackId": 13240183,
+          "altTrackIds": [
+            13350343,
+            60977827,
+            3648268932,
+            3648269152,
+            3649295342,
+            3649295672
+          ],
+          "title": "Pra Ver o Sol Brilhar",
+          "artist": "Belo",
+          "artistOptions": [
+            "Belo",
+            "Diogo Nogueira",
+            "Rodriguinho",
+            "Swing & Simpatia"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Direito de Te Amar",
+            "Pra Ver o Sol Brilhar",
+            "Desse Jeito é Ruim pra Mim",
+            "Defeito Meu"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 11
+        },
+        {
+          "songId": "fat-family--sem-parar",
+          "trackId": 3101985,
+          "altTrackIds": [
+            3458965
+          ],
+          "title": "Sem Parar",
+          "artist": "Fat Family",
+          "artistOptions": [
+            "Roberta Sá",
+            "Tribalistas",
+            "Fat Family",
+            "Vanessa da Mata"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Jeito Sexy",
+            "Gulosa",
+            "Noite De Setembro",
+            "Sem Parar"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 2
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "charlie-brown-jr--dias-de-luta-dias-de-gloria",
+          "trackId": 3412515,
+          "altTrackIds": [
+            112661672,
+            971479912,
+            1509937742,
+            1509945352,
+            2219502547,
+            2431798045,
+            2431798525,
+            2572113122,
+            2732815591,
+            2992537941,
+            3105272101
+          ],
+          "title": "Dias De Luta, Dias De Gloria",
+          "artist": "Charlie Brown Jr.",
+          "artistOptions": [
+            "Charlie Brown Jr.",
+            "O Rappa",
+            "Nando Reis",
+            "Pitty"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Me Encontra",
+            "Zóio De Lula",
+            "Dias De Luta, Dias De Gloria",
+            "Céu Azul"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 3
+        },
+        {
+          "songId": "sorriso-maroto--sinais",
+          "trackId": 96004372,
+          "altTrackIds": [
+            7718601,
+            98922046,
+            1357234502,
+            2517910431,
+            2517912801,
+            2517913641,
+            2786638192,
+            2944825191,
+            3052330531,
+            3057841281,
+            3057842921,
+            3057843431,
+            3258690191,
+            3482839501,
+            3482839641,
+            3718075292,
+            3718091042
+          ],
+          "title": "Sinais",
+          "artist": "Sorriso Maroto",
+          "artistOptions": [
+            "Turma do Pagode",
+            "Jeito Moleque",
+            "Rodriguinho",
+            "Sorriso Maroto"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Ruínas",
+            "Sinais",
+            "Não Mereço Ser Amante",
+            "Amar Você"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 11
+        },
+        {
+          "songId": "victor-e-leo--lembrancas-de-amor",
+          "trackId": 13344204,
+          "altTrackIds": [
+            13341635,
+            69096424
+          ],
+          "title": "Lembranças de Amor",
+          "artist": "Victor & Leo",
+          "artistOptions": [
+            "Paula Fernandes",
+            "Victor & Leo",
+            "Leonardo",
+            "Bruno & Marrone"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Borboletas",
+            "Lembranças de Amor",
+            "Vida Boa",
+            "Na Linha do Tempo"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "pedro-mariano--pode-ser",
+          "trackId": 137256374,
+          "altTrackIds": [
+            3041221
+          ],
+          "title": "Pode Ser",
+          "artist": "Pedro Mariano",
+          "artistOptions": [
+            "Pedro Mariano",
+            "Seu Jorge",
+            "Vanessa da Mata",
+            "Djavan"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Pode Ser",
+            "Tem Que Ser Você",
+            "Livre pra Viver",
+            "Voz no Ouvido"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        },
+        {
+          "songId": "pitty--na-sua-estante",
+          "trackId": 95987682,
+          "altTrackIds": [
+            95987704,
+            1042231902,
+            1148121712,
+            1257635182,
+            2032292997,
+            2630690602,
+            2654658732
+          ],
+          "title": "Na Sua Estante",
+          "artist": "Pitty",
+          "artistOptions": [
+            "Tihuana",
+            "Pitty",
+            "Cachorro Grande",
+            "CPM 22"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Sobremesa",
+            "Semana Que Vem",
+            "Memórias",
+            "Na Sua Estante"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "so-pra-contrariar--minha-fantasia-it-ain-t-over-til-it-s-over",
+          "trackId": 13290686,
+          "altTrackIds": [],
+          "title": "Minha Fantasia (It Ain'T Over Til It'S Over)",
+          "artist": "Só Pra Contrariar",
+          "artistOptions": [
+            "Zeca Pagodinho",
+            "Só Pra Contrariar",
+            "Swing & Simpatia",
+            "Rodriguinho"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Domingo",
+            "Minha Fantasia (It Ain'T Over Til It'S Over)",
+            "Depois do Prazer",
+            "Voce De Volta"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "edson-e-hudson--porta-retrato",
+          "trackId": 96003960,
+          "altTrackIds": [
+            96003776,
+            96015866,
+            99530434,
+            436185472,
+            961148132,
+            1325284602,
+            3794951512,
+            4032414651
+          ],
+          "title": "Porta-Retrato",
+          "artist": "Edson & Hudson",
+          "artistOptions": [
+            "João Bosco & Vinícius",
+            "Edson & Hudson",
+            "Rionegro & Solimões",
+            "Daniel"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Porta-Retrato",
+            "Mala Pronta",
+            "Deixa Eu Te Amar",
+            "Te Quero Pra Mim (It Matters To Me)"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 12
+        },
+        {
+          "songId": "restart--vou-cantar",
+          "trackId": 70129145,
+          "altTrackIds": [
+            70129179,
+            2491168741
+          ],
+          "title": "Vou Cantar",
+          "artist": "Restart",
+          "artistOptions": [
+            "Wanessa Camargo",
+            "Restart",
+            "Kelly Key",
+            "Jota Quest"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Levo Comigo",
+            "Amanhecer no Teu Olhar",
+            "Vou Cantar",
+            "Lembranças"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "turma-do-pagode--ja-virou-rotina",
+          "trackId": 2044379997,
+          "altTrackIds": [
+            7592922,
+            489937082,
+            1427593332,
+            2459630005,
+            3249063321,
+            3258693781
+          ],
+          "title": "Já Virou Rotina",
+          "artist": "Turma do Pagode",
+          "artistOptions": [
+            "Exaltasamba",
+            "Só Pra Contrariar",
+            "Grupo Revelação",
+            "Turma do Pagode"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Cobertor de Orelha",
+            "Suposto Namorado",
+            "Deixa em Off",
+            "Já Virou Rotina"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        },
+        {
+          "songId": "chiclete-com-banana--chicleteiro-eu-chicleteira-ela",
+          "trackId": 13323603,
+          "altTrackIds": [
+            13540159,
+            4008039501
+          ],
+          "title": "Chicleteiro Eu, Chicleteira Ela",
+          "artist": "Chiclete com Banana",
+          "artistOptions": [
+            "Parangolé",
+            "Psirico",
+            "Claudia Leitte",
+            "Chiclete com Banana"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Cabelo Raspadinho",
+            "100% Você",
+            "Chicleteiro Eu, Chicleteira Ela",
+            "Não Vou Chorar"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 14
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "rodriguinho--palavras-de-amigo",
+          "trackId": 134829092,
+          "altTrackIds": [
+            133741992,
+            4296181432
+          ],
+          "title": "Palavras de Amigo",
+          "artist": "Rodriguinho",
+          "artistOptions": [
+            "Exaltasamba",
+            "Turma do Pagode",
+            "Diogo Nogueira",
+            "Rodriguinho"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Tô Te Filmando (Sorria)",
+            "Preservê",
+            "Igual à Você",
+            "Palavras de Amigo"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 15
+        },
+        {
+          "songId": "wanessa-camargo--o-amor-nao-deixa-love-won-t-let-me",
+          "trackId": 13304456,
+          "altTrackIds": [
+            13290137
+          ],
+          "title": "O Amor Não Deixa (Love Won'T Let Me)",
+          "artist": "Wanessa Camargo",
+          "artistOptions": [
+            "Restart",
+            "Wanessa Camargo",
+            "Kelly Key",
+            "Latino"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Não Resisto a nós Dois",
+            "Apaixonada por Você",
+            "Sem Querer",
+            "O Amor Não Deixa (Love Won'T Let Me)"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        },
+        {
+          "songId": "zelia-duncan--alma",
+          "trackId": 484459732,
+          "altTrackIds": [
+            4676001,
+            1528000592
+          ],
+          "title": "Alma",
+          "artist": "Zélia Duncan",
+          "artistOptions": [
+            "Zélia Duncan",
+            "Djavan",
+            "Ana Carolina",
+            "Roberta Sá"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Alma",
+            "Enquanto durmo",
+            "Eu Vou Estar",
+            "Quase sem querer"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 12
+        },
+        {
+          "songId": "klb--olhar-43",
+          "trackId": 1006221512,
+          "altTrackIds": [
+            1103769782,
+            1111566612,
+            1781983937,
+            2586845272
+          ],
+          "title": "Olhar 43",
+          "artist": "KLB",
+          "artistOptions": [
+            "Sandy & Junior",
+            "Rouge",
+            "KLB",
+            "Latino"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Estou Em Suas Mãos",
+            "Olhar 43",
+            "Obsessão (Obsesion)",
+            "Muito Estranho"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "kelly-key--sou-a-barbie-girl",
+          "trackId": 686677,
+          "altTrackIds": [
+            142838672,
+            391669382,
+            986616322,
+            2373626365,
+            2373626375
+          ],
+          "title": "Sou a Barbie Girl",
+          "artist": "Kelly Key",
+          "artistOptions": [
+            "Rouge",
+            "Kelly Key",
+            "KLB",
+            "Sandy & Junior"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Adoleta",
+            "Sou a Barbie Girl",
+            "Pegue e puxe",
+            "Baba"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 9
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "pixote--inseguranca",
+          "trackId": 1201728032,
+          "altTrackIds": [
+            2337967,
+            547555032,
+            547661412,
+            1499483252,
+            2306432965,
+            2306953255,
+            2776328291
+          ],
+          "title": "Insegurança",
+          "artist": "Pixote",
+          "artistOptions": [
+            "Turma do Pagode",
+            "Pixote",
+            "Jeito Moleque",
+            "Diogo Nogueira"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Insegurança",
+            "Saudade Arregaça",
+            "Mande um Sinal",
+            "Meu Amor"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 14
+        },
+        {
+          "songId": "swing-e-simpatia--insensivel",
+          "trackId": 96188934,
+          "altTrackIds": [],
+          "title": "Insensível",
+          "artist": "Swing & Simpatia",
+          "artistOptions": [
+            "Sorriso Maroto",
+            "Só Pra Contrariar",
+            "Swing & Simpatia",
+            "Turma do Pagode"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Eu E Você",
+            "Insensível",
+            "Encaixe Perfeito",
+            "Namorada Nota Dez"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 12
+        },
+        {
+          "songId": "frejat--homem-nao-chora",
+          "trackId": 695841,
+          "altTrackIds": [
+            17135479,
+            418240492
+          ],
+          "title": "Homem não chora",
+          "artist": "Frejat",
+          "artistOptions": [
+            "Dibob",
+            "Os Paralamas do Sucesso",
+            "Frejat",
+            "Fresno"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "O Poeta Está Vivo",
+            "Túnel do tempo",
+            "Exagerado",
+            "Homem não chora"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        },
+        {
+          "songId": "jeito-moleque--eu-nunca-amei-assim",
+          "trackId": 670826902,
+          "altTrackIds": [
+            101033984,
+            380065721,
+            440294012,
+            2016091587,
+            2136240167,
+            2294931375,
+            3188988921,
+            3496937751
+          ],
+          "title": "Eu Nunca Amei Assim",
+          "artist": "Jeito Moleque",
+          "artistOptions": [
+            "Diogo Nogueira",
+            "Sorriso Maroto",
+            "Jeito Moleque",
+            "Belo"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Hoje a Noite É Nossa",
+            "Minha Estrela Perdida",
+            "Meu Jeito Moleque",
+            "Eu Nunca Amei Assim"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        },
+        {
+          "songId": "cachorro-grande--sinceramente",
+          "trackId": 96004576,
+          "altTrackIds": [
+            96008358,
+            99053740,
+            3245206601,
+            3260723371
+          ],
+          "title": "Sinceramente",
+          "artist": "Cachorro Grande",
+          "artistOptions": [
+            "Cachorro Grande",
+            "Engenheiros do Hawaii",
+            "NX Zero",
+            "Los Hermanos"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Sexperienced",
+            "Sinceramente",
+            "Bom Brasileiro",
+            "Agora Eu Tô Bem Louco"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 10
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "charlie-brown-jr--zoio-de-lula",
+          "trackId": 3144761,
+          "altTrackIds": [
+            112661638,
+            419953132,
+            423921372,
+            424783082,
+            449197032,
+            659932622,
+            709616412,
+            971479872,
+            1321030052,
+            2219502577,
+            2431798595,
+            2732815601,
+            2992537951,
+            3105272111
+          ],
+          "title": "Zóio De Lula",
+          "artist": "Charlie Brown Jr.",
+          "artistOptions": [
+            "Charlie Brown Jr.",
+            "Raimundos",
+            "Titãs",
+            "O Surto"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Como Tudo Deve Ser",
+            "Céu Azul",
+            "Meu Novo Mundo",
+            "Zóio De Lula"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 14
+        },
+        {
+          "songId": "capital-inicial--a-sua-maneira-de-musica-ligeira",
+          "trackId": 71353402,
+          "altTrackIds": [
+            46149041,
+            71630123,
+            2853427912,
+            2862511262
+          ],
+          "title": "À Sua Maneira (De Música Ligeira)",
+          "artist": "Capital Inicial",
+          "artistOptions": [
+            "Charlie Brown Jr.",
+            "Pitty",
+            "Cássia Eller",
+            "Capital Inicial"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Fátima",
+            "À Sua Maneira (De Música Ligeira)",
+            "Não Olhe pra Trás",
+            "Fogo"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 11
+        },
+        {
+          "songId": "djavan--flor-do-medo",
+          "trackId": 11124875,
+          "altTrackIds": [],
+          "title": "Flor do Medo",
+          "artist": "Djavan",
+          "artistOptions": [
+            "Djavan",
+            "Ana Carolina",
+            "Marisa Monte",
+            "Zélia Duncan"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Um Amor Puro",
+            "Flor de Lis",
+            "Flor do Medo",
+            "Sina"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 12
+        },
+        {
+          "songId": "jota-quest--alem-do-horizonte",
+          "trackId": 13306931,
+          "altTrackIds": [
+            11238037,
+            46227221,
+            65583844,
+            673494802,
+            934875112,
+            936700932,
+            936701562,
+            936895052,
+            1282217212,
+            2467251635,
+            2467253275
+          ],
+          "title": "Além do Horizonte",
+          "artist": "Jota Quest",
+          "artistOptions": [
+            "Felipe Dylon",
+            "KLB",
+            "Rouge",
+            "Jota Quest"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Fácil",
+            "Além do Horizonte",
+            "Amor Maior",
+            "Sempre Assim"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 10
+        },
+        {
+          "songId": "natiruts--quero-ser-feliz-tambem",
+          "trackId": 49946091,
+          "altTrackIds": [
+            49946301,
+            75282511,
+            80649016,
+            127678341,
+            127678407,
+            429918972,
+            559589602,
+            948003002,
+            948003492,
+            948009362,
+            948011712,
+            1282217562,
+            2824068352,
+            2824069352,
+            2824076132
+          ],
+          "title": "Quero Ser Feliz Também",
+          "artist": "Natiruts",
+          "artistOptions": [
+            "Natiruts",
+            "Armandinho",
+            "Chimarruts",
+            "Restart"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Quero Ser Feliz Também",
+            "Andei Só",
+            "Tudo Vai Dar Certo",
+            "Presente De Um Beija-Flor"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "victor-e-leo--borboletas",
+          "trackId": 13245343,
+          "altTrackIds": [
+            4763117,
+            62470572,
+            3389459921
+          ],
+          "title": "Borboletas",
+          "artist": "Victor & Leo",
+          "artistOptions": [
+            "Edson & Hudson",
+            "César Menotti & Fabiano",
+            "Victor & Leo",
+            "Bruno & Marrone"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Borboletas",
+            "10 Minutos Longe de Você",
+            "Lembranças de Amor",
+            "Deus e Eu no Sertão"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 8
+        },
+        {
+          "songId": "daniel--um-homem-apaixonado",
+          "trackId": 773624,
+          "altTrackIds": [],
+          "title": "Um homem apaixonado",
+          "artist": "Daniel",
+          "artistOptions": [
+            "Jorge & Mateus",
+            "João Bosco & Vinícius",
+            "Daniel",
+            "Leonardo"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Caminheiro",
+            "Um homem apaixonado",
+            "Só dá Você Na Minha Vida",
+            "Estou Apaixonado"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 2
+        },
+        {
+          "songId": "ira--pra-ficar-comigo-train-in-vain-stand-by-me",
+          "trackId": 72318748,
+          "altTrackIds": [],
+          "title": "Pra Ficar Comigo (Train in Vain) [Stand by Me]",
+          "artist": "Ira!",
+          "artistOptions": [
+            "Ira!",
+            "Cachorro Grande",
+            "Os Paralamas do Sucesso",
+            "Capital Inicial"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Pra Ficar Comigo (Train in Vain) [Stand by Me]",
+            "Envelheço na cidade",
+            "Bebendo Vinho",
+            "Eu Quero Sempre Mais"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        },
+        {
+          "songId": "vanessa-da-mata--ainda-bem",
+          "trackId": 1861518367,
+          "altTrackIds": [
+            3567711,
+            13255125,
+            408727782,
+            3704002932
+          ],
+          "title": "Ainda Bem",
+          "artist": "Vanessa da Mata",
+          "artistOptions": [
+            "Vanessa da Mata",
+            "Seu Jorge",
+            "Zélia Duncan",
+            "Marisa Monte"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Ainda Bem",
+            "Vermelho",
+            "Amado",
+            "Nossa Canção"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 14
+        },
+        {
+          "songId": "fat-family--pra-onde-for-me-leve",
+          "trackId": 3101982,
+          "altTrackIds": [
+            3458962
+          ],
+          "title": "Pra Onde For, Me Leve",
+          "artist": "Fat Family",
+          "artistOptions": [
+            "Fat Family",
+            "Pedro Mariano",
+            "Djavan",
+            "Vanessa da Mata"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Sem Parar",
+            "Pra Onde For, Me Leve",
+            "Fim De Tarde",
+            "Noite De Setembro"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        }
+      ]
     }
   }
 }

@@ -20718,6 +20718,1119 @@
           "answerIndex": 1
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "titas--enquanto-houver-sol",
+          "trackId": 128441329,
+          "altTrackIds": [
+            137199652,
+            1282055092,
+            3684783882,
+            3750836692,
+            3750836852
+          ],
+          "title": "Enquanto Houver Sol",
+          "artist": "Titãs",
+          "options": [
+            {
+              "title": "Nada por mim",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "Enquanto Houver Sol",
+              "artist": "Titãs"
+            },
+            {
+              "title": "Primavera",
+              "artist": "Los Hermanos"
+            },
+            {
+              "title": "Mania De Você",
+              "artist": "Rita Lee"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "kid-abelha--fixacao",
+          "trackId": 433508942,
+          "altTrackIds": [
+            7447061,
+            82463764,
+            82829008,
+            98692224,
+            347750721,
+            434271462,
+            458937772
+          ],
+          "title": "Fixação",
+          "artist": "Kid Abelha",
+          "options": [
+            {
+              "title": "Primeiros Erros (Chove)",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "À Sua Maneira (De Música Ligeira)",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "Fixação",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "Que Pais É Este",
+              "artist": "Legião Urbana"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "nenhum-de-nos--amanha-ou-depois",
+          "trackId": 13262190,
+          "altTrackIds": [
+            1032625502,
+            1509997772,
+            2572100992,
+            4139165481
+          ],
+          "title": "Amanhã ou Depois",
+          "artist": "Nenhum de Nós",
+          "options": [
+            {
+              "title": "Baby",
+              "artist": "Os Mutantes"
+            },
+            {
+              "title": "Amanhã ou Depois",
+              "artist": "Nenhum de Nós"
+            },
+            {
+              "title": "O tempo não para",
+              "artist": "Barão Vermelho"
+            },
+            {
+              "title": "Pro Dia Nascer Feliz",
+              "artist": "Barão Vermelho"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "skank--dois-rios",
+          "trackId": 13264642,
+          "altTrackIds": [
+            7246274,
+            63135955,
+            71292933
+          ],
+          "title": "Dois Rios",
+          "artist": "Skank",
+          "options": [
+            {
+              "title": "Le Premier Bonheur Du Jour",
+              "artist": "Os Mutantes"
+            },
+            {
+              "title": "Remédios Demais",
+              "artist": "Matanza"
+            },
+            {
+              "title": "Reza",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Dois Rios",
+              "artist": "Skank"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "pitty--mascara",
+          "trackId": 95987828,
+          "altTrackIds": [
+            95987724,
+            2630690422
+          ],
+          "title": "Máscara",
+          "artist": "Pitty",
+          "options": [
+            {
+              "title": "Bebendo Vinho",
+              "artist": "Ira!"
+            },
+            {
+              "title": "Swing de Campo Grande",
+              "artist": "Novos Baianos"
+            },
+            {
+              "title": "Máscara",
+              "artist": "Pitty"
+            },
+            {
+              "title": "Pra dizer adeus",
+              "artist": "Titãs"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "os-paralamas-do-sucesso--lanterna-dos-afogados",
+          "trackId": 2371667475,
+          "altTrackIds": [
+            3317585,
+            423567192,
+            1544061962,
+            3117497391,
+            3419859231
+          ],
+          "title": "Lanterna Dos Afogados",
+          "artist": "Os Paralamas do Sucesso",
+          "options": [
+            {
+              "title": "A fórmula do amor",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "Lanterna Dos Afogados",
+              "artist": "Os Paralamas do Sucesso"
+            },
+            {
+              "title": "Tolices",
+              "artist": "Ira!"
+            },
+            {
+              "title": "Acabou Chorare",
+              "artist": "Novos Baianos"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "engenheiros-do-hawaii--dom-quixote",
+          "trackId": 685828432,
+          "altTrackIds": [],
+          "title": "Dom Quixote",
+          "artist": "Engenheiros do Hawaii",
+          "options": [
+            {
+              "title": "Assim assado",
+              "artist": "Secos & Molhados"
+            },
+            {
+              "title": "Eu não entendo",
+              "artist": "Nenhum de Nós"
+            },
+            {
+              "title": "Dom Quixote",
+              "artist": "Engenheiros do Hawaii"
+            },
+            {
+              "title": "Agora Só Falta Você",
+              "artist": "Rita Lee"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "rita-lee--pagu",
+          "trackId": 10496584,
+          "altTrackIds": [
+            104852718
+          ],
+          "title": "Pagu",
+          "artist": "Rita Lee",
+          "options": [
+            {
+              "title": "Saúde",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "A Melhor Banda de Todos os Tempos da Última Semana",
+              "artist": "Titãs"
+            },
+            {
+              "title": "Simplesmente",
+              "artist": "Skank"
+            },
+            {
+              "title": "Pagu",
+              "artist": "Rita Lee"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "nenhum-de-nos--o-astronauta-de-marmore-starman",
+          "trackId": 16988518,
+          "altTrackIds": [
+            142337041,
+            142337055,
+            142337057,
+            142337059,
+            142337061,
+            4139165441
+          ],
+          "title": "O Astronauta de Mármore (Starman)",
+          "artist": "Nenhum de Nós",
+          "options": [
+            {
+              "title": "O Astronauta de Mármore (Starman)",
+              "artist": "Nenhum de Nós"
+            },
+            {
+              "title": "Nada por mim",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "Camila, Camila",
+              "artist": "Nenhum de Nós"
+            },
+            {
+              "title": "Equalize",
+              "artist": "Pitty"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "nacao-zumbi--cicatriz",
+          "trackId": 1418854502,
+          "altTrackIds": [],
+          "title": "Cicatriz",
+          "artist": "Nação Zumbi",
+          "options": [
+            {
+              "title": "Memórias",
+              "artist": "Pitty"
+            },
+            {
+              "title": "Cicatriz",
+              "artist": "Nação Zumbi"
+            },
+            {
+              "title": "Minha Vida",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Bala Perdida",
+              "artist": "Nação Zumbi"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "cpm-22--atordoado",
+          "trackId": 4683538,
+          "altTrackIds": [
+            132909180
+          ],
+          "title": "Atordoado",
+          "artist": "CPM 22",
+          "options": [
+            {
+              "title": "Vento No Litoral",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "Atordoado",
+              "artist": "CPM 22"
+            },
+            {
+              "title": "Amor meu grande amor",
+              "artist": "Barão Vermelho"
+            },
+            {
+              "title": "Meus bons amigos",
+              "artist": "Barão Vermelho"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "los-hermanos--ultimo-romance",
+          "trackId": 13304246,
+          "altTrackIds": [
+            62224605,
+            62224635,
+            70282177,
+            958373332
+          ],
+          "title": "Último Romance",
+          "artist": "Los Hermanos",
+          "options": [
+            {
+              "title": "Último Romance",
+              "artist": "Los Hermanos"
+            },
+            {
+              "title": "Baby",
+              "artist": "Os Mutantes"
+            },
+            {
+              "title": "Le Premier Bonheur Du Jour",
+              "artist": "Os Mutantes"
+            },
+            {
+              "title": "Bete Balanço",
+              "artist": "Barão Vermelho"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "titas--bichos-escrotos",
+          "trackId": 36363371,
+          "altTrackIds": [
+            4102758,
+            36363181,
+            43819791,
+            43820041,
+            62791487,
+            105256964,
+            106404646,
+            124138182,
+            137199666,
+            2202692427,
+            3750836842
+          ],
+          "title": "Bichos escrotos",
+          "artist": "Titãs",
+          "options": [
+            {
+              "title": "O Papa é Pop",
+              "artist": "Engenheiros do Hawaii"
+            },
+            {
+              "title": "Bichos escrotos",
+              "artist": "Titãs"
+            },
+            {
+              "title": "Não Há Dinheiro Que Pague",
+              "artist": "Nação Zumbi"
+            },
+            {
+              "title": "Saber Amar",
+              "artist": "Os Paralamas do Sucesso"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "rita-lee--mutante",
+          "trackId": 104914370,
+          "altTrackIds": [
+            69899378,
+            76414482,
+            128068959,
+            4117973661
+          ],
+          "title": "Mutante",
+          "artist": "Rita Lee",
+          "options": [
+            {
+              "title": "I Wanna Be",
+              "artist": "Pitty"
+            },
+            {
+              "title": "A Paz (Heal The World)",
+              "artist": "Roupa Nova"
+            },
+            {
+              "title": "Mutante",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "É Assim Que Me Querem",
+              "artist": "Ira!"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "ira--nucleo-base",
+          "trackId": 137275378,
+          "altTrackIds": [
+            96076590,
+            98921914,
+            379897151,
+            882399182
+          ],
+          "title": "Núcleo base",
+          "artist": "Ira!",
+          "options": [
+            {
+              "title": "Acabou Chorare",
+              "artist": "Novos Baianos"
+            },
+            {
+              "title": "Independente futebol clube",
+              "artist": "Ultraje a Rigor"
+            },
+            {
+              "title": "Nada a Declarar",
+              "artist": "Ultraje a Rigor"
+            },
+            {
+              "title": "Núcleo base",
+              "artist": "Ira!"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "rita-lee--corre-corre",
+          "trackId": 104938154,
+          "altTrackIds": [
+            76414495,
+            128068985,
+            1366055082,
+            1408860532
+          ],
+          "title": "Corre-Corre",
+          "artist": "Rita Lee",
+          "options": [
+            {
+              "title": "Corre-Corre",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Contramão",
+              "artist": "Pitty"
+            },
+            {
+              "title": "Mulher de Fases",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "Rebelde Sem Causa",
+              "artist": "Raimundos"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "ira--um-girassol-da-cor-de-seu-cabelo",
+          "trackId": 95986744,
+          "altTrackIds": [],
+          "title": "Um Girassol da Cor de Seu Cabelo",
+          "artist": "Ira!",
+          "options": [
+            {
+              "title": "Doce e o Amargo",
+              "artist": "Secos & Molhados"
+            },
+            {
+              "title": "O Velho e o Moço",
+              "artist": "Los Hermanos"
+            },
+            {
+              "title": "Um Girassol da Cor de Seu Cabelo",
+              "artist": "Ira!"
+            },
+            {
+              "title": "A Flor",
+              "artist": "Los Hermanos"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "ultraje-a-rigor--nos-vamos-invadir-sua-praia",
+          "trackId": 63652995,
+          "altTrackIds": [
+            3859547,
+            17135763,
+            85143566,
+            85143712,
+            95681868,
+            96168096,
+            99524266,
+            126748183,
+            424036802,
+            424036812,
+            3921824421,
+            3921824691,
+            3921824701,
+            3926294801
+          ],
+          "title": "Nós vamos invadir sua praia",
+          "artist": "Ultraje a Rigor",
+          "options": [
+            {
+              "title": "Nós vamos invadir sua praia",
+              "artist": "Ultraje a Rigor"
+            },
+            {
+              "title": "Rádio Pirata",
+              "artist": "RPM"
+            },
+            {
+              "title": "Sentimental",
+              "artist": "Los Hermanos"
+            },
+            {
+              "title": "London, London",
+              "artist": "RPM"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "roupa-nova--bem-simples",
+          "trackId": 4683249,
+          "altTrackIds": [
+            780697332,
+            2252950057,
+            2255253397
+          ],
+          "title": "Bem Simples",
+          "artist": "Roupa Nova",
+          "options": [
+            {
+              "title": "Razão de Viver",
+              "artist": "Roupa Nova"
+            },
+            {
+              "title": "Ao Meu Redor",
+              "artist": "Nenhum de Nós"
+            },
+            {
+              "title": "Bem Simples",
+              "artist": "Roupa Nova"
+            },
+            {
+              "title": "Aa uu",
+              "artist": "Titãs"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "kid-abelha--como-eu-quero",
+          "trackId": 433508882,
+          "altTrackIds": [
+            54393131,
+            54619681,
+            82463760,
+            82829010,
+            98692228,
+            433509242,
+            434271332
+          ],
+          "title": "Como eu quero",
+          "artist": "Kid Abelha",
+          "options": [
+            {
+              "title": "Eduardo E Mônica",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones",
+              "artist": "Engenheiros do Hawaii"
+            },
+            {
+              "title": "Como eu quero",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "Mulher de fases",
+              "artist": "Raimundos"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "raimundos--lugar-ao-sol",
+          "trackId": 350038611,
+          "altTrackIds": [
+            434739322
+          ],
+          "title": "Lugar Ao Sol",
+          "artist": "Raimundos",
+          "options": [
+            {
+              "title": "Bat Macumba",
+              "artist": "Os Mutantes"
+            },
+            {
+              "title": "Máscara",
+              "artist": "Pitty"
+            },
+            {
+              "title": "O Relógio",
+              "artist": "Os Mutantes"
+            },
+            {
+              "title": "Lugar Ao Sol",
+              "artist": "Raimundos"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "nenhum-de-nos--camila-camila",
+          "trackId": 14272468,
+          "altTrackIds": [
+            142336499,
+            142336517,
+            142336519,
+            142336521,
+            142336523,
+            678053992,
+            1509945772,
+            1509997742,
+            2572100972
+          ],
+          "title": "Camila, Camila",
+          "artist": "Nenhum de Nós",
+          "options": [
+            {
+              "title": "Acabou Chorare",
+              "artist": "Novos Baianos"
+            },
+            {
+              "title": "Camila, Camila",
+              "artist": "Nenhum de Nós"
+            },
+            {
+              "title": "O Astronauta de Mármore (Starman)",
+              "artist": "Nenhum de Nós"
+            },
+            {
+              "title": "Primavera",
+              "artist": "Los Hermanos"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "rita-lee--esse-tal-de-roque-enrow",
+          "trackId": 15709217,
+          "altTrackIds": [
+            104852708,
+            2973000921
+          ],
+          "title": "Esse Tal De Roque Enrow",
+          "artist": "Rita Lee",
+          "options": [
+            {
+              "title": "Uma Brasileira",
+              "artist": "Os Paralamas do Sucesso"
+            },
+            {
+              "title": "Esse Tal De Roque Enrow",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Banho De Espuma",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Cada um por Si",
+              "artist": "Ultraje a Rigor"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "kid-abelha--as-curvas-da-estrada-de-santos",
+          "trackId": 54331721,
+          "altTrackIds": [],
+          "title": "As curvas da estrada de Santos",
+          "artist": "Kid Abelha",
+          "options": [
+            {
+              "title": "As curvas da estrada de Santos",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "Teorema",
+              "artist": "Ira!"
+            },
+            {
+              "title": "Trincheira da Fuloresta",
+              "artist": "Nação Zumbi"
+            },
+            {
+              "title": "Cicatriz",
+              "artist": "Nação Zumbi"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "titas--domingo",
+          "trackId": 36358821,
+          "altTrackIds": [
+            36362921,
+            60793315,
+            126723411
+          ],
+          "title": "Domingo",
+          "artist": "Titãs",
+          "options": [
+            {
+              "title": "Cai a Noite",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "Linguagem do alunte",
+              "artist": "Novos Baianos"
+            },
+            {
+              "title": "Domingo",
+              "artist": "Titãs"
+            },
+            {
+              "title": "Mesa de Saloon",
+              "artist": "Matanza"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "barao-vermelho--puro-extase",
+          "trackId": 556382982,
+          "altTrackIds": [
+            7446764,
+            70041300,
+            126748061,
+            527959981,
+            527961791,
+            2872101712,
+            3067954801,
+            3258754961,
+            3261366851,
+            3284195511
+          ],
+          "title": "Puro êxtase",
+          "artist": "Barão Vermelho",
+          "options": [
+            {
+              "title": "Puro êxtase",
+              "artist": "Barão Vermelho"
+            },
+            {
+              "title": "Eduardo E Mônica",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "Eu Vou Estar",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "Índios",
+              "artist": "Legião Urbana"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "rita-lee--flagra",
+          "trackId": 104914324,
+          "altTrackIds": [
+            69899376,
+            140344309,
+            4117973641
+          ],
+          "title": "Flagra",
+          "artist": "Rita Lee",
+          "options": [
+            {
+              "title": "Flagra",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Santa Felicidade",
+              "artist": "Nenhum de Nós"
+            },
+            {
+              "title": "Alívio Imediato",
+              "artist": "Engenheiros do Hawaii"
+            },
+            {
+              "title": "3ª Do Plural",
+              "artist": "Engenheiros do Hawaii"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "charlie-brown-jr--dona-do-meu-pensamento",
+          "trackId": 15738363,
+          "altTrackIds": [
+            2020164717,
+            2020190337,
+            2864259782,
+            2864260172
+          ],
+          "title": "Dona do Meu Pensamento",
+          "artist": "Charlie Brown Jr.",
+          "options": [
+            {
+              "title": "Vapor barato",
+              "artist": "O Rappa"
+            },
+            {
+              "title": "Jumento Celestino",
+              "artist": "Mamonas Assassinas"
+            },
+            {
+              "title": "Geração Coca-Cola",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "Dona do Meu Pensamento",
+              "artist": "Charlie Brown Jr."
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "secos-e-molhados--flores-astrais",
+          "trackId": 710508122,
+          "altTrackIds": [
+            3882285,
+            7446514,
+            438213352
+          ],
+          "title": "Flores Astrais",
+          "artist": "Secos & Molhados",
+          "options": [
+            {
+              "title": "O Preço",
+              "artist": "Engenheiros do Hawaii"
+            },
+            {
+              "title": "Flores Astrais",
+              "artist": "Secos & Molhados"
+            },
+            {
+              "title": "Máscara",
+              "artist": "Pitty"
+            },
+            {
+              "title": "É preciso saber viver",
+              "artist": "Titãs"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "legiao-urbana--vento-no-litoral",
+          "trackId": 3530218,
+          "altTrackIds": [
+            3531473,
+            422282352,
+            423088322
+          ],
+          "title": "Vento No Litoral",
+          "artist": "Legião Urbana",
+          "options": [
+            {
+              "title": "Melô Do Marinheiro",
+              "artist": "Os Paralamas do Sucesso"
+            },
+            {
+              "title": "Vento No Litoral",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "Dona",
+              "artist": "Roupa Nova"
+            },
+            {
+              "title": "A Força do Amor",
+              "artist": "Roupa Nova"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "nenhum-de-nos--tente-outra-vez",
+          "trackId": 142336551,
+          "altTrackIds": [
+            16988540,
+            16991478
+          ],
+          "title": "Tente Outra Vez",
+          "artist": "Nenhum de Nós",
+          "options": [
+            {
+              "title": "Todo Carnaval Tem Seu Fim",
+              "artist": "Los Hermanos"
+            },
+            {
+              "title": "Música Urbana",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "Preta Pretinha No Carnaval",
+              "artist": "Novos Baianos"
+            },
+            {
+              "title": "Tente Outra Vez",
+              "artist": "Nenhum de Nós"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "o-rappa--pescador-de-ilusoes",
+          "trackId": 67320517,
+          "altTrackIds": [
+            689942,
+            3915932,
+            7447319,
+            7447331,
+            63420119,
+            124707622,
+            124875428,
+            430494512,
+            930399872,
+            3827710601
+          ],
+          "title": "Pescador de ilusões",
+          "artist": "O Rappa",
+          "options": [
+            {
+              "title": "Pescador de ilusões",
+              "artist": "O Rappa"
+            },
+            {
+              "title": "Volta pra Mim",
+              "artist": "Roupa Nova"
+            },
+            {
+              "title": "Quase Sem Querer",
+              "artist": "Legião Urbana"
+            },
+            {
+              "title": "Doce Vampiro",
+              "artist": "Rita Lee"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "ultraje-a-rigor--nada-a-declarar",
+          "trackId": 95681832,
+          "altTrackIds": [
+            96168088,
+            99524240
+          ],
+          "title": "Nada a Declarar",
+          "artist": "Ultraje a Rigor",
+          "options": [
+            {
+              "title": "Papo Reto (Prazer É Sexo O Resto É Negócio)",
+              "artist": "Charlie Brown Jr."
+            },
+            {
+              "title": "Já Nem Sei Mais",
+              "artist": "Roupa Nova"
+            },
+            {
+              "title": "Nada a Declarar",
+              "artist": "Ultraje a Rigor"
+            },
+            {
+              "title": "Diga a Ela",
+              "artist": "Nenhum de Nós"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "nacao-zumbi--blunt-of-judah",
+          "trackId": 380244311,
+          "altTrackIds": [
+            684963922
+          ],
+          "title": "Blunt Of Judah",
+          "artist": "Nação Zumbi",
+          "options": [
+            {
+              "title": "Blunt Of Judah",
+              "artist": "Nação Zumbi"
+            },
+            {
+              "title": "Refrão de Bolero",
+              "artist": "Engenheiros do Hawaii"
+            },
+            {
+              "title": "Não Sei Viver Sem Ter Você",
+              "artist": "CPM 22"
+            },
+            {
+              "title": "Diga a Ela",
+              "artist": "Nenhum de Nós"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "barao-vermelho--o-tempo-nao-para",
+          "trackId": 527960031,
+          "altTrackIds": [
+            70041298,
+            126748067,
+            2872101642,
+            3067954731,
+            3258754931,
+            3261366841
+          ],
+          "title": "O tempo não para",
+          "artist": "Barão Vermelho",
+          "options": [
+            {
+              "title": "Educação sentimental II",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "O tempo não para",
+              "artist": "Barão Vermelho"
+            },
+            {
+              "title": "Tempo Perdido",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "O Passageiro (The Passenger)",
+              "artist": "Capital Inicial"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
     }
   }
 }

@@ -16497,6 +16497,939 @@
           "clipStart": 9
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "cachorro-grande--desentoa",
+          "trackId": 96004590,
+          "altTrackIds": [
+            96008344,
+            99053746,
+            561345332,
+            3305967151
+          ],
+          "title": "Desentoa",
+          "artist": "Cachorro Grande",
+          "artistOptions": [
+            "Bidê ou Balde",
+            "Comunidade Nin-Jitsu",
+            "Cachorro Grande",
+            "TNT"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Desentoa",
+            "Sinceramente",
+            "Sexperienced",
+            "Que Loucura!"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 4
+        },
+        {
+          "songId": "os-replicantes--festa-punk",
+          "trackId": 13310382,
+          "altTrackIds": [
+            651566272,
+            769703392,
+            1163246972
+          ],
+          "title": "Festa Punk",
+          "artist": "Os Replicantes",
+          "artistOptions": [
+            "Papas da Língua",
+            "Comunidade Nin-Jitsu",
+            "Cachorro Grande",
+            "Os Replicantes"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Hippie-Punk-Rajneesh",
+            "Ele Quer Ser Punk",
+            "Festa Punk",
+            "Boy Do Subterrâneo"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 14
+        },
+        {
+          "songId": "graforreia-xilarmonica--amigo-punk",
+          "trackId": 982400022,
+          "altTrackIds": [],
+          "title": "Amigo Punk",
+          "artist": "Graforréia Xilarmônica",
+          "artistOptions": [
+            "Cachorro Grande",
+            "Papas da Língua",
+            "TNT",
+            "Graforréia Xilarmônica"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Rancho",
+            "Bagaceiro Chinelão",
+            "Amigo Punk",
+            "Denis"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        },
+        {
+          "songId": "nenhum-de-nos--paz-e-amor",
+          "trackId": 1379588952,
+          "altTrackIds": [
+            106042431,
+            678054002,
+            1032625592,
+            1076720342,
+            1509945782,
+            1509997892,
+            1510007972,
+            2572101002
+          ],
+          "title": "Paz e Amor",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Nenhum de Nós",
+            "Comunidade Nin-Jitsu",
+            "Cachorro Grande",
+            "Graforréia Xilarmônica"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Vou Deixar Que Você Se Vá",
+            "Paz e Amor",
+            "Amanhã ou Depois",
+            "Você Vai Lembrar De Mim"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 14
+        },
+        {
+          "songId": "cachorro-grande--agora-eu-to-bem-louco",
+          "trackId": 96008342,
+          "altTrackIds": [],
+          "title": "Agora Eu Tô Bem Louco",
+          "artist": "Cachorro Grande",
+          "artistOptions": [
+            "Comunidade Nin-Jitsu",
+            "Cachorro Grande",
+            "Papas da Língua",
+            "Os Replicantes"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Sexperienced",
+            "Você Não Sabe o Que Perdeu",
+            "Sinceramente",
+            "Agora Eu Tô Bem Louco"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "os-replicantes--punk-de-boutique",
+          "trackId": 471254042,
+          "altTrackIds": [
+            440992482,
+            769703332,
+            1163246952,
+            3725240392
+          ],
+          "title": "Punk de Boutique",
+          "artist": "Os Replicantes",
+          "artistOptions": [
+            "TNT",
+            "Graforréia Xilarmônica",
+            "Papas da Língua",
+            "Os Replicantes"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Sandina",
+            "Hippie-Punk-Rajneesh",
+            "Punk de Boutique",
+            "Ele Quer Ser Punk"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 6
+        },
+        {
+          "songId": "comunidade-nin-jitsu--nao-aguento-mais",
+          "trackId": 1167106832,
+          "altTrackIds": [
+            101490090,
+            548336082,
+            1103240922,
+            1389315622,
+            1732090967,
+            1803353867
+          ],
+          "title": "Não Aguento Mais",
+          "artist": "Comunidade Nin-Jitsu",
+          "artistOptions": [
+            "Engenheiros do Hawaii",
+            "Nenhum de Nós",
+            "Papas da Língua",
+            "Comunidade Nin-Jitsu"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Rap do Trago",
+            "Detetive",
+            "Toda Molhada",
+            "Não Aguento Mais"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 6
+        },
+        {
+          "songId": "cachorro-grande--lunatico",
+          "trackId": 96219798,
+          "altTrackIds": [
+            96004596,
+            99053756,
+            548278142,
+            548399692,
+            548400322,
+            561345362,
+            2571042412,
+            2571042592,
+            3305967261
+          ],
+          "title": "Lunático",
+          "artist": "Cachorro Grande",
+          "artistOptions": [
+            "Graforréia Xilarmônica",
+            "Papas da Língua",
+            "Engenheiros do Hawaii",
+            "Cachorro Grande"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Lunático",
+            "Dia Perfeito",
+            "Desentoa",
+            "Você Não Sabe o Que Perdeu"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        },
+        {
+          "songId": "bide-ou-balde--cores-bonitas",
+          "trackId": 458874292,
+          "altTrackIds": [
+            458874412
+          ],
+          "title": "Cores Bonitas",
+          "artist": "Bidê ou Balde",
+          "artistOptions": [
+            "Graforréia Xilarmônica",
+            "Bidê ou Balde",
+            "Papas da Língua",
+            "TNT"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Matelassê",
+            "Cores Bonitas",
+            "A-Há",
+            "Me Deixa Desafinar"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 7
+        },
+        {
+          "songId": "engenheiros-do-hawaii--era-um-garoto-que-como-eu-amava-os-beatles-e-os-rolling-stones",
+          "trackId": 13252212,
+          "altTrackIds": [
+            70086902,
+            122316406,
+            1564486852,
+            1564488292,
+            1564489222
+          ],
+          "title": "Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Graforréia Xilarmônica",
+            "Papas da Língua",
+            "Engenheiros do Hawaii",
+            "Os Replicantes"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Pra Ser Sincero",
+            "3 X 4",
+            "Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones",
+            "Refrão de Bolero"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 5
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "comunidade-nin-jitsu--tudo-que-ela-gosta-de-escutar",
+          "trackId": 1103241092,
+          "altTrackIds": [],
+          "title": "Tudo Que Ela Gosta de Escutar",
+          "artist": "Comunidade Nin-Jitsu",
+          "artistOptions": [
+            "Cachorro Grande",
+            "Engenheiros do Hawaii",
+            "TNT",
+            "Comunidade Nin-Jitsu"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Carburou",
+            "Rap do Trago",
+            "Borracho Y Loco",
+            "Tudo Que Ela Gosta de Escutar"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 12
+        },
+        {
+          "songId": "os-replicantes--astronauta",
+          "trackId": 13310381,
+          "altTrackIds": [
+            651566262,
+            3725240362
+          ],
+          "title": "Astronauta",
+          "artist": "Os Replicantes",
+          "artistOptions": [
+            "Papas da Língua",
+            "Engenheiros do Hawaii",
+            "Os Replicantes",
+            "Bidê ou Balde"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Sandina",
+            "Astronauta",
+            "Punk de Boutique",
+            "Boy Do Subterrâneo"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 12
+        },
+        {
+          "songId": "cachorro-grande--bom-brasileiro",
+          "trackId": 96004586,
+          "altTrackIds": [
+            96008346,
+            99053748,
+            3305967171
+          ],
+          "title": "Bom Brasileiro",
+          "artist": "Cachorro Grande",
+          "artistOptions": [
+            "Cachorro Grande",
+            "TNT",
+            "Engenheiros do Hawaii",
+            "Papas da Língua"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Que Loucura!",
+            "Bom Brasileiro",
+            "Você Me Faz Continuar",
+            "Você Não Sabe o Que Perdeu"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 7
+        },
+        {
+          "songId": "papas-da-lingua--viajar",
+          "trackId": 4156031612,
+          "altTrackIds": [
+            3314329,
+            445908622,
+            723079742,
+            3947977391,
+            3947977631,
+            4154048042
+          ],
+          "title": "Viajar",
+          "artist": "Papas da Língua",
+          "artistOptions": [
+            "Cachorro Grande",
+            "Os Replicantes",
+            "Comunidade Nin-Jitsu",
+            "Papas da Língua"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Sorte",
+            "Blusinha Branca",
+            "Viajar",
+            "Um Dia De Sol"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 12
+        },
+        {
+          "songId": "engenheiros-do-hawaii--o-papa-e-pop",
+          "trackId": 13252217,
+          "altTrackIds": [
+            70086904,
+            72290896,
+            122316416,
+            685828332,
+            1564486132,
+            1564486882,
+            1564488342
+          ],
+          "title": "O Papa é Pop",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Graforréia Xilarmônica",
+            "Engenheiros do Hawaii",
+            "Cachorro Grande",
+            "TNT"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Até O Fim",
+            "Pra Ser Sincero",
+            "O Papa é Pop",
+            "Infinita Highway"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 12
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "nenhum-de-nos--danca-do-tempo",
+          "trackId": 703676062,
+          "altTrackIds": [
+            1509997732
+          ],
+          "title": "Dança do Tempo",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Nenhum de Nós",
+            "Comunidade Nin-Jitsu",
+            "Bidê ou Balde",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Eu Caminhava",
+            "Vou Deixar Que Você Se Vá",
+            "Dança do Tempo",
+            "Amanhã ou Depois"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 15
+        },
+        {
+          "songId": "os-replicantes--sandina",
+          "trackId": 13310379,
+          "altTrackIds": [
+            651566202,
+            3725240312
+          ],
+          "title": "Sandina",
+          "artist": "Os Replicantes",
+          "artistOptions": [
+            "Papas da Língua",
+            "Comunidade Nin-Jitsu",
+            "Os Replicantes",
+            "Nenhum de Nós"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Punk de Boutique",
+            "Astronauta",
+            "Sandina",
+            "Ele Quer Ser Punk"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 5
+        },
+        {
+          "songId": "cachorro-grande--que-loucura",
+          "trackId": 612222012,
+          "altTrackIds": [
+            99053760,
+            561345312,
+            3305967181
+          ],
+          "title": "Que Loucura!",
+          "artist": "Cachorro Grande",
+          "artistOptions": [
+            "Bidê ou Balde",
+            "Papas da Língua",
+            "TNT",
+            "Cachorro Grande"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Sinceramente",
+            "Que Loucura!",
+            "Você Me Faz Continuar",
+            "Dia Perfeito"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "graforreia-xilarmonica--nunca-diga",
+          "trackId": 982400032,
+          "altTrackIds": [],
+          "title": "Nunca Diga",
+          "artist": "Graforréia Xilarmônica",
+          "artistOptions": [
+            "Comunidade Nin-Jitsu",
+            "Papas da Língua",
+            "Graforréia Xilarmônica",
+            "Os Replicantes"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Rancho",
+            "Nunca Diga",
+            "Denis",
+            "Twist"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 15
+        },
+        {
+          "songId": "comunidade-nin-jitsu--ah-eu-to-sem-erva",
+          "trackId": 651881102,
+          "altTrackIds": [
+            101490086,
+            548336112,
+            684580112,
+            1103241032,
+            1803353957
+          ],
+          "title": "Ah! Eu Tô Sem Erva",
+          "artist": "Comunidade Nin-Jitsu",
+          "artistOptions": [
+            "Graforréia Xilarmônica",
+            "Cachorro Grande",
+            "Nenhum de Nós",
+            "Comunidade Nin-Jitsu"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Ah! Eu Tô Sem Erva",
+            "Rap do Trago",
+            "Detetive",
+            "Carburou"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 14
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "bide-ou-balde--bromelias",
+          "trackId": 458874312,
+          "altTrackIds": [],
+          "title": "Bromélias",
+          "artist": "Bidê ou Balde",
+          "artistOptions": [
+            "TNT",
+            "Graforréia Xilarmônica",
+            "Comunidade Nin-Jitsu",
+            "Bidê ou Balde"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Mesmo Que Mude",
+            "Cores Bonitas",
+            "Matelassê",
+            "Bromélias"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 9
+        },
+        {
+          "songId": "nenhum-de-nos--camila-camila",
+          "trackId": 14272468,
+          "altTrackIds": [
+            142336499,
+            142336517,
+            142336519,
+            142336521,
+            142336523,
+            678053992,
+            1509945772,
+            1509997742,
+            2572100972
+          ],
+          "title": "Camila, Camila",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Engenheiros do Hawaii",
+            "Os Replicantes",
+            "Nenhum de Nós",
+            "Bidê ou Balde"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Sobre o Tempo",
+            "Camila, Camila",
+            "Vou Deixar Que Você Se Vá",
+            "Um Girassol Da Cor Do Seu Cabelo"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 10
+        },
+        {
+          "songId": "engenheiros-do-hawaii--dom-quixote",
+          "trackId": 685828432,
+          "altTrackIds": [],
+          "title": "Dom Quixote",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Bidê ou Balde",
+            "Engenheiros do Hawaii",
+            "TNT",
+            "Nenhum de Nós"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Dom Quixote",
+            "Pra Ser Sincero",
+            "3 X 4",
+            "Somos Quem Podemos Ser"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        },
+        {
+          "songId": "papas-da-lingua--vem-pra-ca",
+          "trackId": 4106349071,
+          "altTrackIds": [
+            3314326,
+            723079682,
+            3947977331,
+            3947977621,
+            4154048002
+          ],
+          "title": "Vem Pra Cá",
+          "artist": "Papas da Língua",
+          "artistOptions": [
+            "Papas da Língua",
+            "Graforréia Xilarmônica",
+            "Os Replicantes",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Vem Pra Cá",
+            "Viajar",
+            "Calor Da Hora",
+            "Sorte"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        },
+        {
+          "songId": "comunidade-nin-jitsu--carburou",
+          "trackId": 1032116872,
+          "altTrackIds": [
+            1961293637
+          ],
+          "title": "Carburou",
+          "artist": "Comunidade Nin-Jitsu",
+          "artistOptions": [
+            "Cachorro Grande",
+            "TNT",
+            "Bidê ou Balde",
+            "Comunidade Nin-Jitsu"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Ah! Eu Tô Sem Erva",
+            "Borracho Y Loco",
+            "Merda de Bar",
+            "Carburou"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "nenhum-de-nos--diga-a-ela",
+          "trackId": 720448532,
+          "altTrackIds": [
+            1509997812
+          ],
+          "title": "Diga a Ela",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Os Replicantes",
+            "Nenhum de Nós",
+            "Papas da Língua",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Amanhã ou Depois",
+            "Eu Caminhava",
+            "O Astronauta de Mármore (Starman)",
+            "Diga a Ela"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 12
+        },
+        {
+          "songId": "tnt--cachorro-louco",
+          "trackId": 685317502,
+          "altTrackIds": [
+            2888511612
+          ],
+          "title": "Cachorro Louco",
+          "artist": "TNT",
+          "artistOptions": [
+            "Os Replicantes",
+            "Cachorro Grande",
+            "TNT",
+            "Nenhum de Nós"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Não Sei",
+            "Irmã Dr. Robert",
+            "Cachorro Louco",
+            "Estou Na Mão"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        },
+        {
+          "songId": "engenheiros-do-hawaii--ate-o-fim",
+          "trackId": 685828342,
+          "altTrackIds": [],
+          "title": "Até O Fim",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Comunidade Nin-Jitsu",
+            "Papas da Língua",
+            "Os Replicantes",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Até O Fim",
+            "Infinita Highway",
+            "Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones",
+            "Somos Quem Podemos Ser"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        },
+        {
+          "songId": "papas-da-lingua--um-dia-de-sol",
+          "trackId": 4106349041,
+          "altTrackIds": [
+            3314330,
+            450149402,
+            456696822,
+            723079802,
+            3947977451,
+            4154048052
+          ],
+          "title": "Um Dia De Sol",
+          "artist": "Papas da Língua",
+          "artistOptions": [
+            "Papas da Língua",
+            "Cachorro Grande",
+            "Engenheiros do Hawaii",
+            "Graforréia Xilarmônica"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Eu Sei",
+            "Vem Pra Cá",
+            "Um Dia De Sol",
+            "Calor Da Hora"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "os-replicantes--problemas",
+          "trackId": 13310386,
+          "altTrackIds": [
+            651566492
+          ],
+          "title": "Problemas",
+          "artist": "Os Replicantes",
+          "artistOptions": [
+            "Os Replicantes",
+            "Engenheiros do Hawaii",
+            "Cachorro Grande",
+            "Graforréia Xilarmônica"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Problemas",
+            "Punk de Boutique",
+            "Festa Punk",
+            "Hippie-Punk-Rajneesh"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "nenhum-de-nos--um-girassol-da-cor-do-seu-cabelo",
+          "trackId": 1492991852,
+          "altTrackIds": [
+            1032625492
+          ],
+          "title": "Um Girassol Da Cor Do Seu Cabelo",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Os Replicantes",
+            "Nenhum de Nós",
+            "Engenheiros do Hawaii",
+            "Cachorro Grande"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Você Vai Lembrar De Mim",
+            "Um Girassol Da Cor Do Seu Cabelo",
+            "Vou Deixar Que Você Se Vá",
+            "Eu Caminhava"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 12
+        },
+        {
+          "songId": "comunidade-nin-jitsu--merda-de-bar",
+          "trackId": 1094177372,
+          "altTrackIds": [
+            548336102,
+            651881122,
+            1103240942,
+            1120517422,
+            1167106862
+          ],
+          "title": "Merda de Bar",
+          "artist": "Comunidade Nin-Jitsu",
+          "artistOptions": [
+            "Comunidade Nin-Jitsu",
+            "Papas da Língua",
+            "Os Replicantes",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Detetive",
+            "Merda de Bar",
+            "Cowboy",
+            "Rap do Trago"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        },
+        {
+          "songId": "cachorro-grande--sexperienced",
+          "trackId": 96219800,
+          "altTrackIds": [
+            96004572,
+            99053734,
+            2571042422,
+            2571042552,
+            2571042722,
+            3305967271
+          ],
+          "title": "Sexperienced",
+          "artist": "Cachorro Grande",
+          "artistOptions": [
+            "TNT",
+            "Papas da Língua",
+            "Bidê ou Balde",
+            "Cachorro Grande"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Sinceramente",
+            "Você Não Sabe o Que Perdeu",
+            "Bom Brasileiro",
+            "Sexperienced"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 2
+        },
+        {
+          "songId": "engenheiros-do-hawaii--armas-quimicas-e-poemas",
+          "trackId": 685828392,
+          "altTrackIds": [],
+          "title": "Armas Químicas E Poemas",
+          "artist": "Engenheiros do Hawaii",
+          "artistOptions": [
+            "Comunidade Nin-Jitsu",
+            "Os Replicantes",
+            "Engenheiros do Hawaii",
+            "TNT"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Armas Químicas E Poemas",
+            "Até O Fim",
+            "Infinita Highway",
+            "Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "os-replicantes--surfista-calhorda",
+          "trackId": 13310370,
+          "altTrackIds": [
+            554981382,
+            651564812,
+            769703352
+          ],
+          "title": "Surfista Calhorda",
+          "artist": "Os Replicantes",
+          "artistOptions": [
+            "Cachorro Grande",
+            "Graforréia Xilarmônica",
+            "Os Replicantes",
+            "TNT"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Hippie-Punk-Rajneesh",
+            "Astronauta",
+            "Ele Quer Ser Punk",
+            "Surfista Calhorda"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        }
+      ]
     }
   }
 }

@@ -18090,6 +18090,1022 @@
           "answerIndex": 1
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "banda-modelo--fio-de-cabelo",
+          "trackId": 1769118757,
+          "altTrackIds": [
+            4172819152
+          ],
+          "title": "Fio de cabelo",
+          "artist": "Banda Modelo",
+          "options": [
+            {
+              "title": "O Nome Dela É Meu Amor",
+              "artist": "Flávio Dalcin e Banda Ouro"
+            },
+            {
+              "title": "Fio de cabelo",
+              "artist": "Banda Modelo"
+            },
+            {
+              "title": "Coração Vagabundo",
+              "artist": "Flávio Dalcin e Banda Ouro"
+            },
+            {
+              "title": "Preciso Te Falar",
+              "artist": "San Marino"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "passarela--alo-seguranca",
+          "trackId": 3963868221,
+          "altTrackIds": [],
+          "title": "Alo Segurança",
+          "artist": "Passarela",
+          "options": [
+            {
+              "title": "Melhor a Gente Terminar",
+              "artist": "Destaque Nacional"
+            },
+            {
+              "title": "Alo Segurança",
+              "artist": "Passarela"
+            },
+            {
+              "title": "Não Casa Com Ele",
+              "artist": "Passarela"
+            },
+            {
+              "title": "O Último Baile",
+              "artist": "Musical JM"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "brilha-som--querida-amiga",
+          "trackId": 1771805237,
+          "altTrackIds": [
+            1767569567,
+            1771805377,
+            1783754817,
+            2715565802,
+            2715565882,
+            3536070991,
+            3536126471,
+            4092182601,
+            4163987162,
+            4224843292,
+            4224843362
+          ],
+          "title": "Querida Amiga",
+          "artist": "Brilha Som",
+          "options": [
+            {
+              "title": "Pra Que Te Quero, Coração",
+              "artist": "Brilha Som"
+            },
+            {
+              "title": "Querida Amiga",
+              "artist": "Brilha Som"
+            },
+            {
+              "title": "Talvez Seja Amor",
+              "artist": "Porto do Som"
+            },
+            {
+              "title": "Cuidado Que Eu Te Supero",
+              "artist": "Indústria Musical"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "rainha-musical--tatuador",
+          "trackId": 1928304367,
+          "altTrackIds": [
+            3207366021,
+            3537874461,
+            3538941801,
+            4224837402,
+            4224843402,
+            4290635132
+          ],
+          "title": "Tatuador",
+          "artist": "Rainha Musical",
+          "options": [
+            {
+              "title": "Bella",
+              "artist": "Porto do Som"
+            },
+            {
+              "title": "Vida Bandida",
+              "artist": "Flor da Serra"
+            },
+            {
+              "title": "Tatuador",
+              "artist": "Rainha Musical"
+            },
+            {
+              "title": "Quinta Parcela",
+              "artist": "Rainha Musical"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "corpo-e-alma--saudade-que-merece",
+          "trackId": 3811558192,
+          "altTrackIds": [
+            3134996321
+          ],
+          "title": "Saudade Que Merece",
+          "artist": "Corpo e Alma",
+          "options": [
+            {
+              "title": "Ela disse adeus",
+              "artist": "Wilceu Pause"
+            },
+            {
+              "title": "Navega Coração",
+              "artist": "Os Atuais"
+            },
+            {
+              "title": "Ame Quem Te Ama",
+              "artist": "Passarela"
+            },
+            {
+              "title": "Saudade Que Merece",
+              "artist": "Corpo e Alma"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "setimo-sentido--fora-de-controle",
+          "trackId": 3991465881,
+          "altTrackIds": [
+            3991302781
+          ],
+          "title": "Fora de Controle",
+          "artist": "Sétimo Sentido",
+          "options": [
+            {
+              "title": "Química do Amor",
+              "artist": "Sétimo Sentido"
+            },
+            {
+              "title": "Ta Faltando Beijos",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "Fora de Controle",
+              "artist": "Sétimo Sentido"
+            },
+            {
+              "title": "Foto 3x4",
+              "artist": "San Marino"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "passarela--faz-de-conta",
+          "trackId": 428454822,
+          "altTrackIds": [],
+          "title": "Faz de Conta",
+          "artist": "Passarela",
+          "options": [
+            {
+              "title": "Doce Bandida",
+              "artist": "Portal da Serra"
+            },
+            {
+              "title": "Faz de Conta",
+              "artist": "Passarela"
+            },
+            {
+              "title": "Sofre Aí Mas Não Me Liga",
+              "artist": "Nave Som"
+            },
+            {
+              "title": "Moda Que Incomoda",
+              "artist": "Rogério Magrão e Banda"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "industria-musical--fim-de-noite",
+          "trackId": 1791609407,
+          "altTrackIds": [
+            3548775351,
+            3889920751
+          ],
+          "title": "Fim de Noite",
+          "artist": "Indústria Musical",
+          "options": [
+            {
+              "title": "A Vida É Agora",
+              "artist": "Banda Modelo"
+            },
+            {
+              "title": "Vem Tirar a Minha Liberdade",
+              "artist": "Indústria Musical"
+            },
+            {
+              "title": "Alcoolizadamente",
+              "artist": "Porto do Som"
+            },
+            {
+              "title": "Fim de Noite",
+              "artist": "Indústria Musical"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "banda-modelo--ai-o-homem-chora",
+          "trackId": 3488784941,
+          "altTrackIds": [
+            4152808232
+          ],
+          "title": "Aí o Homem Chora",
+          "artist": "Banda Modelo",
+          "options": [
+            {
+              "title": "Mega Funk Perigosa e Linda",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "Vai Dar Pau",
+              "artist": "Flávio Dalcin e Banda Ouro"
+            },
+            {
+              "title": "ANJO DO ANOITECER",
+              "artist": "Musical Festerê"
+            },
+            {
+              "title": "Aí o Homem Chora",
+              "artist": "Banda Modelo"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "brilha-som--esperando-na-janela",
+          "trackId": 4091818861,
+          "altTrackIds": [
+            3921074201
+          ],
+          "title": "Esperando na Janela",
+          "artist": "Brilha Som",
+          "options": [
+            {
+              "title": "Bala Trocada",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Todos os Dias, Todas as Noites",
+              "artist": "Brilha Som"
+            },
+            {
+              "title": "A Garota Do Baile",
+              "artist": "Os Atuais"
+            },
+            {
+              "title": "Esperando na Janela",
+              "artist": "Brilha Som"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "san-marino--essa-cama-eu-nao-vendo",
+          "trackId": 423228792,
+          "altTrackIds": [],
+          "title": "Essa Cama Eu Não Vendo",
+          "artist": "San Marino",
+          "options": [
+            {
+              "title": "Mulher Transgênica",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Essa Cama Eu Não Vendo",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Eu Acabo Voltando",
+              "artist": "Champion"
+            },
+            {
+              "title": "Coração",
+              "artist": "Rota Luminosa"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "destaque-nacional--melhor-ficar-sozinho",
+          "trackId": 3666237892,
+          "altTrackIds": [],
+          "title": "Melhor Ficar Sozinho",
+          "artist": "Destaque Nacional",
+          "options": [
+            {
+              "title": "Pegando o Ônibus",
+              "artist": "Musical JM"
+            },
+            {
+              "title": "Melhor Ficar Sozinho",
+              "artist": "Destaque Nacional"
+            },
+            {
+              "title": "Querida Amiga",
+              "artist": "Brilha Som"
+            },
+            {
+              "title": "Por Te Amar Demais",
+              "artist": "Destaque Nacional"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "musical-jm--foi-rapidinho-mas-foi-bom",
+          "trackId": 1827837327,
+          "altTrackIds": [
+            445851572,
+            445910522,
+            1812222707
+          ],
+          "title": "Foi Rapidinho Mas Foi Bom",
+          "artist": "Musical JM",
+          "options": [
+            {
+              "title": "Alô Meu Amor",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "Aposta",
+              "artist": "Sétimo Sentido"
+            },
+            {
+              "title": "A Namorada Que Sumiu",
+              "artist": "Musical JM"
+            },
+            {
+              "title": "Foi Rapidinho Mas Foi Bom",
+              "artist": "Musical JM"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "corpo-e-alma--aquela-dos-olhos-negros-corpo-e-alma-50-anos",
+          "trackId": 1708737007,
+          "altTrackIds": [],
+          "title": "Aquela dos Olhos Negros (Corpo e Alma 50 Anos)",
+          "artist": "Corpo e Alma",
+          "options": [
+            {
+              "title": "Fugido Pro Bailão",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Café Com Sal",
+              "artist": "Sétimo Sentido"
+            },
+            {
+              "title": "Aquela dos Olhos Negros (Corpo e Alma 50 Anos)",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "Por Que Você Não Liga",
+              "artist": "San Marino"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "rainha-musical--a-moca-do-supermercado",
+          "trackId": 3890177061,
+          "altTrackIds": [],
+          "title": "A Moça do Supermercado",
+          "artist": "Rainha Musical",
+          "options": [
+            {
+              "title": "Amigos de Bar",
+              "artist": "Sétimo Sentido"
+            },
+            {
+              "title": "A Moça do Supermercado",
+              "artist": "Rainha Musical"
+            },
+            {
+              "title": "Kom zurück für minch (volta pra mim)",
+              "artist": "Banda Modelo"
+            },
+            {
+              "title": "DIGA LOCUTOR",
+              "artist": "Musical San Francisco"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "industria-musical--vem-tirar-a-minha-liberdade",
+          "trackId": 1682362597,
+          "altTrackIds": [],
+          "title": "Vem Tirar a Minha Liberdade",
+          "artist": "Indústria Musical",
+          "options": [
+            {
+              "title": "Sinto Muito Mas Não Sinto Nada",
+              "artist": "Nave Som"
+            },
+            {
+              "title": "Vem Tirar a Minha Liberdade",
+              "artist": "Indústria Musical"
+            },
+            {
+              "title": "Três Vícios",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "Perigosa E Linda (Corpo e Alma 50 Anos)",
+              "artist": "Corpo e Alma"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "wilceu-pause--duas-vidas-em-um-so-coracao",
+          "trackId": 2152932537,
+          "altTrackIds": [],
+          "title": "Duas vidas em um só coração",
+          "artist": "Wilceu Pause",
+          "options": [
+            {
+              "title": "Paixão Bandida",
+              "artist": "Champion"
+            },
+            {
+              "title": "Bateu Saudade",
+              "artist": "Rota Luminosa"
+            },
+            {
+              "title": "Pintou uma Paixão",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Duas vidas em um só coração",
+              "artist": "Wilceu Pause"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "passarela--ame-quem-te-ama",
+          "trackId": 422151292,
+          "altTrackIds": [
+            3963868131
+          ],
+          "title": "Ame Quem Te Ama",
+          "artist": "Passarela",
+          "options": [
+            {
+              "title": "Voltar ao Meu Passado",
+              "artist": "Sul Brass"
+            },
+            {
+              "title": "Quarto 12",
+              "artist": "Passarela"
+            },
+            {
+              "title": "Só Denguinho",
+              "artist": "Portal da Serra"
+            },
+            {
+              "title": "Ame Quem Te Ama",
+              "artist": "Passarela"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "champion--voce-me-tira-do-ar",
+          "trackId": 1771199397,
+          "altTrackIds": [
+            446343852,
+            1771199187,
+            1945689487,
+            2235617447,
+            2732415601,
+            2732415651
+          ],
+          "title": "Você Me Tira do Ar",
+          "artist": "Champion",
+          "options": [
+            {
+              "title": "Batom 24 Horas",
+              "artist": "Champion"
+            },
+            {
+              "title": "Você Me Tira do Ar",
+              "artist": "Champion"
+            },
+            {
+              "title": "Se Eu Não Tivesse Bloqueado",
+              "artist": "Banda Modelo"
+            },
+            {
+              "title": "Amor Verdadeiro",
+              "artist": "Rota Luminosa"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "porto-do-som--cruzando-os-dedos",
+          "trackId": 2115461377,
+          "altTrackIds": [],
+          "title": "Cruzando os Dedos",
+          "artist": "Porto do Som",
+          "options": [
+            {
+              "title": "Cruzando os Dedos",
+              "artist": "Porto do Som"
+            },
+            {
+              "title": "O Coração Pirou",
+              "artist": "Rogério Magrão e Banda"
+            },
+            {
+              "title": "Do Outro Lado da Cidade",
+              "artist": "Os Atuais"
+            },
+            {
+              "title": "NÃO PARA, NÃO",
+              "artist": "Musical Festerê"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "corpo-e-alma--ritmo-caliente-corpo-cumbia-e-alma",
+          "trackId": 4133872311,
+          "altTrackIds": [],
+          "title": "Ritmo Caliente - Corpo, Cumbia e Alma",
+          "artist": "Corpo e Alma",
+          "options": [
+            {
+              "title": "Amante",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "Pare o Casamento",
+              "artist": "Indústria Musical"
+            },
+            {
+              "title": "Mentirosa",
+              "artist": "Flor da Serra"
+            },
+            {
+              "title": "Ritmo Caliente - Corpo, Cumbia e Alma",
+              "artist": "Corpo e Alma"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "musical-jm--risque-meu-nome",
+          "trackId": 1812249147,
+          "altTrackIds": [
+            445910602,
+            1812222787
+          ],
+          "title": "Risque Meu Nome",
+          "artist": "Musical JM",
+          "options": [
+            {
+              "title": "Risque Meu Nome",
+              "artist": "Musical JM"
+            },
+            {
+              "title": "DE NORTE A SUL",
+              "artist": "Rota Luminosa"
+            },
+            {
+              "title": "Por Toda Vida",
+              "artist": "Banda Modelo"
+            },
+            {
+              "title": "Faz de Conta",
+              "artist": "Passarela"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "rota-luminosa--amor-verdadeiro",
+          "trackId": 3612173042,
+          "altTrackIds": [],
+          "title": "Amor Verdadeiro",
+          "artist": "Rota Luminosa",
+          "options": [
+            {
+              "title": "Duas vidas em um só coração",
+              "artist": "Wilceu Pause"
+            },
+            {
+              "title": "Tentativa de Apaixonar",
+              "artist": "Destaque Nacional"
+            },
+            {
+              "title": "Amor Verdadeiro",
+              "artist": "Rota Luminosa"
+            },
+            {
+              "title": "Chá de Amor",
+              "artist": "Rogério Magrão e Banda"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "brilha-som--me-diz",
+          "trackId": 1783754757,
+          "altTrackIds": [
+            2715565822,
+            3207366191,
+            3921074191,
+            4091818701,
+            4224843312
+          ],
+          "title": "Me Diz",
+          "artist": "Brilha Som",
+          "options": [
+            {
+              "title": "Mesa 12",
+              "artist": "Wilceu Pause"
+            },
+            {
+              "title": "Amor Verdadeiro",
+              "artist": "Rota Luminosa"
+            },
+            {
+              "title": "Me Diz",
+              "artist": "Brilha Som"
+            },
+            {
+              "title": "Print",
+              "artist": "Destaque Nacional"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "g10--amor-ou-amigo",
+          "trackId": 2145165687,
+          "altTrackIds": [],
+          "title": "Amor ou Amigo?",
+          "artist": "G10",
+          "options": [
+            {
+              "title": "Antes de Você",
+              "artist": "Rota Luminosa"
+            },
+            {
+              "title": "Se Eu Não Tivesse Bloqueado",
+              "artist": "Banda Modelo"
+            },
+            {
+              "title": "Amor ou Amigo?",
+              "artist": "G10"
+            },
+            {
+              "title": "A Vida É Agora",
+              "artist": "Banda Modelo"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "corpo-e-alma--catchaquera",
+          "trackId": 1146225372,
+          "altTrackIds": [],
+          "title": "Catchaquera",
+          "artist": "Corpo e Alma",
+          "options": [
+            {
+              "title": "Catchaquera",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "CPF",
+              "artist": "Sul Brass"
+            },
+            {
+              "title": "Ta Faltando Beijos",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "Se Ainda Existe Amor",
+              "artist": "Passarela"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "san-marino--foto-3x4",
+          "trackId": 423228862,
+          "altTrackIds": [
+            456088172,
+            456088182
+          ],
+          "title": "Foto 3x4",
+          "artist": "San Marino",
+          "options": [
+            {
+              "title": "CASA E COMIDA",
+              "artist": "Musical Festerê"
+            },
+            {
+              "title": "Foto 3x4",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Só um de Nós",
+              "artist": "Destaque Nacional"
+            },
+            {
+              "title": "Tome um Copo de Cerveja",
+              "artist": "San Marino"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "musical-jm--pare-de-chorar-agora",
+          "trackId": 1827837337,
+          "altTrackIds": [
+            445851582
+          ],
+          "title": "Pare de Chorar Agora",
+          "artist": "Musical JM",
+          "options": [
+            {
+              "title": "Gelinho e Latão",
+              "artist": "Sul Brass"
+            },
+            {
+              "title": "Preciso Te Falar",
+              "artist": "San Marino"
+            },
+            {
+              "title": "Pare de Chorar Agora",
+              "artist": "Musical JM"
+            },
+            {
+              "title": "Popozuda da Vila",
+              "artist": "Musical JM"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "banda-modelo--indecisao",
+          "trackId": 665543632,
+          "altTrackIds": [],
+          "title": "Indecisão",
+          "artist": "Banda Modelo",
+          "options": [
+            {
+              "title": "Barco Do Amor",
+              "artist": "Os Atuais"
+            },
+            {
+              "title": "Indecisão",
+              "artist": "Banda Modelo"
+            },
+            {
+              "title": "O Pedreiro",
+              "artist": "Rainha Musical"
+            },
+            {
+              "title": "Motorista da Rodada",
+              "artist": "Sul Brass"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "musical-festere--da-no-meio-guilhermao",
+          "trackId": 2334851915,
+          "altTrackIds": [],
+          "title": "DÁ NO MEIO, GUILHERMÃO",
+          "artist": "Musical Festerê",
+          "options": [
+            {
+              "title": "Apaixonado por Bailão",
+              "artist": "Sul Brass"
+            },
+            {
+              "title": "Cartas de Amor",
+              "artist": "Sul Brass"
+            },
+            {
+              "title": "Guarde Seu Amor Só Para Mim",
+              "artist": "Wilceu Pause"
+            },
+            {
+              "title": "DÁ NO MEIO, GUILHERMÃO",
+              "artist": "Musical Festerê"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "brilha-som--cama-vazia",
+          "trackId": 1767551357,
+          "altTrackIds": [
+            1767551337,
+            1767569457,
+            1769128507,
+            1928304357,
+            2729154581,
+            3207366151,
+            3536071021,
+            3536126491,
+            4092182581,
+            4163987032,
+            4224843382
+          ],
+          "title": "Cama Vazia",
+          "artist": "Brilha Som",
+          "options": [
+            {
+              "title": "A Procura da Felicidade",
+              "artist": "Musical JM"
+            },
+            {
+              "title": "Um Anjo Na Balada",
+              "artist": "Musical San Francisco"
+            },
+            {
+              "title": "Amor Mafioso",
+              "artist": "Musical JM"
+            },
+            {
+              "title": "Cama Vazia",
+              "artist": "Brilha Som"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "san-marino--mulher-transgenica",
+          "trackId": 456088062,
+          "altTrackIds": [
+            423228782
+          ],
+          "title": "Mulher Transgênica",
+          "artist": "San Marino",
+          "options": [
+            {
+              "title": "Liga Lá em Casa",
+              "artist": "Portal da Serra"
+            },
+            {
+              "title": "A Namorada Que Sumiu",
+              "artist": "Musical JM"
+            },
+            {
+              "title": "Meu Nome Não É Pedro",
+              "artist": "Musical JM"
+            },
+            {
+              "title": "Mulher Transgênica",
+              "artist": "San Marino"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "musical-san-francisco--o-homem-chora",
+          "trackId": 3591103862,
+          "altTrackIds": [],
+          "title": "O Homem Chora",
+          "artist": "Musical San Francisco",
+          "options": [
+            {
+              "title": "Saudades Passadas",
+              "artist": "Indústria Musical"
+            },
+            {
+              "title": "O Homem Chora",
+              "artist": "Musical San Francisco"
+            },
+            {
+              "title": "Cala a Boca e Me Beija",
+              "artist": "Nave Som"
+            },
+            {
+              "title": "Louca",
+              "artist": "Indústria Musical"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "corpo-e-alma--e-mais-que-uma-mulher",
+          "trackId": 2468408365,
+          "altTrackIds": [
+            145224822,
+            3205123711
+          ],
+          "title": "É Mais Que Uma Mulher",
+          "artist": "Corpo e Alma",
+          "options": [
+            {
+              "title": "É Mais Que Uma Mulher",
+              "artist": "Corpo e Alma"
+            },
+            {
+              "title": "Eu Sou do Sul",
+              "artist": "Rainha Musical"
+            },
+            {
+              "title": "Mentirosa",
+              "artist": "Flor da Serra"
+            },
+            {
+              "title": "Onde Andará Você",
+              "artist": "Wilceu Pause"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "terceira-dimensao--padre",
+          "trackId": 478514452,
+          "altTrackIds": [
+            478364652
+          ],
+          "title": "Padre",
+          "artist": "Terceira Dimensão",
+          "options": [
+            {
+              "title": "Tbt Preferido",
+              "artist": "Rogério Magrão e Banda"
+            },
+            {
+              "title": "Padre",
+              "artist": "Terceira Dimensão"
+            },
+            {
+              "title": "Guarde Seu Amor Só Para Mim",
+              "artist": "Wilceu Pause"
+            },
+            {
+              "title": "Bafômetro",
+              "artist": "Portal da Serra"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
     }
   }
 }

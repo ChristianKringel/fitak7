@@ -15943,6 +15943,918 @@
           "clipStart": 5
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "garotos-de-ouro--saudades-de-minha-terra",
+          "trackId": 145333418,
+          "altTrackIds": [
+            3430500941,
+            3450456521
+          ],
+          "title": "SAUDADES DE MINHA TERRA",
+          "artist": "Garotos de Ouro",
+          "artistOptions": [
+            "Garotos de Ouro",
+            "Paulinho Mocelin",
+            "Grupo Carqueja",
+            "Os 4 Gaudérios"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "VUCO VUCO",
+            "CAPRICHA GAITEIRO",
+            "SAUDADES DE MINHA TERRA",
+            "NÃO CHORA CHINA VÉIA"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 12
+        },
+        {
+          "songId": "joca-martins--florencio-guerra",
+          "trackId": 367690251,
+          "altTrackIds": [],
+          "title": "FLORÊNCIO GUERRA",
+          "artist": "Joca Martins",
+          "artistOptions": [
+            "Gaúcho da Fronteira",
+            "Joca Martins",
+            "Neto Fagundes",
+            "Chiquito e Bordoneio"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "VETERANO",
+            "FLORÊNCIO GUERRA",
+            "RECUERDOS DA 28",
+            "CANTO ALEGRETENSE"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 4
+        },
+        {
+          "songId": "walther-morais--numa-tarde-de-ceu-azul",
+          "trackId": 428454782,
+          "altTrackIds": [
+            2612335162
+          ],
+          "title": "Numa Tarde de Céu Azul",
+          "artist": "Walther Morais",
+          "artistOptions": [
+            "Joca Martins",
+            "Os Monarcas",
+            "Walther Morais",
+            "Mano Lima"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Levando o Sul Nos Arreios",
+            "Batendo Chicaca",
+            "Peão Campeiro e Dançador",
+            "Numa Tarde de Céu Azul"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        },
+        {
+          "songId": "joao-luiz-correa--cortando-estrada",
+          "trackId": 4271582742,
+          "altTrackIds": [],
+          "title": "Cortando Estrada",
+          "artist": "João Luiz Corrêa",
+          "artistOptions": [
+            "João Luiz Corrêa",
+            "Os 4 Gaudérios",
+            "Garotos de Ouro",
+            "Mano Lima"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Campeando Vanera",
+            "Quando Tapeia o Chapelão",
+            "O Pau Que Dá Cavaco",
+            "Cortando Estrada"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        },
+        {
+          "songId": "chiquito-e-bordoneio--dois-tombos",
+          "trackId": 2156691247,
+          "altTrackIds": [
+            3529444781
+          ],
+          "title": "Dois Tombos",
+          "artist": "Chiquito e Bordoneio",
+          "artistOptions": [
+            "Os Nativos",
+            "Chiquito e Bordoneio",
+            "Tchê Garotos",
+            "Os 4 Gaudérios"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Final de Tarde",
+            "Dois Tombos",
+            "Coca com Fernet",
+            "Pra Bailar de Cola Atada"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "joca-martins--canto-alegretense",
+          "trackId": 67097284,
+          "altTrackIds": [
+            589342022,
+            2734771491,
+            2790607442,
+            3168512831,
+            3237794521,
+            3450317531,
+            4071802881
+          ],
+          "title": "CANTO ALEGRETENSE",
+          "artist": "Joca Martins",
+          "artistOptions": [
+            "Teixeirinha",
+            "Gaúcho da Fronteira",
+            "Joca Martins",
+            "Chiquito e Bordoneio"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "CÉU, SOL, SUL, TERRA E COR",
+            "DOMINGUEIRO",
+            "CANTO ALEGRETENSE",
+            "VETERANO"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 9
+        },
+        {
+          "songId": "garotos-de-ouro--potro-sem-dono",
+          "trackId": 361273091,
+          "altTrackIds": [
+            467331582,
+            3430498661,
+            3430500871,
+            3450358761,
+            4071860841
+          ],
+          "title": "POTRO SEM DONO",
+          "artist": "Garotos de Ouro",
+          "artistOptions": [
+            "Garotos de Ouro",
+            "Tchê Guri",
+            "Grupo Carqueja",
+            "Grupo Rodeio"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "CHEVETTÃO",
+            "POTRO SEM DONO",
+            "CAPRICHA GAITEIRO",
+            "NÃO CHORA CHINA VÉIA"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 13
+        },
+        {
+          "songId": "grupo-rodeio--churrasqueando",
+          "trackId": 445913442,
+          "altTrackIds": [
+            415878242
+          ],
+          "title": "Churrasqueando",
+          "artist": "Grupo Rodeio",
+          "artistOptions": [
+            "Grupo Rodeio",
+            "Neto Fagundes",
+            "Teixeirinha",
+            "Tchê Barbaridade"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Churrasqueando",
+            "De Tanto Pelear",
+            "Não Largo de Mão",
+            "De Tranco e Vanera"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 15
+        },
+        {
+          "songId": "oswaldir-e-carlos-magrao--gaucho-amigo",
+          "trackId": 417617332,
+          "altTrackIds": [
+            456158962
+          ],
+          "title": "Gaúcho Amigo",
+          "artist": "Oswaldir e Carlos Magrão",
+          "artistOptions": [
+            "Oswaldir e Carlos Magrão",
+            "Renato Borghetti",
+            "Joca Martins",
+            "Porca Véia"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Mocinho Aventureiro",
+            "Nós",
+            "Gaúcho Amigo",
+            "É Disso Que o Velho Gosta"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        },
+        {
+          "songId": "teixeirinha--a-gaita-velha-do-seu-ary",
+          "trackId": 85027261,
+          "altTrackIds": [],
+          "title": "A gaita velha do seu Ary",
+          "artist": "Teixeirinha",
+          "artistOptions": [
+            "Teixeirinha",
+            "Chiquito e Bordoneio",
+            "Sandro Coelho",
+            "Os Fagundes"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Valsas Das Flores",
+            "Coração de luto",
+            "Canarinho cantador",
+            "A gaita velha do seu Ary"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 6
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "walther-morais--tordilho-negro",
+          "trackId": 414484382,
+          "altTrackIds": [
+            422538562,
+            4038031781
+          ],
+          "title": "Tordilho Negro",
+          "artist": "Walther Morais",
+          "artistOptions": [
+            "Walther Morais",
+            "Tchê Barbaridade",
+            "Tchê Garotos",
+            "Gaúcho da Fronteira"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Peão Campeiro e Dançador",
+            "Levando o Sul Nos Arreios",
+            "Tordilho Negro",
+            "Dia de Chuva"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        },
+        {
+          "songId": "paulinho-mocelin--taca-da-paixao",
+          "trackId": 423142632,
+          "altTrackIds": [],
+          "title": "Taça da Paixão",
+          "artist": "Paulinho Mocelin",
+          "artistOptions": [
+            "Baitaca",
+            "Cristiano Quevedo",
+            "Paulinho Mocelin",
+            "Garotos de Ouro"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Meus Dias de Glória",
+            "Caçada de Tatu",
+            "Taça da Paixão",
+            "Mágoa de um Fazendeiro"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 10
+        },
+        {
+          "songId": "tche-barbaridade--de-a-cavalo",
+          "trackId": 428812952,
+          "altTrackIds": [
+            425694712,
+            428454512,
+            483174472,
+            1435019322,
+            1497352202,
+            1673659777
+          ],
+          "title": "De À Cavalo",
+          "artist": "Tchê Barbaridade",
+          "artistOptions": [
+            "Tchê Barbaridade",
+            "Garotos de Ouro",
+            "Baitaca",
+            "Porca Véia"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "A Gaita do Belizário",
+            "Me Chama No Fole",
+            "Até Onde Os Pila Der",
+            "De À Cavalo"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 2
+        },
+        {
+          "songId": "grupo-minuano--latinha-na-mao",
+          "trackId": 459892902,
+          "altTrackIds": [],
+          "title": "LATINHA NA MÃO",
+          "artist": "Grupo Minuano",
+          "artistOptions": [
+            "Grupo Minuano",
+            "Renato Borghetti",
+            "Paulinho Mocelin",
+            "Luiz Marenco"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Recorrendo Os Aguapés",
+            "Nossa Vanera",
+            "Castelo de Sonho",
+            "LATINHA NA MÃO"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        },
+        {
+          "songId": "porca-veia--baile-na-serra",
+          "trackId": 3936755681,
+          "altTrackIds": [],
+          "title": "Baile na Serra",
+          "artist": "Porca Véia",
+          "artistOptions": [
+            "Grupo Portal Gaúcho",
+            "Joca Martins",
+            "Porca Véia",
+            "Teixeirinha"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Baile na Serra",
+            "LEMBRANÇAS",
+            "BALANÇO DO BUGIO",
+            "Castração a Pealo"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 2
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "tche-guri--criado-em-galpao",
+          "trackId": 657333692,
+          "altTrackIds": [],
+          "title": "Criado em Galpão",
+          "artist": "Tchê Guri",
+          "artistOptions": [
+            "César Oliveira e Rogério Melo",
+            "Tchê Guri",
+            "Oswaldir e Carlos Magrão",
+            "Gaúcho da Fronteira"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Criado em Galpão",
+            "Amor de Baile",
+            "A Vida Que o Véio Mandou",
+            "Não Vá"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 12
+        },
+        {
+          "songId": "baitaca--dedo-inchado",
+          "trackId": 429837402,
+          "altTrackIds": [
+            451631452,
+            1780649627,
+            2837509252,
+            2893136111,
+            3130695171,
+            3223358681,
+            3287634671,
+            3330728761,
+            3374717171,
+            3548781741
+          ],
+          "title": "Dedo Inchado",
+          "artist": "Baitaca",
+          "artistOptions": [
+            "Walther Morais",
+            "Joca Martins",
+            "Baitaca",
+            "Tchê Barbaridade"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "DA TEMPLA ANTIGA",
+            "HISTÓRIA DO TICO-LOCO",
+            "Dedo Inchado",
+            "Secretário de Obra"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 8
+        },
+        {
+          "songId": "mano-lima--maneando-porco",
+          "trackId": 416207472,
+          "altTrackIds": [
+            416206372,
+            2310379775
+          ],
+          "title": "Maneando Porco",
+          "artist": "Mano Lima",
+          "artistOptions": [
+            "Os Serranos",
+            "Mano Lima",
+            "João Luiz Corrêa",
+            "Renato Borghetti"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Espantando Bagual",
+            "Cadela Baia",
+            "De Pai para Filho",
+            "Maneando Porco"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        },
+        {
+          "songId": "os-monarcas--eu-nao-sou-convencido",
+          "trackId": 2674688272,
+          "altTrackIds": [],
+          "title": "Eu Não Sou Convencido",
+          "artist": "Os Monarcas",
+          "artistOptions": [
+            "Neto Fagundes",
+            "Garotos de Ouro",
+            "Grupo Rodeio",
+            "Os Monarcas"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Gineteando o Temporal",
+            "Sonhando na Vaneira",
+            "Cheiro de Galpão",
+            "Eu Não Sou Convencido"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        },
+        {
+          "songId": "luiz-marenco--destinos",
+          "trackId": 365207021,
+          "altTrackIds": [
+            365141781,
+            589342822,
+            2744317971,
+            3012839831,
+            3066314361,
+            3214288271,
+            3238284151,
+            3296323151
+          ],
+          "title": "DESTINOS",
+          "artist": "Luiz Marenco",
+          "artistOptions": [
+            "Sandro Coelho",
+            "Luiz Marenco",
+            "Grupo Carqueja",
+            "Grupo Rodeio"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "UM VISTAÇO NA TROPA",
+            "De Boca em Boca",
+            "DESTINOS",
+            "QUANDO O VERSO VEM PRAS CASA"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "walther-morais--criado-em-galpao",
+          "trackId": 414484342,
+          "altTrackIds": [
+            422538692,
+            4003913941
+          ],
+          "title": "Criado Em Galpão",
+          "artist": "Walther Morais",
+          "artistOptions": [
+            "Mano Lima",
+            "César Oliveira e Rogério Melo",
+            "Walther Morais",
+            "Grupo Portal Gaúcho"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Criado Em Galpão",
+            "Peão Campeiro e Dançador",
+            "Numa Tarde de Céu Azul",
+            "A Volta do Tordilho Negro"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        },
+        {
+          "songId": "tche-guri--onde-anda-o-meu-amor",
+          "trackId": 428812602,
+          "altTrackIds": [
+            534808062
+          ],
+          "title": "Onde Anda o Meu Amor",
+          "artist": "Tchê Guri",
+          "artistOptions": [
+            "Tchê Guri",
+            "Luiz Marenco",
+            "Grupo Portal Gaúcho",
+            "Gaúcho da Fronteira"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Amor de Baile",
+            "Costela Gaucha",
+            "Onde Anda o Meu Amor",
+            "Alambrador"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 10
+        },
+        {
+          "songId": "joao-luiz-correa--na-estancia-do-tio-zeca",
+          "trackId": 4271582732,
+          "altTrackIds": [],
+          "title": "Na Estância do Tio Zeca",
+          "artist": "João Luiz Corrêa",
+          "artistOptions": [
+            "Os Fagundes",
+            "Os Serranos",
+            "João Luiz Corrêa",
+            "Tchê Barbaridade"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Na Estância do Tio Zeca",
+            "Campeando Vanera",
+            "Gauchão de Apartamento",
+            "Quando Tapeia o Chapelão"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "garotos-de-ouro--nao-chora-china-veia",
+          "trackId": 779785762,
+          "altTrackIds": [
+            145333400,
+            467331512,
+            2976599691,
+            3067401711,
+            3168844751,
+            3223355561,
+            3294600721,
+            3430500791,
+            3430504211,
+            3450456431
+          ],
+          "title": "NÃO CHORA CHINA VÉIA",
+          "artist": "Garotos de Ouro",
+          "artistOptions": [
+            "Renato Borghetti",
+            "Os Fagundes",
+            "Garotos de Ouro",
+            "Oswaldir e Carlos Magrão"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "A GAITA DO BELIZÁRIO",
+            "NÃO CHORA CHINA VÉIA",
+            "CAPRICHA GAITEIRO",
+            "BATENDO ÁGUA"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 15
+        },
+        {
+          "songId": "porca-veia--fandangueiro",
+          "trackId": 517825582,
+          "altTrackIds": [
+            604441522,
+            2790594712,
+            3066313861,
+            3123066751,
+            3214287331,
+            3221866051,
+            3296389121,
+            3936755611
+          ],
+          "title": "FANDANGUEIRO",
+          "artist": "Porca Véia",
+          "artistOptions": [
+            "Tchê Guri",
+            "Garotos de Ouro",
+            "João Luiz Corrêa",
+            "Porca Véia"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "LEMBRANÇAS",
+            "FANDANGUEIRO",
+            "BALANÇO DO BUGIO",
+            "GAITEIRO POR DEMAIS"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "teixeirinha--o-pobre-joao",
+          "trackId": 1059293662,
+          "altTrackIds": [],
+          "title": "O Pobre João",
+          "artist": "Teixeirinha",
+          "artistOptions": [
+            "Teixeirinha",
+            "César Oliveira e Rogério Melo",
+            "Os 4 Gaudérios",
+            "Grupo Portal Gaúcho"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Cortando Estradão",
+            "O Pobre João",
+            "Valsas Das Flores",
+            "Tordilho negro"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        },
+        {
+          "songId": "joao-luiz-correa--um-cambicho-na-internet",
+          "trackId": 3368133431,
+          "altTrackIds": [
+            3377835791
+          ],
+          "title": "Um Cambicho na Internet",
+          "artist": "João Luiz Corrêa",
+          "artistOptions": [
+            "Chiquito e Bordoneio",
+            "Os Nativos",
+            "João Luiz Corrêa",
+            "Os Serranos"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Um Cambicho na Internet",
+            "Lá Na Campanha",
+            "Cultuando a Tradição",
+            "Quando Tapeia o Chapelão"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 7
+        },
+        {
+          "songId": "mano-lima--destino-da-gente",
+          "trackId": 416207452,
+          "altTrackIds": [],
+          "title": "Destino da Gente",
+          "artist": "Mano Lima",
+          "artistOptions": [
+            "Mano Lima",
+            "Grupo Rodeio",
+            "Grupo Carqueja",
+            "Joca Martins"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Sem \"Paia\" E Sem Fumo",
+            "Maneando Porco",
+            "Destino da Gente",
+            "Cadela Baia"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "tche-guri--de-alma-campeira",
+          "trackId": 641644912,
+          "altTrackIds": [],
+          "title": "De Alma Campeira",
+          "artist": "Tchê Guri",
+          "artistOptions": [
+            "Tchê Guri",
+            "Teixeirinha",
+            "Grupo Carqueja",
+            "Os Fagundes"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "QUANDO A GAITA RONCAR",
+            "De Alma Campeira",
+            "Guria",
+            "A Vida Que o Véio Mandou"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "os-mirins--ha-ha-haia-lagartixa-baia",
+          "trackId": 679408562,
+          "altTrackIds": [
+            430320442
+          ],
+          "title": "Ha Ha Haia Lagartixa Baia",
+          "artist": "Os Mirins",
+          "artistOptions": [
+            "Os Mirins",
+            "Grupo Minuano",
+            "Os 4 Gaudérios",
+            "Neto Fagundes"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Meu Canivete",
+            "Ha Ha Haia Lagartixa Baia",
+            "Tempos de Guri",
+            "O Tranco da Morena Rosa"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 14
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "oswaldir-e-carlos-magrao--mocinho-aventureiro",
+          "trackId": 482524862,
+          "altTrackIds": [],
+          "title": "Mocinho Aventureiro",
+          "artist": "Oswaldir e Carlos Magrão",
+          "artistOptions": [
+            "Sandro Coelho",
+            "Chiquito e Bordoneio",
+            "Oswaldir e Carlos Magrão",
+            "Grupo Rodeio"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Mocinho Aventureiro",
+            "Adeus Mariana",
+            "Lago Verde Azul",
+            "Querência Amada"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 2
+        },
+        {
+          "songId": "baitaca--do-fundo-da-grota",
+          "trackId": 75146050,
+          "altTrackIds": [
+            75988117,
+            75988142,
+            143954980,
+            1114835792,
+            2893136061,
+            2907459001,
+            3074006721,
+            3130695061,
+            3214286281,
+            3223358551,
+            3287634581,
+            3330728821,
+            3484870511,
+            3981776791,
+            4071830471
+          ],
+          "title": "Do Fundo da Grota",
+          "artist": "Baitaca",
+          "artistOptions": [
+            "Baitaca",
+            "Cristiano Quevedo",
+            "Neto Fagundes",
+            "Sandro Coelho"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "DE CHÃO BATIDO",
+            "DA TEMPLA ANTIGA",
+            "Do Fundo da Grota",
+            "Castração a Pialo"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 3
+        },
+        {
+          "songId": "tche-guri--sina-de-andejo",
+          "trackId": 641644992,
+          "altTrackIds": [],
+          "title": "Sina de Andejo",
+          "artist": "Tchê Guri",
+          "artistOptions": [
+            "Joca Martins",
+            "Mano Lima",
+            "Grupo Portal Gaúcho",
+            "Tchê Guri"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "A Vida Que o Véio Mandou",
+            "Guria",
+            "QUANDO A GAITA RONCAR",
+            "Sina de Andejo"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        },
+        {
+          "songId": "grupo-minuano--reencontro",
+          "trackId": 481523042,
+          "altTrackIds": [
+            462836182
+          ],
+          "title": "Reencontro",
+          "artist": "Grupo Minuano",
+          "artistOptions": [
+            "Os Nativos",
+            "César Oliveira e Rogério Melo",
+            "Grupo Minuano",
+            "Os Serranos"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "O Casamento da Doralícia",
+            "Anunciação",
+            "Reencontro",
+            "BOTA DE A PÁ"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 14
+        },
+        {
+          "songId": "porca-veia--baile-da-serra",
+          "trackId": 517825662,
+          "altTrackIds": [
+            452913782,
+            604441682,
+            2893195281,
+            3066313841,
+            3123066731,
+            3214287321,
+            3221866041,
+            3296389111
+          ],
+          "title": "BAILE DA SERRA",
+          "artist": "Porca Véia",
+          "artistOptions": [
+            "Os Serranos",
+            "Baitaca",
+            "Porca Véia",
+            "Os Monarcas"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Pataquero",
+            "BAILE DA SERRA",
+            "Castração a Pealo",
+            "FANDANGUEIRO"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        }
+      ]
     }
   }
 }

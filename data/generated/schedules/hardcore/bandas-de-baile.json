@@ -15206,6 +15206,861 @@
           "clipStart": 5
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "os-atuais--a-saudade",
+          "trackId": 2457687975,
+          "altTrackIds": [
+            2357992365,
+            3227974421,
+            3886716161,
+            4266757912
+          ],
+          "title": "A Saudade",
+          "artist": "Os Atuais",
+          "artistOptions": [
+            "Sul Brass",
+            "Os Atuais",
+            "Flávio Dalcin e Banda Ouro",
+            "G10"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Rosto Desmaquiado",
+            "Barco Do Amor",
+            "A Saudade",
+            "Antes de Ir Embora"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 6
+        },
+        {
+          "songId": "rainha-musical--quinta-parcela",
+          "trackId": 3890322901,
+          "altTrackIds": [],
+          "title": "Quinta Parcela",
+          "artist": "Rainha Musical",
+          "artistOptions": [
+            "San Marino",
+            "Rainha Musical",
+            "Corpo e Alma",
+            "Musical San Francisco"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Tele Ceva",
+            "Do Luxo Pro Lixo",
+            "Quinta Parcela",
+            "A Moça do Supermercado"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "corpo-e-alma--tres-vicios",
+          "trackId": 4185976812,
+          "altTrackIds": [],
+          "title": "Três Vícios",
+          "artist": "Corpo e Alma",
+          "artistOptions": [
+            "Rogério Magrão e Banda",
+            "Pérola Negra",
+            "Corpo e Alma",
+            "Musical San Francisco"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Aquela dos Olhos Negros",
+            "Três Vícios",
+            "Mega Funk Perigosa e Linda",
+            "Bandida"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        },
+        {
+          "songId": "san-marino--essa-cama-eu-nao-vendo",
+          "trackId": 423228792,
+          "altTrackIds": [],
+          "title": "Essa Cama Eu Não Vendo",
+          "artist": "San Marino",
+          "artistOptions": [
+            "Banda Modelo",
+            "Porto do Som",
+            "Sétimo Sentido",
+            "San Marino"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Essa Cama Eu Não Vendo",
+            "Tome um Copo de Cerveja",
+            "Destino",
+            "Mulher Transgênica"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 4
+        },
+        {
+          "songId": "terceira-dimensao--allan-bique",
+          "trackId": 478514372,
+          "altTrackIds": [
+            478364672
+          ],
+          "title": "Allan Bique",
+          "artist": "Terceira Dimensão",
+          "artistOptions": [
+            "Terceira Dimensão",
+            "Champion",
+            "Portal da Serra",
+            "Musical San Francisco"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Sereia",
+            "A Melhor Noite de Sua Vida",
+            "Allan Bique",
+            "Padre"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "rainha-musical--o-pedreiro",
+          "trackId": 1928304427,
+          "altTrackIds": [
+            3207365981,
+            3537874471,
+            3538941811,
+            4224837472,
+            4224843472,
+            4290635202
+          ],
+          "title": "O Pedreiro",
+          "artist": "Rainha Musical",
+          "artistOptions": [
+            "Rainha Musical",
+            "Terceira Dimensão",
+            "San Marino",
+            "Indústria Musical"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Guardanapo",
+            "A Moça do Supermercado",
+            "Jbl",
+            "O Pedreiro"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        },
+        {
+          "songId": "corpo-e-alma--hoje-as-dez",
+          "trackId": 3811558262,
+          "altTrackIds": [
+            3558492391
+          ],
+          "title": "Hoje às Dez",
+          "artist": "Corpo e Alma",
+          "artistOptions": [
+            "Portal da Serra",
+            "Musical Festerê",
+            "San Marino",
+            "Corpo e Alma"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Nosso Amor Terminou (Corpo e Alma 50 anos)",
+            "Hoje às Dez",
+            "Ta Faltando Beijos",
+            "Mega Funk Perigosa e Linda"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 12
+        },
+        {
+          "songId": "industria-musical--vem-tirar-a-minha-liberdade",
+          "trackId": 1682362597,
+          "altTrackIds": [],
+          "title": "Vem Tirar a Minha Liberdade",
+          "artist": "Indústria Musical",
+          "artistOptions": [
+            "Nave Som",
+            "Portal da Serra",
+            "Sétimo Sentido",
+            "Indústria Musical"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Como Num Filme",
+            "Vem Tirar a Minha Liberdade",
+            "Mentiras na Cama",
+            "Ranking"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        },
+        {
+          "songId": "san-marino--nossa-cancao",
+          "trackId": 423228822,
+          "altTrackIds": [],
+          "title": "Nossa Canção",
+          "artist": "San Marino",
+          "artistOptions": [
+            "Porto do Som",
+            "San Marino",
+            "Banda Modelo",
+            "Musical JM"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Nossa Canção",
+            "Foto 3x4",
+            "Essa Cama Eu Não Vendo",
+            "Destino"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 8
+        },
+        {
+          "songId": "champion--dois-amigos",
+          "trackId": 2878158762,
+          "altTrackIds": [],
+          "title": "Dois Amigos",
+          "artist": "Champion",
+          "artistOptions": [
+            "Musical JM",
+            "Portal da Serra",
+            "Champion",
+            "Rota Luminosa"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Tomando Juízo - 30 Anos",
+            "Dois Amigos",
+            "Onde Anda Minha Namorada",
+            "Endereço Errado"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 4
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "passarela--quarto-12",
+          "trackId": 3963868251,
+          "altTrackIds": [],
+          "title": "Quarto 12",
+          "artist": "Passarela",
+          "artistOptions": [
+            "Musical JM",
+            "Champion",
+            "Destaque Nacional",
+            "Passarela"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Quarto 12",
+            "Doutor",
+            "Faz de Conta",
+            "Não Casa Com Ele"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "os-atuais--a-garota-do-baile",
+          "trackId": 2457687935,
+          "altTrackIds": [
+            474455162,
+            2358515135,
+            2457916305,
+            3226072461,
+            3884594501,
+            3886716121,
+            4266736372
+          ],
+          "title": "A Garota Do Baile",
+          "artist": "Os Atuais",
+          "artistOptions": [
+            "Wilceu Pause",
+            "Portal da Serra",
+            "Passarela",
+            "Os Atuais"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Rosto Desmaquiado",
+            "Paloma Blanca",
+            "Barco Do Amor",
+            "A Garota Do Baile"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 8
+        },
+        {
+          "songId": "musical-san-francisco--um-anjo-na-balada",
+          "trackId": 3593503502,
+          "altTrackIds": [
+            2566731422,
+            3585838891
+          ],
+          "title": "Um Anjo Na Balada",
+          "artist": "Musical San Francisco",
+          "artistOptions": [
+            "Champion",
+            "Musical San Francisco",
+            "Flor da Serra",
+            "Sul Brass"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Um Anjo Na Balada",
+            "Um Homem Quando Chora",
+            "O Amigo",
+            "O Garçom E Dois Apaixonados"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 15
+        },
+        {
+          "songId": "champion--chofer-de-taxi-30-anos",
+          "trackId": 2254292967,
+          "altTrackIds": [],
+          "title": "Chofer de Táxi - 30 Anos",
+          "artist": "Champion",
+          "artistOptions": [
+            "Flor da Serra",
+            "Rota Luminosa",
+            "Champion",
+            "Porto do Som"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Chofer de Táxi - 30 Anos",
+            "Eu Acabo Voltando",
+            "Onde Anda Minha Namorada",
+            "Batom 24 Horas"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        },
+        {
+          "songId": "rogerio-magrao-e-banda--tbt-preferido",
+          "trackId": 2369612655,
+          "altTrackIds": [
+            1956224147
+          ],
+          "title": "Tbt Preferido",
+          "artist": "Rogério Magrão e Banda",
+          "artistOptions": [
+            "Nave Som",
+            "Rogério Magrão e Banda",
+            "Champion",
+            "Rota Luminosa"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Recaída Certa",
+            "Moda Que Incomoda",
+            "Vida de Rua",
+            "Tbt Preferido"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 8
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "banda-modelo--ai-o-homem-chora",
+          "trackId": 3488784941,
+          "altTrackIds": [
+            4152808232
+          ],
+          "title": "Aí o Homem Chora",
+          "artist": "Banda Modelo",
+          "artistOptions": [
+            "Rota Luminosa",
+            "Corpo e Alma",
+            "Banda Modelo",
+            "San Marino"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Aí o Homem Chora",
+            "A Vida É Agora",
+            "Perdi o Ônibus do Baile",
+            "Se Eu Não Tivesse Bloqueado"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 15
+        },
+        {
+          "songId": "corpo-e-alma--nosso-amor-terminou-corpo-e-alma-50-anos",
+          "trackId": 1598004842,
+          "altTrackIds": [],
+          "title": "Nosso Amor Terminou (Corpo e Alma 50 anos)",
+          "artist": "Corpo e Alma",
+          "artistOptions": [
+            "Rainha Musical",
+            "Sétimo Sentido",
+            "Corpo e Alma",
+            "Portal da Serra"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Nosso Amor Terminou (Corpo e Alma 50 anos)",
+            "Aquela dos Olhos Negros",
+            "Bandida",
+            "Mentirosa (Corpo e Alma 50 Anos)"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        },
+        {
+          "songId": "passarela--bar-da-esquina",
+          "trackId": 422151312,
+          "altTrackIds": [
+            3963868161
+          ],
+          "title": "Bar da Esquina",
+          "artist": "Passarela",
+          "artistOptions": [
+            "Porto do Som",
+            "Flor da Serra",
+            "Os Atuais",
+            "Passarela"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Bar da Esquina",
+            "A Culpa É Sua",
+            "Não Casa Com Ele",
+            "Amiga.Com"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "nave-som--beijo-bom",
+          "trackId": 3992975471,
+          "altTrackIds": [],
+          "title": "Beijo Bom",
+          "artist": "Nave Som",
+          "artistOptions": [
+            "Rota Luminosa",
+            "Nave Som",
+            "Flor da Serra",
+            "Champion"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Uma Dose Pra Lembrar",
+            "Beijo Bom",
+            "É Sério",
+            "Por Essas e Outras"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "musical-jm--pegando-o-onibus",
+          "trackId": 1812249207,
+          "altTrackIds": [
+            445910502,
+            1812222687,
+            4114776161
+          ],
+          "title": "Pegando o Ônibus",
+          "artist": "Musical JM",
+          "artistOptions": [
+            "Musical JM",
+            "Portal da Serra",
+            "Rogério Magrão e Banda",
+            "Brilha Som"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "A Namorada Que Sumiu",
+            "Primeiro Baile",
+            "Pegando o Ônibus",
+            "Eu Também Já"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 4
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "rainha-musical--a-moca-do-supermercado",
+          "trackId": 3890177061,
+          "altTrackIds": [],
+          "title": "A Moça do Supermercado",
+          "artist": "Rainha Musical",
+          "artistOptions": [
+            "Flor da Serra",
+            "Porto do Som",
+            "San Marino",
+            "Rainha Musical"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Papagaio",
+            "A Moça do Supermercado",
+            "Se Essa Boca Fosse Minha",
+            "Do Luxo Pro Lixo"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "terceira-dimensao--casar-nao-e-comigo",
+          "trackId": 482764492,
+          "altTrackIds": [
+            478364722
+          ],
+          "title": "Casar Não É Comigo",
+          "artist": "Terceira Dimensão",
+          "artistOptions": [
+            "Terceira Dimensão",
+            "Musical San Francisco",
+            "Musical JM",
+            "Pérola Negra"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Vou Pra Santa Catarina",
+            "Casar Não É Comigo",
+            "Allan Bique",
+            "Na Cor Dos Olhos Seus"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 12
+        },
+        {
+          "songId": "os-atuais--voarei",
+          "trackId": 3830345361,
+          "altTrackIds": [
+            4266844142
+          ],
+          "title": "Voarei",
+          "artist": "Os Atuais",
+          "artistOptions": [
+            "Sétimo Sentido",
+            "Terceira Dimensão",
+            "Os Atuais",
+            "Corpo e Alma"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Paloma Blanca",
+            "Voarei",
+            "Do Outro Lado da Cidade",
+            "Barco Do Amor"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 9
+        },
+        {
+          "songId": "musical-jm--carinha-de-santa",
+          "trackId": 1812249177,
+          "altTrackIds": [],
+          "title": "Carinha de Santa",
+          "artist": "Musical JM",
+          "artistOptions": [
+            "Sul Brass",
+            "Sétimo Sentido",
+            "Musical JM",
+            "Pérola Negra"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "O Último Baile",
+            "Amor Mafioso",
+            "Carinha de Santa",
+            "Não Me Abandone"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 3
+        },
+        {
+          "songId": "banda-modelo--indecisao",
+          "trackId": 665543632,
+          "altTrackIds": [],
+          "title": "Indecisão",
+          "artist": "Banda Modelo",
+          "artistOptions": [
+            "Banda Modelo",
+            "Sétimo Sentido",
+            "Destaque Nacional",
+            "Corpo e Alma"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Namoro Ou Sacanagem",
+            "Indecisão",
+            "Fio de cabelo",
+            "A Vida É Agora"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 2
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "terceira-dimensao--a-melhor-noite-de-sua-vida",
+          "trackId": 424985602,
+          "altTrackIds": [],
+          "title": "A Melhor Noite de Sua Vida",
+          "artist": "Terceira Dimensão",
+          "artistOptions": [
+            "Terceira Dimensão",
+            "Portal da Serra",
+            "G10",
+            "Rainha Musical"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "A Melhor Noite de Sua Vida",
+            "Anjo Paranaense",
+            "Na Cor Dos Olhos Seus",
+            "Te Chamo de Anjo"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "corpo-e-alma--para-nao-fala-corpo-e-alma-50-anos",
+          "trackId": 1484728432,
+          "altTrackIds": [],
+          "title": "Para Não Fala (Corpo e Alma 50 Anos)",
+          "artist": "Corpo e Alma",
+          "artistOptions": [
+            "Rainha Musical",
+            "Destaque Nacional",
+            "Rota Luminosa",
+            "Corpo e Alma"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Data Especial",
+            "Nosso Amor Terminou (Corpo e Alma 50 anos)",
+            "Para Não Fala (Corpo e Alma 50 Anos)",
+            "Perigosa E Linda (Corpo e Alma 50 Anos)"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        },
+        {
+          "songId": "os-atuais--paloma-blanca-paloma-mia-amada-mia",
+          "trackId": 537761012,
+          "altTrackIds": [
+            3205123581
+          ],
+          "title": "PALOMA BLANCA, PALOMA MIA (AMADA MIA)",
+          "artist": "Os Atuais",
+          "artistOptions": [
+            "Pérola Negra",
+            "Nave Som",
+            "Os Atuais",
+            "Musical Festerê"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Pássaro Livre",
+            "Rosto Desmaquiado",
+            "PALOMA BLANCA, PALOMA MIA (AMADA MIA)",
+            "Do Outro Lado da Cidade"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "musical-san-francisco--vestido-azul",
+          "trackId": 2881629602,
+          "altTrackIds": [
+            3883194861
+          ],
+          "title": "Vestido Azul",
+          "artist": "Musical San Francisco",
+          "artistOptions": [
+            "Pérola Negra",
+            "Musical San Francisco",
+            "Flor da Serra",
+            "Indústria Musical"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Você Merere o Oscar",
+            "Vestido Azul",
+            "O Amigo",
+            "DIGA LOCUTOR"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 11
+        },
+        {
+          "songId": "musical-jm--final-de-semana",
+          "trackId": 1812248187,
+          "altTrackIds": [
+            430229842,
+            479129882,
+            1812297127,
+            3352768651,
+            3363217451
+          ],
+          "title": "Final de Semana",
+          "artist": "Musical JM",
+          "artistOptions": [
+            "Musical JM",
+            "Rota Luminosa",
+            "Destaque Nacional",
+            "Banda Modelo"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Final de Semana",
+            "Não Me Abandone",
+            "O Último Baile",
+            "Primeiro Baile"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 8
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "rainha-musical--tele-ceva",
+          "trackId": 3909452861,
+          "altTrackIds": [],
+          "title": "Tele Ceva",
+          "artist": "Rainha Musical",
+          "artistOptions": [
+            "Pérola Negra",
+            "Rainha Musical",
+            "Sul Brass",
+            "Destaque Nacional"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Guardanapo",
+            "Tele Ceva",
+            "Tiro de 12",
+            "Se Essa Boca Fosse Minha"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 15
+        },
+        {
+          "songId": "perola-negra--cerveja-e-socorro",
+          "trackId": 4146944892,
+          "altTrackIds": [
+            3680632082
+          ],
+          "title": "Cerveja E Socorro",
+          "artist": "Pérola Negra",
+          "artistOptions": [
+            "Pérola Negra",
+            "Rogério Magrão e Banda",
+            "Champion",
+            "Musical Festerê"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Conversa De Cigana",
+            "A Namorada",
+            "Amor Perigoso",
+            "Cerveja E Socorro"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 9
+        },
+        {
+          "songId": "terceira-dimensao--maria-tcha-tcha-tha",
+          "trackId": 478364792,
+          "altTrackIds": [],
+          "title": "Maria Tchá Tchá Thá",
+          "artist": "Terceira Dimensão",
+          "artistOptions": [
+            "Musical Festerê",
+            "Os Atuais",
+            "Brilha Som",
+            "Terceira Dimensão"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "A Melhor Noite de Sua Vida",
+            "Sereia",
+            "Vou Pra Santa Catarina",
+            "Maria Tchá Tchá Thá"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 15
+        },
+        {
+          "songId": "industria-musical--como-num-filme",
+          "trackId": 3585912061,
+          "altTrackIds": [],
+          "title": "Como Num Filme",
+          "artist": "Indústria Musical",
+          "artistOptions": [
+            "Indústria Musical",
+            "Nave Som",
+            "Rainha Musical",
+            "Sul Brass"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Aviãozinho",
+            "Mentiras na Cama",
+            "Vem Tirar a Minha Liberdade",
+            "Como Num Filme"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        },
+        {
+          "songId": "corpo-e-alma--ta-faltando-beijos",
+          "trackId": 2012203557,
+          "altTrackIds": [
+            2293874025,
+            3252151451,
+            3811558152
+          ],
+          "title": "Ta Faltando Beijos",
+          "artist": "Corpo e Alma",
+          "artistOptions": [
+            "Corpo e Alma",
+            "Sul Brass",
+            "Musical San Francisco",
+            "Brilha Som"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Perigosa E Linda (Corpo e Alma 50 Anos)",
+            "Data Especial",
+            "Bandida",
+            "Ta Faltando Beijos"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        }
+      ]
     }
   }
 }

@@ -20850,6 +20850,1181 @@
           "answerIndex": 1
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "alceu-valenca--anunciacao",
+          "trackId": 1581835,
+          "altTrackIds": [
+            67478522,
+            95946350,
+            112660350,
+            137726289,
+            398061842,
+            418305822,
+            458895732,
+            1696965247,
+            2294783245
+          ],
+          "title": "Anunciação",
+          "artist": "Alceu Valença",
+          "options": [
+            {
+              "title": "He-Man",
+              "artist": "Trem da Alegria"
+            },
+            {
+              "title": "Anunciação",
+              "artist": "Alceu Valença"
+            },
+            {
+              "title": "Vamos dançar",
+              "artist": "Ed Motta"
+            },
+            {
+              "title": "Manuel",
+              "artist": "Ed Motta"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "ira--envelheco-na-cidade",
+          "trackId": 137275304,
+          "altTrackIds": [
+            17135946,
+            63424614,
+            72318762,
+            96076578,
+            98921912,
+            379897291,
+            882399162
+          ],
+          "title": "Envelheço na cidade",
+          "artist": "Ira!",
+          "options": [
+            {
+              "title": "Dias de luta",
+              "artist": "Ira!"
+            },
+            {
+              "title": "Mélodie d'amour",
+              "artist": "Kaoma"
+            },
+            {
+              "title": "Mel Na Boca",
+              "artist": "Almir Guineto"
+            },
+            {
+              "title": "Envelheço na cidade",
+              "artist": "Ira!"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "marina-lima--fullgas",
+          "trackId": 518466782,
+          "altTrackIds": [
+            3068040,
+            3345599,
+            3345748,
+            3346172,
+            17345540,
+            31060141,
+            623718302,
+            866274472,
+            3821650711
+          ],
+          "title": "Fullgás",
+          "artist": "Marina Lima",
+          "options": [
+            {
+              "title": "Fui Eu",
+              "artist": "José Augusto"
+            },
+            {
+              "title": "Rolam As Pedras",
+              "artist": "Kiko Zambianchi"
+            },
+            {
+              "title": "Fullgás",
+              "artist": "Marina Lima"
+            },
+            {
+              "title": "Sábado",
+              "artist": "José Augusto"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "fabio-jr--vida",
+          "trackId": 60868320,
+          "altTrackIds": [
+            6648618,
+            77913357,
+            730769642
+          ],
+          "title": "Vida",
+          "artist": "Fábio Jr.",
+          "options": [
+            {
+              "title": "Vida",
+              "artist": "Fábio Jr."
+            },
+            {
+              "title": "Escravo Da Alegria",
+              "artist": "Toquinho"
+            },
+            {
+              "title": "Caça E Caçador",
+              "artist": "Fábio Jr."
+            },
+            {
+              "title": "Chora Coração",
+              "artist": "Wando"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "oswaldo-montenegro--lua-e-flor",
+          "trackId": 695316,
+          "altTrackIds": [
+            34625851,
+            137167468,
+            714655522,
+            1255214672,
+            2364532545,
+            2789699372,
+            3445629671
+          ],
+          "title": "Lua e flor",
+          "artist": "Oswaldo Montenegro",
+          "options": [
+            {
+              "title": "Nada Por Mim",
+              "artist": "Marina Lima"
+            },
+            {
+              "title": "Lua e flor",
+              "artist": "Oswaldo Montenegro"
+            },
+            {
+              "title": "Sábado",
+              "artist": "José Augusto"
+            },
+            {
+              "title": "De Que Vale Ter Tudo Na Vida",
+              "artist": "José Augusto"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "fundo-de-quintal--miudinho-meu-bem-miudinho",
+          "trackId": 108413836,
+          "altTrackIds": [],
+          "title": "Miudinho, Meu Bem, Miudinho",
+          "artist": "Fundo de Quintal",
+          "options": [
+            {
+              "title": "Codinome Beija-Flor",
+              "artist": "Cazuza"
+            },
+            {
+              "title": "Miudinho, Meu Bem, Miudinho",
+              "artist": "Fundo de Quintal"
+            },
+            {
+              "title": "Bem Que Se Quis",
+              "artist": "Marisa Monte"
+            },
+            {
+              "title": "Corações Psicodélicos",
+              "artist": "Lobão"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "capital-inicial--fatima",
+          "trackId": 42884921,
+          "altTrackIds": [
+            2800632,
+            46148881,
+            70036096,
+            71630132,
+            94403440,
+            137199472,
+            142750218,
+            402707042,
+            402707332,
+            1006478612,
+            1877635977,
+            1990887737,
+            2411022435,
+            2853427982,
+            2862511332,
+            3418036111
+          ],
+          "title": "Fátima",
+          "artist": "Capital Inicial",
+          "options": [
+            {
+              "title": "Sintonia",
+              "artist": "Moraes Moreira"
+            },
+            {
+              "title": "Fátima",
+              "artist": "Capital Inicial"
+            },
+            {
+              "title": "Folha seca",
+              "artist": "Amado Batista"
+            },
+            {
+              "title": "Música Urbana",
+              "artist": "Capital Inicial"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "rosana--custe-o-que-custar",
+          "trackId": 70531811,
+          "altTrackIds": [],
+          "title": "Custe o Que Custar",
+          "artist": "Rosana",
+          "options": [
+            {
+              "title": "Malandragem dá um Tempo",
+              "artist": "Bezerra da Silva"
+            },
+            {
+              "title": "Custe o Que Custar",
+              "artist": "Rosana"
+            },
+            {
+              "title": "Só pro meu prazer",
+              "artist": "Heróis da Resistência"
+            },
+            {
+              "title": "Homem primata",
+              "artist": "Titãs"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "chiclete-com-banana--se-me-chamar-eu-vou",
+          "trackId": 60784351,
+          "altTrackIds": [
+            4303243,
+            71440765,
+            2642305842
+          ],
+          "title": "Se Me Chamar Eu Vou",
+          "artist": "Chiclete com Banana",
+          "options": [
+            {
+              "title": "Meu dengo",
+              "artist": "Roberta Miranda"
+            },
+            {
+              "title": "Se Me Chamar Eu Vou",
+              "artist": "Chiclete com Banana"
+            },
+            {
+              "title": "Envelheço na cidade",
+              "artist": "Ira!"
+            },
+            {
+              "title": "Me Chama",
+              "artist": "Lobão"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "camisa-de-venus--so-o-fim",
+          "trackId": 391366912,
+          "altTrackIds": [
+            567125472,
+            1787769367
+          ],
+          "title": "Só O Fim",
+          "artist": "Camisa de Vênus",
+          "options": [
+            {
+              "title": "Dueto",
+              "artist": "Chico Buarque"
+            },
+            {
+              "title": "Só O Fim",
+              "artist": "Camisa de Vênus"
+            },
+            {
+              "title": "Uni-Duni-Tê",
+              "artist": "Trem da Alegria"
+            },
+            {
+              "title": "Lindo Lago Do Amor",
+              "artist": "Gonzaguinha"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "trio-parada-dura--fuscao-preto",
+          "trackId": 3185338,
+          "altTrackIds": [
+            3185411,
+            780633072
+          ],
+          "title": "Fuscão Preto",
+          "artist": "Trio Parada Dura",
+          "options": [
+            {
+              "title": "Lindo Lago Do Amor",
+              "artist": "Gonzaguinha"
+            },
+            {
+              "title": "Último Adeus",
+              "artist": "Trio Parada Dura"
+            },
+            {
+              "title": "Fuscão Preto",
+              "artist": "Trio Parada Dura"
+            },
+            {
+              "title": "Uma Barata Chamada Kafka",
+              "artist": "Inimigos do Rei"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "a-turma-do-balao-magico--amigos-do-peito-somos-amigos",
+          "trackId": 72207223,
+          "altTrackIds": [
+            60978086,
+            61092777
+          ],
+          "title": "Amigos do Peito (Somos Amigos)",
+          "artist": "A Turma do Balão Mágico",
+          "options": [
+            {
+              "title": "Amigos do Peito (Somos Amigos)",
+              "artist": "A Turma do Balão Mágico"
+            },
+            {
+              "title": "Inútil",
+              "artist": "Ultraje a Rigor"
+            },
+            {
+              "title": "Uma Barata Chamada Kafka",
+              "artist": "Inimigos do Rei"
+            },
+            {
+              "title": "Fátima",
+              "artist": "Capital Inicial"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "biquini-cavadao--timidez",
+          "trackId": 3041315,
+          "altTrackIds": [
+            10701731,
+            16594371,
+            16594378,
+            95990510,
+            96166334,
+            99558814,
+            357233031,
+            358063871,
+            413746092,
+            774687872,
+            780526202,
+            977711382,
+            1686781827,
+            1686862767,
+            1686987557,
+            1772022087,
+            3711329382
+          ],
+          "title": "Timidez",
+          "artist": "Biquini Cavadão",
+          "options": [
+            {
+              "title": "Custe o Que Custar",
+              "artist": "Rosana"
+            },
+            {
+              "title": "Couro de Boi",
+              "artist": "Sérgio Reis"
+            },
+            {
+              "title": "Panela Velha",
+              "artist": "Sérgio Reis"
+            },
+            {
+              "title": "Timidez",
+              "artist": "Biquini Cavadão"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "leci-brandao--ze-do-caroco",
+          "trackId": 3530247,
+          "altTrackIds": [
+            135930744,
+            137256850,
+            1125979822,
+            1536258912,
+            3862579651,
+            4236840532
+          ],
+          "title": "Zé Do Caroço",
+          "artist": "Leci Brandão",
+          "options": [
+            {
+              "title": "Zé Do Caroço",
+              "artist": "Leci Brandão"
+            },
+            {
+              "title": "Haja Amor",
+              "artist": "Luiz Caldas"
+            },
+            {
+              "title": "Isso É Fundo de Quintal",
+              "artist": "Leci Brandão"
+            },
+            {
+              "title": "Esse outro mundo",
+              "artist": "Heróis da Resistência"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "reginaldo-rossi--quando-voce-foi-embora",
+          "trackId": 140888531,
+          "altTrackIds": [
+            1898299697
+          ],
+          "title": "Quando Você Foi Embora",
+          "artist": "Reginaldo Rossi",
+          "options": [
+            {
+              "title": "O Amanhã",
+              "artist": "Simone"
+            },
+            {
+              "title": "Pro Dia Nascer Feliz",
+              "artist": "Barão Vermelho"
+            },
+            {
+              "title": "Amor, Amor, Amor",
+              "artist": "Reginaldo Rossi"
+            },
+            {
+              "title": "Quando Você Foi Embora",
+              "artist": "Reginaldo Rossi"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "gonzaguinha--sangrando",
+          "trackId": 106481678,
+          "altTrackIds": [],
+          "title": "Sangrando",
+          "artist": "Gonzaguinha",
+          "options": [
+            {
+              "title": "Sangrando",
+              "artist": "Gonzaguinha"
+            },
+            {
+              "title": "Homem Com H",
+              "artist": "Ney Matogrosso"
+            },
+            {
+              "title": "Mesmo Que Seja Eu",
+              "artist": "Erasmo Carlos"
+            },
+            {
+              "title": "O Que É O Que É?",
+              "artist": "Gonzaguinha"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "cazuza--o-tempo-nao-para",
+          "trackId": 2760120,
+          "altTrackIds": [
+            406495912
+          ],
+          "title": "O Tempo Não Pára",
+          "artist": "Cazuza",
+          "options": [
+            {
+              "title": "Mil E Uma Noites De Amor",
+              "artist": "Pepeu Gomes"
+            },
+            {
+              "title": "A Vida Não Presta",
+              "artist": "Léo Jaime"
+            },
+            {
+              "title": "Dona",
+              "artist": "Roupa Nova"
+            },
+            {
+              "title": "O Tempo Não Pára",
+              "artist": "Cazuza"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "moraes-moreira--sintonia",
+          "trackId": 121765358,
+          "altTrackIds": [
+            61365287
+          ],
+          "title": "Sintonia",
+          "artist": "Moraes Moreira",
+          "options": [
+            {
+              "title": "Defunto Caguete",
+              "artist": "Bezerra da Silva"
+            },
+            {
+              "title": "Sintonia",
+              "artist": "Moraes Moreira"
+            },
+            {
+              "title": "Fuscão Preto",
+              "artist": "Trio Parada Dura"
+            },
+            {
+              "title": "Último Adeus",
+              "artist": "Trio Parada Dura"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "jorge-ben-jor--taj-mahal",
+          "trackId": 753185,
+          "altTrackIds": [
+            3890990,
+            6951800,
+            112661334,
+            126773133,
+            379814851,
+            405765492,
+            519447942,
+            519990342,
+            537441392,
+            668927262
+          ],
+          "title": "Taj Mahal",
+          "artist": "Jorge Ben Jor",
+          "options": [
+            {
+              "title": "Azul",
+              "artist": "Gal Costa"
+            },
+            {
+              "title": "Os alquimistas estão chegando os alquimistas",
+              "artist": "Jorge Ben Jor"
+            },
+            {
+              "title": "Taj Mahal",
+              "artist": "Jorge Ben Jor"
+            },
+            {
+              "title": "O Meu Guri",
+              "artist": "Chico Buarque"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "gilberto-gil--andar-com-fe",
+          "trackId": 876104422,
+          "altTrackIds": [
+            59279391,
+            904655292,
+            2744715851,
+            2867420502,
+            3260813091,
+            3261275831
+          ],
+          "title": "Andar com fé",
+          "artist": "Gilberto Gil",
+          "options": [
+            {
+              "title": "Minta Meu Sonho",
+              "artist": "Zeca Pagodinho"
+            },
+            {
+              "title": "Aluga-Se",
+              "artist": "Raul Seixas"
+            },
+            {
+              "title": "Andar com fé",
+              "artist": "Gilberto Gil"
+            },
+            {
+              "title": "Capim Guiné",
+              "artist": "Raul Seixas"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "ultraje-a-rigor--nos-vamos-invadir-sua-praia",
+          "trackId": 63652995,
+          "altTrackIds": [
+            3859547,
+            17135763,
+            85143566,
+            85143712,
+            95681868,
+            96168096,
+            99524266,
+            126748183,
+            424036802,
+            424036812,
+            3921824421,
+            3921824691,
+            3921824701,
+            3926294801
+          ],
+          "title": "Nós vamos invadir sua praia",
+          "artist": "Ultraje a Rigor",
+          "options": [
+            {
+              "title": "Uma Barata Chamada Kafka",
+              "artist": "Inimigos do Rei"
+            },
+            {
+              "title": "Nós vamos invadir sua praia",
+              "artist": "Ultraje a Rigor"
+            },
+            {
+              "title": "Corações Psicodélicos",
+              "artist": "Lobão"
+            },
+            {
+              "title": "Ciúme",
+              "artist": "Ultraje a Rigor"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "chico-buarque--o-meu-guri",
+          "trackId": 4679629,
+          "altTrackIds": [
+            2600167,
+            140345653,
+            2484111631,
+            2545314311
+          ],
+          "title": "O Meu Guri",
+          "artist": "Chico Buarque",
+          "options": [
+            {
+              "title": "Gatinha Manhosa",
+              "artist": "Léo Jaime"
+            },
+            {
+              "title": "O Meu Guri",
+              "artist": "Chico Buarque"
+            },
+            {
+              "title": "Vôo de Paz",
+              "artist": "Jorge Aragão"
+            },
+            {
+              "title": "As Sete Vampiras",
+              "artist": "Léo Jaime"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "trio-parada-dura--ultimo-adeus",
+          "trackId": 1726536,
+          "altTrackIds": [
+            126425213,
+            126761311,
+            129014010,
+            780633062,
+            4138939281
+          ],
+          "title": "Último Adeus",
+          "artist": "Trio Parada Dura",
+          "options": [
+            {
+              "title": "Refrão de Bolero",
+              "artist": "Engenheiros do Hawaii"
+            },
+            {
+              "title": "Fuscão Preto",
+              "artist": "Trio Parada Dura"
+            },
+            {
+              "title": "Último Adeus",
+              "artist": "Trio Parada Dura"
+            },
+            {
+              "title": "Dias de luta",
+              "artist": "Ira!"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "barao-vermelho--bete-balanco",
+          "trackId": 11085356,
+          "altTrackIds": [
+            46304171,
+            65733941,
+            103599778,
+            103607654,
+            126748069,
+            527960011,
+            2202692497,
+            2872101522,
+            3261328971,
+            3697121642,
+            3720525192
+          ],
+          "title": "Bete Balanço",
+          "artist": "Barão Vermelho",
+          "options": [
+            {
+              "title": "Piuí Abacaxí",
+              "artist": "Trem da Alegria"
+            },
+            {
+              "title": "Pra dizer adeus",
+              "artist": "Titãs"
+            },
+            {
+              "title": "He-Man",
+              "artist": "Trem da Alegria"
+            },
+            {
+              "title": "Bete Balanço",
+              "artist": "Barão Vermelho"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "a-turma-do-balao-magico--a-galinha-magricela-la-gallina-papanatas",
+          "trackId": 563062792,
+          "altTrackIds": [
+            15318329,
+            60978059,
+            61092665,
+            72207224
+          ],
+          "title": "A Galinha Magricela (La Gallina Papanatas)",
+          "artist": "A Turma do Balão Mágico",
+          "options": [
+            {
+              "title": "Me Chama",
+              "artist": "Lobão"
+            },
+            {
+              "title": "A Galinha Magricela (La Gallina Papanatas)",
+              "artist": "A Turma do Balão Mágico"
+            },
+            {
+              "title": "Fuscão Preto",
+              "artist": "Trio Parada Dura"
+            },
+            {
+              "title": "Ursinho Pimpão (Mi Osito Pelón)",
+              "artist": "A Turma do Balão Mágico"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "sergio-reis--panela-velha",
+          "trackId": 13304179,
+          "altTrackIds": [
+            14838347,
+            15403124,
+            72294584,
+            2043355107,
+            2572786182,
+            2669422042
+          ],
+          "title": "Panela Velha",
+          "artist": "Sérgio Reis",
+          "options": [
+            {
+              "title": "Manuel",
+              "artist": "Ed Motta"
+            },
+            {
+              "title": "Panela Velha",
+              "artist": "Sérgio Reis"
+            },
+            {
+              "title": "Eu Caminhava",
+              "artist": "Nenhum de Nós"
+            },
+            {
+              "title": "Couro de Boi",
+              "artist": "Sérgio Reis"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "fundo-de-quintal--o-show-tem-que-continuar",
+          "trackId": 108415096,
+          "altTrackIds": [
+            13304900,
+            15543109,
+            137792091,
+            1282200842
+          ],
+          "title": "O Show Tem Que Continuar",
+          "artist": "Fundo de Quintal",
+          "options": [
+            {
+              "title": "A Galinha Magricela (La Gallina Papanatas)",
+              "artist": "A Turma do Balão Mágico"
+            },
+            {
+              "title": "Como eu quero",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "O Show Tem Que Continuar",
+              "artist": "Fundo de Quintal"
+            },
+            {
+              "title": "Ursinho Pimpão (Mi Osito Pelón)",
+              "artist": "A Turma do Balão Mágico"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "leandro-e-leonardo--teu-olhar",
+          "trackId": 4090988,
+          "altTrackIds": [],
+          "title": "Teu olhar",
+          "artist": "Leandro & Leonardo",
+          "options": [
+            {
+              "title": "Teu olhar",
+              "artist": "Leandro & Leonardo"
+            },
+            {
+              "title": "Eu Não Matei Joana d'Arc",
+              "artist": "Camisa de Vênus"
+            },
+            {
+              "title": "Estranha Loucura",
+              "artist": "Alcione"
+            },
+            {
+              "title": "Pelo Interfone",
+              "artist": "Ritchie"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "os-paralamas-do-sucesso--lanterna-dos-afogados",
+          "trackId": 17773286,
+          "altTrackIds": [
+            3317585,
+            52878151,
+            112659728,
+            423567192,
+            1544061962,
+            2371667475,
+            3117497391,
+            3419859231
+          ],
+          "title": "Lanterna Dos Afogados",
+          "artist": "Os Paralamas do Sucesso",
+          "options": [
+            {
+              "title": "Malandro",
+              "artist": "Jorge Aragão"
+            },
+            {
+              "title": "Coisa de Pele",
+              "artist": "Jorge Aragão"
+            },
+            {
+              "title": "Amigos do Peito (Somos Amigos)",
+              "artist": "A Turma do Balão Mágico"
+            },
+            {
+              "title": "Lanterna Dos Afogados",
+              "artist": "Os Paralamas do Sucesso"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "jose-augusto--fui-eu",
+          "trackId": 1755461427,
+          "altTrackIds": [
+            1832523557
+          ],
+          "title": "Fui Eu",
+          "artist": "José Augusto",
+          "options": [
+            {
+              "title": "Olhos Coloridos",
+              "artist": "Sandra de Sá"
+            },
+            {
+              "title": "Dança da Solidão",
+              "artist": "Beth Carvalho"
+            },
+            {
+              "title": "Fui Eu",
+              "artist": "José Augusto"
+            },
+            {
+              "title": "Bye Bye Tristeza",
+              "artist": "Sandra de Sá"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "fagner--deslizes",
+          "trackId": 13534726,
+          "altTrackIds": [
+            108374124,
+            450675442,
+            531044591
+          ],
+          "title": "Deslizes",
+          "artist": "Fagner",
+          "options": [
+            {
+              "title": "Último Adeus",
+              "artist": "Trio Parada Dura"
+            },
+            {
+              "title": "Bandolins",
+              "artist": "Oswaldo Montenegro"
+            },
+            {
+              "title": "Deslizes",
+              "artist": "Fagner"
+            },
+            {
+              "title": "Aqueles olhos",
+              "artist": "Leandro & Leonardo"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "chitaozinho-e-xororo--se-deus-me-ouvisse",
+          "trackId": 3415701,
+          "altTrackIds": [
+            4685838,
+            102521200,
+            106343632,
+            135869728,
+            141338799,
+            368759291,
+            426043682,
+            437772152,
+            685843852,
+            826866432,
+            1157001682,
+            1461684402,
+            1463123292,
+            2256519047
+          ],
+          "title": "Se Deus Me Ouvisse",
+          "artist": "Chitãozinho & Xororó",
+          "options": [
+            {
+              "title": "No Mundo Da Lua",
+              "artist": "Biquini Cavadão"
+            },
+            {
+              "title": "Timidez",
+              "artist": "Biquini Cavadão"
+            },
+            {
+              "title": "Como Dois Animais",
+              "artist": "Alceu Valença"
+            },
+            {
+              "title": "Se Deus Me Ouvisse",
+              "artist": "Chitãozinho & Xororó"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "fabio-jr--caca-e-cacador",
+          "trackId": 70282105,
+          "altTrackIds": [
+            5502406,
+            6648612,
+            7674848,
+            13304167,
+            13309733,
+            13309895,
+            15402889,
+            60868315,
+            62224881,
+            77913333,
+            730769632
+          ],
+          "title": "Caça E Caçador",
+          "artist": "Fábio Jr.",
+          "options": [
+            {
+              "title": "Caça E Caçador",
+              "artist": "Fábio Jr."
+            },
+            {
+              "title": "Se Me Chamar Eu Vou",
+              "artist": "Chiclete com Banana"
+            },
+            {
+              "title": "Vida",
+              "artist": "Fábio Jr."
+            },
+            {
+              "title": "Veja (Margarida)",
+              "artist": "Elba Ramalho"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "kid-abelha--lagrimas-e-chuva",
+          "trackId": 61341462,
+          "altTrackIds": [
+            58065881,
+            82463762,
+            82829018,
+            104797192,
+            126773007,
+            347750781,
+            433509332,
+            434271422,
+            458937692,
+            621862622,
+            4042480531
+          ],
+          "title": "Lágrimas e chuva",
+          "artist": "Kid Abelha",
+          "options": [
+            {
+              "title": "Como eu quero",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "Bola De Meia, Bola De Gude",
+              "artist": "14 Bis"
+            },
+            {
+              "title": "Lágrimas e chuva",
+              "artist": "Kid Abelha"
+            },
+            {
+              "title": "Pelo Interfone",
+              "artist": "Ritchie"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "sandra-de-sa--bye-bye-tristeza",
+          "trackId": 128436071,
+          "altTrackIds": [
+            4682397,
+            32903171,
+            416688562,
+            1054522952,
+            1054529632,
+            1054529822,
+            1054871222,
+            1054887302
+          ],
+          "title": "Bye Bye Tristeza",
+          "artist": "Sandra de Sá",
+          "options": [
+            {
+              "title": "Corações Psicodélicos",
+              "artist": "Lobão"
+            },
+            {
+              "title": "Lenda das Sereias, Rainha do Mar",
+              "artist": "Marisa Monte"
+            },
+            {
+              "title": "Bye Bye Tristeza",
+              "artist": "Sandra de Sá"
+            },
+            {
+              "title": "Tempo Perdido",
+              "artist": "Legião Urbana"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
     }
   }
 }

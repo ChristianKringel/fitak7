@@ -17461,6 +17461,1002 @@
           "clipStart": 12
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "kid-abelha--alice-nao-me-escreva-aquela-carta-de-amor",
+          "trackId": 433508912,
+          "altTrackIds": [
+            54619661,
+            82463772,
+            82829004,
+            98692222,
+            126773035,
+            433509252,
+            434271252
+          ],
+          "title": "Alice (Não me escreva aquela carta de amor)",
+          "artist": "Kid Abelha",
+          "artistOptions": [
+            "Los Hermanos",
+            "Secos & Molhados",
+            "Kid Abelha",
+            "Pitty"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Alice (Não me escreva aquela carta de amor)",
+            "A fórmula do amor",
+            "Como eu quero",
+            "Por que não eu?"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 2
+        },
+        {
+          "songId": "titas--e-preciso-saber-viver",
+          "trackId": 36363011,
+          "altTrackIds": [
+            3750836792
+          ],
+          "title": "É preciso saber viver",
+          "artist": "Titãs",
+          "artistOptions": [
+            "CPM 22",
+            "Titãs",
+            "Rita Lee",
+            "Ira!"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "É preciso saber viver",
+            "Os Cegos do Castelo",
+            "Marvin",
+            "Epitáfio"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 14
+        },
+        {
+          "songId": "rita-lee--xuxuzinho",
+          "trackId": 1140484232,
+          "altTrackIds": [],
+          "title": "Xuxuzinho",
+          "artist": "Rita Lee",
+          "artistOptions": [
+            "Roupa Nova",
+            "Rita Lee",
+            "Os Mutantes",
+            "Raimundos"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Amor E Sexo",
+            "Mania De Você",
+            "Xuxuzinho",
+            "Reza"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        },
+        {
+          "songId": "skank--tanto-i-want-you",
+          "trackId": 15350090,
+          "altTrackIds": [
+            7246275,
+            63135967,
+            136477914,
+            544400772,
+            561561202,
+            2063267217
+          ],
+          "title": "Tanto (I Want You)",
+          "artist": "Skank",
+          "artistOptions": [
+            "Skank",
+            "Ira!",
+            "Pitty",
+            "Novos Baianos"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Tanto (I Want You)",
+            "Sutilmente",
+            "Vamos Fugir",
+            "Garota Nacional"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 5
+        },
+        {
+          "songId": "o-rappa--auto-reverse",
+          "trackId": 70046738,
+          "altTrackIds": [
+            69592523,
+            430494502,
+            3827710611
+          ],
+          "title": "Auto-reverse",
+          "artist": "O Rappa",
+          "artistOptions": [
+            "O Rappa",
+            "CPM 22",
+            "Skank",
+            "Kid Abelha"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Auto-reverse",
+            "Hey Joe",
+            "Me deixa",
+            "Minha alma (A paz que eu não quero)"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "kid-abelha--nada-por-mim",
+          "trackId": 58065991,
+          "altTrackIds": [
+            54340771,
+            54619751,
+            347750771
+          ],
+          "title": "Nada por mim",
+          "artist": "Kid Abelha",
+          "artistOptions": [
+            "Roupa Nova",
+            "Kid Abelha",
+            "Nação Zumbi",
+            "Nenhum de Nós"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Lágrimas e chuva",
+            "A fórmula do amor",
+            "Nada por mim",
+            "Por que não eu?"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 6
+        },
+        {
+          "songId": "roupa-nova--chuva-de-prata",
+          "trackId": 15485816,
+          "altTrackIds": [
+            13290110,
+            16161399,
+            52263041,
+            67795803,
+            71368239,
+            780697352,
+            1550351242,
+            2155120907,
+            2252952497,
+            2255253547
+          ],
+          "title": "Chuva de Prata",
+          "artist": "Roupa Nova",
+          "artistOptions": [
+            "Roupa Nova",
+            "Os Mutantes",
+            "Raimundos",
+            "Skank"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Chuva de Prata",
+            "A Viagem",
+            "Dona",
+            "Volta pra Mim"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 2
+        },
+        {
+          "songId": "matanza--meio-psicopata",
+          "trackId": 96188834,
+          "altTrackIds": [
+            96166244
+          ],
+          "title": "Meio Psicopata",
+          "artist": "Matanza",
+          "artistOptions": [
+            "Titãs",
+            "Capital Inicial",
+            "Matanza",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "A Arte do Insulto",
+            "Meio Psicopata",
+            "Remédios Demais",
+            "A Menor Paciência"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 10
+        },
+        {
+          "songId": "los-hermanos--primavera",
+          "trackId": 13305152,
+          "altTrackIds": [
+            62224581
+          ],
+          "title": "Primavera",
+          "artist": "Los Hermanos",
+          "artistOptions": [
+            "Los Hermanos",
+            "Charlie Brown Jr.",
+            "Os Mutantes",
+            "O Rappa"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Sentimental",
+            "O Vencedor",
+            "Primavera",
+            "Quem Sabe"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 4
+        },
+        {
+          "songId": "titas--go-back",
+          "trackId": 36364151,
+          "altTrackIds": [
+            36363231,
+            36363581,
+            124138156,
+            126723401,
+            142838676,
+            2202692387,
+            3750836712
+          ],
+          "title": "Go Back",
+          "artist": "Titãs",
+          "artistOptions": [
+            "Titãs",
+            "RPM",
+            "Raimundos",
+            "Kid Abelha"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Go Back",
+            "Pra dizer adeus",
+            "É preciso saber viver",
+            "Homem primata"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "barao-vermelho--pro-dia-nascer-feliz",
+          "trackId": 87149227,
+          "altTrackIds": [
+            16093237,
+            16094426,
+            46304221,
+            103599776,
+            126748065,
+            527960001,
+            527961801,
+            556383152,
+            556383212,
+            2202692487,
+            2872101752,
+            3258754941,
+            3261366831,
+            3284195561
+          ],
+          "title": "Pro Dia Nascer Feliz",
+          "artist": "Barão Vermelho",
+          "artistOptions": [
+            "Os Paralamas do Sucesso",
+            "Os Mutantes",
+            "Engenheiros do Hawaii",
+            "Barão Vermelho"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Pro Dia Nascer Feliz",
+            "Amor meu grande amor",
+            "Codinome beija-flor",
+            "Por você"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "titas--gostava-tanto-de-voce",
+          "trackId": 36362551,
+          "altTrackIds": [
+            126723415
+          ],
+          "title": "Gostava tanto de você",
+          "artist": "Titãs",
+          "artistOptions": [
+            "Titãs",
+            "Kid Abelha",
+            "RPM",
+            "Nação Zumbi"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Enquanto Houver Sol",
+            "Pra dizer adeus",
+            "É preciso saber viver",
+            "Gostava tanto de você"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 8
+        },
+        {
+          "songId": "pitty--por-onde-andei",
+          "trackId": 2654658762,
+          "altTrackIds": [],
+          "title": "Por Onde Andei",
+          "artist": "Pitty",
+          "artistOptions": [
+            "Nenhum de Nós",
+            "Titãs",
+            "Matanza",
+            "Pitty"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Semana Que Vem",
+            "Admirável Chip Novo",
+            "Por Onde Andei",
+            "Na Sua Estante"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        },
+        {
+          "songId": "novos-baianos--acabou-chorare",
+          "trackId": 3495588831,
+          "altTrackIds": [
+            420901192,
+            675343242,
+            3495550681
+          ],
+          "title": "Acabou Chorare",
+          "artist": "Novos Baianos",
+          "artistOptions": [
+            "Titãs",
+            "Skank",
+            "Mamonas Assassinas",
+            "Novos Baianos"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Mistério do Planeta",
+            "Acabou Chorare",
+            "Brasil pandeiro",
+            "Swing de Campo Grande"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 10
+        },
+        {
+          "songId": "roupa-nova--amar-e",
+          "trackId": 2584835252,
+          "altTrackIds": [
+            6488086,
+            13290114,
+            16513313,
+            52263101,
+            67795847,
+            780697342,
+            1550351222,
+            2155121007,
+            2252952487,
+            2255253537
+          ],
+          "title": "Amar é...",
+          "artist": "Roupa Nova",
+          "artistOptions": [
+            "Ultraje a Rigor",
+            "Raimundos",
+            "Roupa Nova",
+            "Kid Abelha"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Amar é...",
+            "Meu Universo É Você",
+            "Whisky a Go-Go",
+            "Dona"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "legiao-urbana--pais-e-filhos",
+          "trackId": 3529946,
+          "altTrackIds": [
+            3530216,
+            422282302,
+            423088272
+          ],
+          "title": "Pais E Filhos",
+          "artist": "Legião Urbana",
+          "artistOptions": [
+            "Barão Vermelho",
+            "Pitty",
+            "Novos Baianos",
+            "Legião Urbana"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Pais E Filhos",
+            "Vento No Litoral",
+            "Que Pais É Este",
+            "Faroeste Caboclo"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "titas--policia",
+          "trackId": 36363341,
+          "altTrackIds": [
+            4102753,
+            36363241,
+            43819721,
+            43819941,
+            60793309,
+            62791483,
+            105256958,
+            106404640,
+            126723397,
+            137199672,
+            142838774,
+            1282055152,
+            2202692407,
+            3750836822
+          ],
+          "title": "Polícia",
+          "artist": "Titãs",
+          "artistOptions": [
+            "Titãs",
+            "Barão Vermelho",
+            "Ultraje a Rigor",
+            "Nação Zumbi"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Polícia",
+            "Sonífera ilha",
+            "Marvin",
+            "Homem primata"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        },
+        {
+          "songId": "matanza--clube-dos-canalhas",
+          "trackId": 96188826,
+          "altTrackIds": [
+            96166268,
+            99559026
+          ],
+          "title": "Clube Dos Canalhas",
+          "artist": "Matanza",
+          "artistOptions": [
+            "Matanza",
+            "Novos Baianos",
+            "Titãs",
+            "Ultraje a Rigor"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Eu Não Gosto de Ninguém",
+            "Remédios Demais",
+            "Bom É Quando Faz Mal",
+            "Clube Dos Canalhas"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 6
+        },
+        {
+          "songId": "os-paralamas-do-sucesso--marvin",
+          "trackId": 423089222,
+          "altTrackIds": [],
+          "title": "Marvin",
+          "artist": "Os Paralamas do Sucesso",
+          "artistOptions": [
+            "Pitty",
+            "Capital Inicial",
+            "Raimundos",
+            "Os Paralamas do Sucesso"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Marvin",
+            "O Amor Não Sabe Esperar",
+            "Lourinha Bombril",
+            "Cuide Bem Do Seu Amor"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        },
+        {
+          "songId": "rita-lee--banho-de-espuma",
+          "trackId": 104914374,
+          "altTrackIds": [
+            1408860412
+          ],
+          "title": "Banho De Espuma",
+          "artist": "Rita Lee",
+          "artistOptions": [
+            "Nação Zumbi",
+            "Secos & Molhados",
+            "Rita Lee",
+            "Novos Baianos"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Banho De Espuma",
+            "Reza",
+            "Lança Perfume",
+            "Amor E Sexo"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "ira--sentado-a-beira-do-caminho",
+          "trackId": 95986754,
+          "altTrackIds": [],
+          "title": "Sentado À Beira do Caminho",
+          "artist": "Ira!",
+          "artistOptions": [
+            "Ira!",
+            "Novos Baianos",
+            "CPM 22",
+            "Matanza"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Sentado À Beira do Caminho",
+            "Bebendo Vinho",
+            "Flores em você",
+            "Dias de luta"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 2
+        },
+        {
+          "songId": "matanza--bom-e-quando-faz-mal",
+          "trackId": 96219840,
+          "altTrackIds": [
+            96166278,
+            99559016
+          ],
+          "title": "Bom É Quando Faz Mal",
+          "artist": "Matanza",
+          "artistOptions": [
+            "Skank",
+            "Engenheiros do Hawaii",
+            "Nenhum de Nós",
+            "Matanza"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Bom É Quando Faz Mal",
+            "Meio Psicopata",
+            "Pé Na Porta, Soco Na Cara",
+            "A Menor Paciência"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 14
+        },
+        {
+          "songId": "capital-inicial--primeiros-erros-chove",
+          "trackId": 46148711,
+          "altTrackIds": [
+            71630142,
+            137199464,
+            2411022315,
+            2853427922,
+            2862511232,
+            3418036071,
+            3442162141
+          ],
+          "title": "Primeiros Erros (Chove)",
+          "artist": "Capital Inicial",
+          "artistOptions": [
+            "Capital Inicial",
+            "Ira!",
+            "Novos Baianos",
+            "Charlie Brown Jr."
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Tudo Que Vai",
+            "Não Olhe pra Trás",
+            "Primeiros Erros (Chove)",
+            "Natasha"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 12
+        },
+        {
+          "songId": "roupa-nova--linda-demais",
+          "trackId": 15485837,
+          "altTrackIds": [
+            4683253,
+            13290109,
+            16161401,
+            52263061,
+            67795809,
+            71368244,
+            71368863,
+            774689022,
+            780697312,
+            2155120917,
+            2252952557,
+            2255253607
+          ],
+          "title": "Linda Demais",
+          "artist": "Roupa Nova",
+          "artistOptions": [
+            "Ira!",
+            "Capital Inicial",
+            "Os Paralamas do Sucesso",
+            "Roupa Nova"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Dona",
+            "A Força do Amor",
+            "Linda Demais",
+            "Whisky a Go-Go"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        },
+        {
+          "songId": "rita-lee--nem-luxo-nem-lixo",
+          "trackId": 105596902,
+          "altTrackIds": [
+            140344295,
+            1408860422,
+            2576950232
+          ],
+          "title": "Nem Luxo Nem Lixo",
+          "artist": "Rita Lee",
+          "artistOptions": [
+            "RPM",
+            "Rita Lee",
+            "Raimundos",
+            "Los Hermanos"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Reza",
+            "Mania De Você",
+            "Nem Luxo Nem Lixo",
+            "Lança Perfume"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "pitty--equalize",
+          "trackId": 95987830,
+          "altTrackIds": [
+            95987712,
+            1148121772,
+            1257635242,
+            2578279922,
+            2630690432,
+            2654658772
+          ],
+          "title": "Equalize",
+          "artist": "Pitty",
+          "artistOptions": [
+            "Roupa Nova",
+            "Pitty",
+            "Nenhum de Nós",
+            "Ira!"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Me Adora",
+            "Equalize",
+            "Teto de Vidro",
+            "Máscara"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 14
+        },
+        {
+          "songId": "os-mutantes--jardim-eletrico",
+          "trackId": 1560012,
+          "altTrackIds": [
+            4675552
+          ],
+          "title": "Jardim Elétrico",
+          "artist": "Os Mutantes",
+          "artistOptions": [
+            "RPM",
+            "Nação Zumbi",
+            "Charlie Brown Jr.",
+            "Os Mutantes"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Jardim Elétrico",
+            "Panis Et Circenses",
+            "Baby",
+            "Le Premier Bonheur Du Jour"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "rita-lee--ovelha-negra",
+          "trackId": 15709222,
+          "altTrackIds": [
+            69899387,
+            76414490,
+            128068975,
+            140344321,
+            2576950322,
+            3059129101,
+            4117973791
+          ],
+          "title": "Ovelha Negra",
+          "artist": "Rita Lee",
+          "artistOptions": [
+            "Mamonas Assassinas",
+            "Barão Vermelho",
+            "Roupa Nova",
+            "Rita Lee"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Lança Perfume",
+            "Mania De Você",
+            "Ovelha Negra",
+            "Minha Vida"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 8
+        },
+        {
+          "songId": "barao-vermelho--vem-quente-que-eu-estou-fervendo",
+          "trackId": 1409437182,
+          "altTrackIds": [
+            126748079,
+            137275346,
+            556383132
+          ],
+          "title": "Vem quente que eu estou fervendo",
+          "artist": "Barão Vermelho",
+          "artistOptions": [
+            "Ultraje a Rigor",
+            "Mamonas Assassinas",
+            "Pitty",
+            "Barão Vermelho"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Maior Abandonado",
+            "O poeta está vivo",
+            "Vem quente que eu estou fervendo",
+            "Codinome beija-flor"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "titas--os-cegos-do-castelo",
+          "trackId": 124138162,
+          "altTrackIds": [
+            60793318
+          ],
+          "title": "Os Cegos do Castelo",
+          "artist": "Titãs",
+          "artistOptions": [
+            "Titãs",
+            "Secos & Molhados",
+            "Ira!",
+            "Novos Baianos"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Pra dizer adeus",
+            "Homem primata",
+            "Epitáfio",
+            "Os Cegos do Castelo"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "skank--ainda-gosto-dela",
+          "trackId": 13357312,
+          "altTrackIds": [
+            5815654,
+            7246251,
+            46211341,
+            63135951,
+            653449692
+          ],
+          "title": "Ainda Gosto Dela",
+          "artist": "Skank",
+          "artistOptions": [
+            "Skank",
+            "Secos & Molhados",
+            "Matanza",
+            "Titãs"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Garota Nacional",
+            "Ainda Gosto Dela",
+            "Algo Parecido",
+            "Dois Rios"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "raimundos--deixa-eu-falar",
+          "trackId": 761265,
+          "altTrackIds": [
+            78522943,
+            350038601,
+            370317461
+          ],
+          "title": "Deixa eu falar...",
+          "artist": "Raimundos",
+          "artistOptions": [
+            "Raimundos",
+            "O Rappa",
+            "Rita Lee",
+            "Charlie Brown Jr."
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Andar na pedra",
+            "Me lambe",
+            "Eu quero ver o oco",
+            "Deixa eu falar..."
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 7
+        },
+        {
+          "songId": "charlie-brown-jr--papo-reto-prazer-e-sexo-o-resto-e-negocio",
+          "trackId": 3412892,
+          "altTrackIds": [
+            419953142,
+            709616332,
+            971480012,
+            1321030072,
+            1422461912,
+            1440114952,
+            1509938142,
+            1509945382,
+            2020165027,
+            2020190647,
+            2431798085,
+            2864260092,
+            2864260462,
+            3105272211
+          ],
+          "title": "Papo Reto (Prazer É Sexo O Resto É Negócio)",
+          "artist": "Charlie Brown Jr.",
+          "artistOptions": [
+            "Charlie Brown Jr.",
+            "Capital Inicial",
+            "Titãs",
+            "Mamonas Assassinas"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Papo Reto (Prazer É Sexo O Resto É Negócio)",
+            "Meu Novo Mundo",
+            "Como Tudo Deve Ser",
+            "Me Encontra"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 2
+        },
+        {
+          "songId": "barao-vermelho--por-voce",
+          "trackId": 556382992,
+          "altTrackIds": [
+            7446765,
+            70041293,
+            527959921,
+            527961671,
+            2872101732,
+            3067954821,
+            3261329001,
+            3284195581
+          ],
+          "title": "Por você",
+          "artist": "Barão Vermelho",
+          "artistOptions": [
+            "Barão Vermelho",
+            "Kid Abelha",
+            "Los Hermanos",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Codinome beija-flor",
+            "Por você",
+            "Amor meu grande amor",
+            "Pro Dia Nascer Feliz"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 15
+        },
+        {
+          "songId": "o-rappa--mar-de-gente",
+          "trackId": 772713,
+          "altTrackIds": [
+            689911,
+            3915924,
+            7447312,
+            7447324,
+            63420127,
+            142838580,
+            430494482,
+            3827710681
+          ],
+          "title": "Mar de gente",
+          "artist": "O Rappa",
+          "artistOptions": [
+            "RPM",
+            "Barão Vermelho",
+            "O Rappa",
+            "Ira!"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Mar de gente",
+            "Sentimento",
+            "Me deixa",
+            "O que sobrou do céu"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 5
+        }
+      ]
     }
   }
 }

@@ -14301,6 +14301,827 @@
           "clipStart": 2
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "os-montanari--o-verao-sempre-vai-voltar",
+          "trackId": 3049792291,
+          "altTrackIds": [
+            82594860,
+            3129418891,
+            3129521091
+          ],
+          "title": "O Verão Sempre Vai Voltar",
+          "artist": "Os Montanari",
+          "artistOptions": [
+            "La Montanara",
+            "Super Banda Hopus",
+            "Os Montanari",
+            "Super Banda Santa Cruz"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Gosto Doce da Paixão (Es Geth Uns Gut)",
+            "Bar do Stits",
+            "Melô do Rolo",
+            "O Verão Sempre Vai Voltar"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 14
+        },
+        {
+          "songId": "la-montanara--daqui-pra-frente-so-para-tras",
+          "trackId": 2306578635,
+          "altTrackIds": [],
+          "title": "Daqui Pra Frente Só Para Trás",
+          "artist": "La Montanara",
+          "artistOptions": [
+            "Os Futuristas",
+            "Banda Cavalinho",
+            "Super Banda Santa Cruz",
+            "La Montanara"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Marina - Rosita",
+            "Curtindo a Vida",
+            "Bandida",
+            "Daqui Pra Frente Só Para Trás"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        },
+        {
+          "songId": "super-banda-hopus--alte-kameraden-cover",
+          "trackId": 1516211592,
+          "altTrackIds": [],
+          "title": "ALTE KAMERADEN (Cover)",
+          "artist": "Super Banda Hopus",
+          "artistOptions": [
+            "Super Banda Hopus",
+            "Super Banda Choppão",
+            "Vox 3",
+            "Super Banda Santa Cruz"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "ALTE KAMERADEN (Cover)",
+            "Festa do Chopp",
+            "Stein Haus Cervejaria",
+            "Dança do Pula Pula"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 8
+        },
+        {
+          "songId": "vox-3--trinca-mas-nao-trepa",
+          "trackId": 445853692,
+          "altTrackIds": [
+            449499902,
+            480281322
+          ],
+          "title": "Trinca, Mas Não Trepa",
+          "artist": "Vox 3",
+          "artistOptions": [
+            "Super Musical Monte Carlo",
+            "La Montanara",
+            "Banda Ghermania",
+            "Vox 3"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "E - Wurstwagen",
+            "Segue a Frida ( Paródia Follow The Leader )",
+            "Trinca, Mas Não Trepa",
+            "Chopp e Schnaps"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        },
+        {
+          "songId": "super-banda-choppao--valsa-dos-amores",
+          "trackId": 463900212,
+          "altTrackIds": [
+            4071608681
+          ],
+          "title": "VALSA DOS AMORES",
+          "artist": "Super Banda Choppão",
+          "artistOptions": [
+            "Banda Munich",
+            "Vox 3",
+            "Super Banda Choppão",
+            "Super Banda K'necus"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Zigge Zagge",
+            "VALSA DOS AMORES",
+            "HEYO",
+            "O QUE TEM A ROSA"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 7
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "monte-azul--baile-de-alemao",
+          "trackId": 2814050032,
+          "altTrackIds": [],
+          "title": "Baile de Alemão",
+          "artist": "Monte Azul",
+          "artistOptions": [
+            "Monte Azul",
+            "Os Futuristas",
+            "Vox 3",
+            "Super Banda K'necus"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "El peso del silencio",
+            "É Homem ou Mulher?",
+            "Luz de faro",
+            "Baile de Alemão"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 14
+        },
+        {
+          "songId": "os-montanari--bum-bum-tcha-rok-mi",
+          "trackId": 456619372,
+          "altTrackIds": [],
+          "title": "Bum Bum Tcha (Rok-Mi)",
+          "artist": "Os Montanari",
+          "artistOptions": [
+            "Super Banda Santa Cruz",
+            "Os Montanari",
+            "Vox 3",
+            "Super Banda Hopus"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Heyo, Heyo",
+            "O Verão Sempre Vai Voltar",
+            "Zic, Zac",
+            "Bum Bum Tcha (Rok-Mi)"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        },
+        {
+          "songId": "la-montanara--so-falta-voce",
+          "trackId": 3615340892,
+          "altTrackIds": [],
+          "title": "Só Falta Você",
+          "artist": "La Montanara",
+          "artistOptions": [
+            "Banda Ghermania",
+            "La Montanara",
+            "Os Futuristas",
+            "Os Montanari"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Marina - Rosita",
+            "Curtindo a Vida",
+            "Na Magia da Música",
+            "Só Falta Você"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        },
+        {
+          "songId": "vox-3--das-geht-nach-blumenau",
+          "trackId": 480281352,
+          "altTrackIds": [],
+          "title": "Das Geht Nach Blumenau",
+          "artist": "Vox 3",
+          "artistOptions": [
+            "Monte Azul",
+            "Super Banda Hopus",
+            "Banda Munich",
+            "Vox 3"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Shuainarái",
+            "Centopéia do Chopp",
+            "Alemão de Blumenau",
+            "Das Geht Nach Blumenau"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 12
+        },
+        {
+          "songId": "super-banda-santa-cruz--alemon-popaion",
+          "trackId": 1608662992,
+          "altTrackIds": [],
+          "title": "Alemon Popaion",
+          "artist": "Super Banda Santa Cruz",
+          "artistOptions": [
+            "Super Banda Santa Cruz",
+            "Super Musical Monte Carlo",
+            "Monte Azul",
+            "Super Banda K'necus"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Que Cara é Essa",
+            "Alemon Popaion",
+            "Ta Tudo Bem",
+            "Tapa Na Cara"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 9
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "banda-ghermania--barril-de-chopp",
+          "trackId": 462350792,
+          "altTrackIds": [],
+          "title": "Barril de Chopp",
+          "artist": "Banda Ghermania",
+          "artistOptions": [
+            "Monte Azul",
+            "Super Banda Choppão",
+            "Banda Ghermania",
+            "Super Banda K'necus"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Barril de Chopp",
+            "Ein Prosit",
+            "Treze Tilias",
+            "Festa de Alemão"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 2
+        },
+        {
+          "songId": "os-futuristas--ate-amanha",
+          "trackId": 2741132771,
+          "altTrackIds": [],
+          "title": "Até Amanhã",
+          "artist": "Os Futuristas",
+          "artistOptions": [
+            "Os Futuristas",
+            "Banda Ghermania",
+            "Vox 3",
+            "Super Banda Santa Cruz"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Acorda Meu Amor",
+            "Chora Seu Domingos",
+            "Viva o Kerb",
+            "Até Amanhã"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        },
+        {
+          "songId": "la-montanara--marina-rosita",
+          "trackId": 2572181552,
+          "altTrackIds": [],
+          "title": "Marina - Rosita",
+          "artist": "La Montanara",
+          "artistOptions": [
+            "La Montanara",
+            "Super Banda Santa Cruz",
+            "Super Banda Choppão",
+            "Super Musical Monte Carlo"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Gross Sauferei",
+            "Marina - Rosita",
+            "BELLA BELLA DONA",
+            "Polka, Chope e Alegria"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 13
+        },
+        {
+          "songId": "super-musical-monte-carlo--bobeou-a-gente-pimba-passa-la",
+          "trackId": 3948862891,
+          "altTrackIds": [],
+          "title": "Bobeou a Gente Pimba- Passa Lá",
+          "artist": "Super Musical Monte Carlo",
+          "artistOptions": [
+            "Super Banda K'necus",
+            "Banda Munich",
+            "Super Banda Hopus",
+            "Super Musical Monte Carlo"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Klarineteen Muck`l",
+            "Homem da Sua Vida",
+            "Dona Hedi- Augusto Pestana",
+            "Bobeou a Gente Pimba- Passa Lá"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        },
+        {
+          "songId": "super-banda-santa-cruz--zilletaler-hochzeitsmarsch",
+          "trackId": 4274563652,
+          "altTrackIds": [],
+          "title": "Zilletaler Hochzeitsmarsch",
+          "artist": "Super Banda Santa Cruz",
+          "artistOptions": [
+            "Os Futuristas",
+            "Super Banda Santa Cruz",
+            "Banda Cavalinho",
+            "Super Banda Hopus"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Pailon Do Fritz",
+            "Que Cara é Essa",
+            "Zilletaler Hochzeitsmarsch",
+            "Alemon Popaion"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 10
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "monte-azul--pasos-en-la-arena",
+          "trackId": 4120060051,
+          "altTrackIds": [],
+          "title": "Pasos en la arena",
+          "artist": "Monte Azul",
+          "artistOptions": [
+            "Super Banda Choppão",
+            "Banda Munich",
+            "Banda Ghermania",
+            "Monte Azul"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Alemão Azarado",
+            "Atardeser de cobre",
+            "É Homem ou Mulher?",
+            "Pasos en la arena"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        },
+        {
+          "songId": "super-musical-monte-carlo--ela-so-quer-dancar",
+          "trackId": 3948862921,
+          "altTrackIds": [],
+          "title": "Ela Só Quer Dançar",
+          "artist": "Super Musical Monte Carlo",
+          "artistOptions": [
+            "Super Banda Choppão",
+            "La Montanara",
+            "Super Musical Monte Carlo",
+            "Banda Cavalinho"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Homem da Sua Vida",
+            "AMANTE LATINO",
+            "Klarineteen Muck`l",
+            "Ela Só Quer Dançar"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        },
+        {
+          "songId": "la-montanara--na-magia-da-musica",
+          "trackId": 3616069492,
+          "altTrackIds": [],
+          "title": "Na Magia da Música",
+          "artist": "La Montanara",
+          "artistOptions": [
+            "La Montanara",
+            "Banda Cavalinho",
+            "Super Banda Hopus",
+            "Os Montanari"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Polka, Chope e Alegria",
+            "Curtindo a Vida",
+            "Gross Sauferei",
+            "Na Magia da Música"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 2
+        },
+        {
+          "songId": "super-banda-choppao--liechtensteiner-polka",
+          "trackId": 463900312,
+          "altTrackIds": [
+            481544172,
+            4071608591
+          ],
+          "title": "LIECHTENSTEINER - POLKA",
+          "artist": "Super Banda Choppão",
+          "artistOptions": [
+            "Banda Cavalinho",
+            "Super Banda Hopus",
+            "Super Banda Choppão",
+            "Os Futuristas"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Zigge Zagge",
+            "O QUE TEM A ROSA",
+            "Jetzt Geht's Los",
+            "LIECHTENSTEINER - POLKA"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 7
+        },
+        {
+          "songId": "super-banda-hopus--konis-hupen",
+          "trackId": 863428852,
+          "altTrackIds": [],
+          "title": "Konis Hupen",
+          "artist": "Super Banda Hopus",
+          "artistOptions": [
+            "Banda Munich",
+            "Super Banda Choppão",
+            "Super Banda K'necus",
+            "Super Banda Hopus"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Pout Pourri de Boleros",
+            "Stein Haus Cervejaria",
+            "Festa do Chopp",
+            "Konis Hupen"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 14
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "la-montanara--gross-sauferei",
+          "trackId": 3616069532,
+          "altTrackIds": [],
+          "title": "Gross Sauferei",
+          "artist": "La Montanara",
+          "artistOptions": [
+            "Super Banda K'necus",
+            "Super Banda Hopus",
+            "La Montanara",
+            "Os Futuristas"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Na Magia da Música",
+            "Polka, Chope e Alegria",
+            "Gross Sauferei",
+            "Só Falta Você"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "monte-azul--bruma-en-el-valle",
+          "trackId": 4120060041,
+          "altTrackIds": [],
+          "title": "Bruma en el valle",
+          "artist": "Monte Azul",
+          "artistOptions": [
+            "Banda Munich",
+            "Super Musical Monte Carlo",
+            "Monte Azul",
+            "Super Banda Hopus"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Bruma en el valle",
+            "É Homem ou Mulher?",
+            "Baile de Alemão",
+            "Luz de faro"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        },
+        {
+          "songId": "os-montanari--festa-em-treze-tilias",
+          "trackId": 3049792201,
+          "altTrackIds": [
+            82594844
+          ],
+          "title": "Festa em Treze Tílias",
+          "artist": "Os Montanari",
+          "artistOptions": [
+            "Super Banda Hopus",
+            "Os Montanari",
+            "Super Banda K'necus",
+            "Banda Cavalinho"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Zic, Zac",
+            "Heyo, Heyo",
+            "Bar do Stits",
+            "Festa em Treze Tílias"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 10
+        },
+        {
+          "songId": "super-banda-choppao--heyo",
+          "trackId": 364531061,
+          "altTrackIds": [
+            4071608501
+          ],
+          "title": "HEYO",
+          "artist": "Super Banda Choppão",
+          "artistOptions": [
+            "Banda Ghermania",
+            "Super Banda K'necus",
+            "Os Montanari",
+            "Super Banda Choppão"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "HEYO",
+            "SÓ QUERO FESTEJAR",
+            "LIECHTENSTEINER - POLKA",
+            "Melô do Rolo"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 15
+        },
+        {
+          "songId": "super-banda-hopus--pout-pourri-de-boleros",
+          "trackId": 854471302,
+          "altTrackIds": [],
+          "title": "Pout Pourri de Boleros",
+          "artist": "Super Banda Hopus",
+          "artistOptions": [
+            "Banda Munich",
+            "Super Banda Hopus",
+            "Vox 3",
+            "Super Banda Choppão"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Festa do Chopp",
+            "Pout Pourri de Boleros",
+            "Alerta Rancho Grande",
+            "Homenagem ao Radialista"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 13
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "monte-azul--olha-a-farra-do-cleomar",
+          "trackId": 2814048672,
+          "altTrackIds": [],
+          "title": "Olha A Farra do Cleomar",
+          "artist": "Monte Azul",
+          "artistOptions": [
+            "Super Musical Monte Carlo",
+            "Monte Azul",
+            "Super Banda K'necus",
+            "Vox 3"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Olha A Farra do Cleomar",
+            "Baile de Alemão",
+            "Dançando Com A Imperial",
+            "Atardeser de cobre"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        },
+        {
+          "songId": "super-banda-choppao--melo-do-rolo",
+          "trackId": 1395141622,
+          "altTrackIds": [],
+          "title": "Melô do Rolo",
+          "artist": "Super Banda Choppão",
+          "artistOptions": [
+            "La Montanara",
+            "Super Banda K'necus",
+            "Super Banda Choppão",
+            "Banda Munich"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Jetzt Geht's Los",
+            "Melô do Rolo",
+            "LIECHTENSTEINER - POLKA",
+            "O QUE TEM A ROSA"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 4
+        },
+        {
+          "songId": "os-futuristas--chora-seu-domingos",
+          "trackId": 2741132711,
+          "altTrackIds": [],
+          "title": "Chora Seu Domingos",
+          "artist": "Os Futuristas",
+          "artistOptions": [
+            "Os Futuristas",
+            "Vox 3",
+            "Monte Azul",
+            "Super Banda Santa Cruz"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Chora Seu Domingos",
+            "Na Linha 15 Também Se Dança",
+            "Juracy",
+            "Gavião"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        },
+        {
+          "songId": "super-musical-monte-carlo--biergarten-horizontina",
+          "trackId": 3582478291,
+          "altTrackIds": [],
+          "title": "Biergarten Horizontina",
+          "artist": "Super Musical Monte Carlo",
+          "artistOptions": [
+            "Os Montanari",
+            "Super Banda K'necus",
+            "Super Musical Monte Carlo",
+            "Super Banda Choppão"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Dona Hedi- Augusto Pestana",
+            "Biergarten Horizontina",
+            "Homem da Sua Vida",
+            "Klarineteen Muck`l"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "super-banda-choppao--segue-a-frida",
+          "trackId": 1395141672,
+          "altTrackIds": [
+            3269358901
+          ],
+          "title": "Segue a Frida",
+          "artist": "Super Banda Choppão",
+          "artistOptions": [
+            "Super Banda Santa Cruz",
+            "Banda Cavalinho",
+            "Super Banda Choppão",
+            "La Montanara"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "SÓ QUERO FESTEJAR",
+            "Melô do Rolo",
+            "Segue a Frida",
+            "Jetzt Geht's Los"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "monte-azul--alemao-azarado",
+          "trackId": 2814048612,
+          "altTrackIds": [
+            483940822
+          ],
+          "title": "Alemão Azarado",
+          "artist": "Monte Azul",
+          "artistOptions": [
+            "Banda Cavalinho",
+            "Super Banda Santa Cruz",
+            "Monte Azul",
+            "Os Montanari"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "E Agora Seu Jacó",
+            "Luz de faro",
+            "Alemão Azarado",
+            "É Homem ou Mulher?"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 15
+        },
+        {
+          "songId": "vox-3--alemao-de-blumenau",
+          "trackId": 480281362,
+          "altTrackIds": [],
+          "title": "Alemão de Blumenau",
+          "artist": "Vox 3",
+          "artistOptions": [
+            "Os Montanari",
+            "Super Banda K'necus",
+            "Super Musical Monte Carlo",
+            "Vox 3"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Alemão de Blumenau",
+            "Chopp e Schnaps",
+            "Centopéia do Chopp",
+            "Das Geht Nach Blumenau"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 12
+        },
+        {
+          "songId": "banda-cavalinho--fliegerlied",
+          "trackId": 2744739011,
+          "altTrackIds": [],
+          "title": "Fliegerlied",
+          "artist": "Banda Cavalinho",
+          "artistOptions": [
+            "Banda Cavalinho",
+            "Super Banda Choppão",
+            "Vox 3",
+            "Super Banda Hopus"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Alemão de Blumenau",
+            "Hey Blumenau",
+            "Tendo Festa Eu Vou!",
+            "Fliegerlied"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 8
+        },
+        {
+          "songId": "os-montanari--gosto-doce-da-paixao-es-geth-uns-gut",
+          "trackId": 456619302,
+          "altTrackIds": [],
+          "title": "Gosto Doce da Paixão (Es Geth Uns Gut)",
+          "artist": "Os Montanari",
+          "artistOptions": [
+            "Os Montanari",
+            "Super Banda K'necus",
+            "Super Banda Choppão",
+            "Monte Azul"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Zic, Zac",
+            "Gosto Doce da Paixão (Es Geth Uns Gut)",
+            "Bar do Stits",
+            "Festa em Treze Tílias"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 9
+        },
+        {
+          "songId": "os-futuristas--viva-o-kerb",
+          "trackId": 1431938412,
+          "altTrackIds": [
+            451173112,
+            481316712
+          ],
+          "title": "Viva o Kerb",
+          "artist": "Os Futuristas",
+          "artistOptions": [
+            "Banda Cavalinho",
+            "Super Banda K'necus",
+            "Super Banda Santa Cruz",
+            "Os Futuristas"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Chora Seu Domingos",
+            "Viva o Kerb",
+            "Juracy",
+            "Ivone"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 10
+        }
+      ]
     }
   }
 }

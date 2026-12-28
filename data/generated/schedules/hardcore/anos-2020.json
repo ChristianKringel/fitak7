@@ -16020,6 +16020,902 @@
           "clipStart": 3
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "lagum--sera",
+          "trackId": 984290562,
+          "altTrackIds": [],
+          "title": "Será",
+          "artist": "Lagum",
+          "artistOptions": [
+            "Lagum",
+            "Thiago Pantaleão",
+            "Jão",
+            "Luísa Sonza"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Oi",
+            "Será",
+            "A Cidade",
+            "CAIXA POSTAL"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        },
+        {
+          "songId": "guilherme-e-benuto--grau-de-maluca",
+          "trackId": 3546991501,
+          "altTrackIds": [
+            3427845441
+          ],
+          "title": "Grau de Maluca",
+          "artist": "Guilherme & Benuto",
+          "artistOptions": [
+            "Henrique & Juliano",
+            "Guilherme & Benuto",
+            "Zé Neto & Cristiano",
+            "Gustavo Mioto"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Sujeito Homem",
+            "Eu Duvido",
+            "Grau de Maluca",
+            "Mudar Pra Lua"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 15
+        },
+        {
+          "songId": "pedro-sampaio--jetski",
+          "trackId": 3708173892,
+          "altTrackIds": [
+            3829132661
+          ],
+          "title": "JETSKI",
+          "artist": "Pedro Sampaio",
+          "artistOptions": [
+            "MC Cabelinho",
+            "MC Daniel",
+            "Pedro Sampaio",
+            "Ludmilla"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "SEQUÊNCIA STRIPTEASE",
+            "ESCADA DO PRÉDIO",
+            "SEQUÊNCIA FEITICEIRA",
+            "JETSKI"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 15
+        },
+        {
+          "songId": "felipe-amorim--eu-vou-na-sua-casa",
+          "trackId": 3413629531,
+          "altTrackIds": [
+            3411783221,
+            3453137701
+          ],
+          "title": "Eu Vou na Sua Casa",
+          "artist": "Felipe Amorim",
+          "artistOptions": [
+            "Léo Foguete",
+            "Felipe Amorim",
+            "Mari Fernandez",
+            "Tarcísio do Acordeon"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Eu Vou na Sua Casa",
+            "Cama Embrasa",
+            "Gemidinha",
+            "Toca o Trompete"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        },
+        {
+          "songId": "george-henrique-e-rodrigo--cuida-da-sua-vida",
+          "trackId": 2180378927,
+          "altTrackIds": [],
+          "title": "Cuida da Sua Vida",
+          "artist": "George Henrique & Rodrigo",
+          "artistOptions": [
+            "Luan Santana",
+            "Diego & Victor Hugo",
+            "Zé Felipe",
+            "George Henrique & Rodrigo"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Desisto Ou Insisto",
+            "Receita De Amar",
+            "Cuida da Sua Vida",
+            "Beijo Equivocado"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 15
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "grupo-revelacao--parabens-pra-voce",
+          "trackId": 2485389691,
+          "altTrackIds": [
+            2432959115
+          ],
+          "title": "Parabéns pra Você",
+          "artist": "Grupo Revelação",
+          "artistOptions": [
+            "Grupo Revelação",
+            "Gaab",
+            "Mumuzinho",
+            "Thiaguinho"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Velocidade da Luz",
+            "Deixa Acontecer",
+            "Parabéns pra Você",
+            "Tá Escrito"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "teto--flow-espacial",
+          "trackId": 2125595797,
+          "altTrackIds": [],
+          "title": "Flow Espacial",
+          "artist": "Teto",
+          "artistOptions": [
+            "Xamã",
+            "Veigh",
+            "Baco Exu do Blues",
+            "Teto"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "M4",
+            "YES OR NO",
+            "Flow Espacial",
+            "Mustang Preto"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "leo-foguete--copia-proibida",
+          "trackId": 3145741271,
+          "altTrackIds": [
+            3145716341
+          ],
+          "title": "Cópia Proibida",
+          "artist": "Léo Foguete",
+          "artistOptions": [
+            "Os Barões da Pisadinha",
+            "Léo Foguete",
+            "Vitor Fernandes",
+            "Wesley Safadão"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Inconfiável",
+            "É Hit",
+            "Última Noite (Solo)",
+            "Cópia Proibida"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 7
+        },
+        {
+          "songId": "ivete-sangalo--cria-da-ivete",
+          "trackId": 2106715067,
+          "altTrackIds": [],
+          "title": "Cria Da Ivete",
+          "artist": "Ivete Sangalo",
+          "artistOptions": [
+            "Grupo Revelação",
+            "Dilsinho",
+            "Ivete Sangalo",
+            "Léo Santana"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Cria Da Ivete",
+            "Macetando",
+            "Se Eu Não Te Amasse Tanto Assim",
+            "Não Precisa Mudar"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 15
+        },
+        {
+          "songId": "mc-hariel--o-fim-e-triste",
+          "trackId": 1792780327,
+          "altTrackIds": [],
+          "title": "O Fim é Triste",
+          "artist": "MC Hariel",
+          "artistOptions": [
+            "MC Daniel",
+            "MC Hariel",
+            "MC Cabelinho",
+            "MC Ryan SP"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Até o Sol Raiar",
+            "Chá de Vida (Red Bull Symphonic)",
+            "Lei do Retorno",
+            "O Fim é Triste"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "sorriso-maroto--vai-me-esquecer-tambem",
+          "trackId": 1369691182,
+          "altTrackIds": [
+            4166842792
+          ],
+          "title": "Vai Me Esquecer Também",
+          "artist": "Sorriso Maroto",
+          "artistOptions": [
+            "Péricles",
+            "Grupo Revelação",
+            "Dilsinho",
+            "Sorriso Maroto"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Vai Me Esquecer Também",
+            "Ela",
+            "Limite",
+            "Sinais"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 9
+        },
+        {
+          "songId": "liniker--charme",
+          "trackId": 3794767412,
+          "altTrackIds": [],
+          "title": "CHARME",
+          "artist": "Liniker",
+          "artistOptions": [
+            "Pabllo Vittar",
+            "Os Garotin",
+            "Liniker",
+            "Anitta"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "CHARME",
+            "Baby 95",
+            "VELUDO MARROM",
+            "MELHOR NOTÍCIA"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "xama--bandida-sexy",
+          "trackId": 2287441177,
+          "altTrackIds": [
+            2253446127
+          ],
+          "title": "Bandida Sexy",
+          "artist": "Xamã",
+          "artistOptions": [
+            "Kayblack",
+            "Xamã",
+            "Jeninho",
+            "Djonga"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Monalisa",
+            "Bandida Sexy",
+            "O Último Romântico Online",
+            "AEROMOÇA"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 15
+        },
+        {
+          "songId": "vitor-kley--ainda-bem-que-chegou",
+          "trackId": 1522328852,
+          "altTrackIds": [
+            1522309672,
+            1522309892,
+            1522329182,
+            2456263315,
+            2503575041
+          ],
+          "title": "Ainda Bem Que Chegou",
+          "artist": "Vitor Kley",
+          "artistOptions": [
+            "Priscilla",
+            "Duda Beat",
+            "Iza",
+            "Vitor Kley"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Morena",
+            "O Amor é o Segredo",
+            "A Tal Canção Pra Lua",
+            "Ainda Bem Que Chegou"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 15
+        },
+        {
+          "songId": "gustavo-mioto--com-ou-sem-mim",
+          "trackId": 1302897012,
+          "altTrackIds": [
+            807595222,
+            1182131292,
+            1196159392,
+            1668041302,
+            2064180187,
+            2330276835,
+            2487370081,
+            2644045192,
+            3033498871,
+            3033498901,
+            3355165791,
+            3450852671
+          ],
+          "title": "Com Ou Sem Mim",
+          "artist": "Gustavo Mioto",
+          "artistOptions": [
+            "Murilo Huff",
+            "Felipe Araújo",
+            "Ana Castela",
+            "Gustavo Mioto"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Com Ou Sem Mim",
+            "Eu Gosto Assim",
+            "Princesa",
+            "eu e eu"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 5
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "thiago-pantaleao--desculpa-por-eu-nao-te-amar",
+          "trackId": 1906733137,
+          "altTrackIds": [
+            1817577117,
+            2248645057,
+            2248645087
+          ],
+          "title": "Desculpa por Eu Não Te Amar",
+          "artist": "Thiago Pantaleão",
+          "artistOptions": [
+            "Luísa Sonza",
+            "Melim",
+            "Lagum",
+            "Thiago Pantaleão"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Mente Pra Mim",
+            "Ainda Não Te Amo",
+            "O Que Eu Ganho",
+            "Desculpa por Eu Não Te Amar"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 2
+        },
+        {
+          "songId": "luisa-sonza--sagrado-profano",
+          "trackId": 2428168355,
+          "altTrackIds": [
+            2817822922,
+            2996641841,
+            3219411861,
+            4008373671
+          ],
+          "title": "Sagrado Profano",
+          "artist": "Luísa Sonza",
+          "artistOptions": [
+            "Ana Gabriela",
+            "Luísa Sonza",
+            "Anitta",
+            "Lagum"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Surreal",
+            "Sagrado Profano",
+            "Iguaria",
+            "Chico"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        },
+        {
+          "songId": "priscilla--10-10",
+          "trackId": 2768751931,
+          "altTrackIds": [
+            2774003871
+          ],
+          "title": "10/10",
+          "artist": "Priscilla",
+          "artistOptions": [
+            "Thiago Pantaleão",
+            "Iza",
+            "Priscilla",
+            "Lagum"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Destino",
+            "Doce Com Amargo",
+            "Melhor Sozinho",
+            "10/10"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 9
+        },
+        {
+          "songId": "matue--maquina-do-tempo",
+          "trackId": 1049882352,
+          "altTrackIds": [],
+          "title": "Máquina do Tempo",
+          "artist": "Matuê",
+          "artistOptions": [
+            "Tz da Coronel",
+            "Baco Exu do Blues",
+            "Veigh",
+            "Matuê"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Kenny G",
+            "A Morte do Autotune",
+            "Máquina do Tempo",
+            "Anos Luz"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 5
+        },
+        {
+          "songId": "wesley-safadao--tu-xera",
+          "trackId": 3149227991,
+          "altTrackIds": [],
+          "title": "Tu Xera",
+          "artist": "Wesley Safadão",
+          "artistOptions": [
+            "Mari Fernandez",
+            "Nattan",
+            "João Gomes",
+            "Wesley Safadão"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Tu Xera",
+            "Cê Volta",
+            "Eclipse Total",
+            "Bipolar"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "vitor-kley--a-cura",
+          "trackId": 1522301102,
+          "altTrackIds": [],
+          "title": "A Cura",
+          "artist": "Vitor Kley",
+          "artistOptions": [
+            "Anavitória",
+            "Iza",
+            "Marina Sena",
+            "Vitor Kley"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Morena",
+            "A Cura",
+            "A Tal Canção Pra Lua",
+            "Por Você - Sozinho e Bem Acompanhado"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "hugo-e-guilherme--oi-deus",
+          "trackId": 1706821817,
+          "altTrackIds": [
+            1523489112,
+            1683824427,
+            1833997027,
+            3713733312,
+            3713734062
+          ],
+          "title": "Oi Deus",
+          "artist": "Hugo & Guilherme",
+          "artistOptions": [
+            "Henrique & Juliano",
+            "Zé Neto & Cristiano",
+            "Jorge & Mateus",
+            "Hugo & Guilherme"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Vazou Na Braquiara",
+            "Oi Deus",
+            "Todo Mundo Menos Eu",
+            "Mentirosa"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 15
+        },
+        {
+          "songId": "gloria-groove--vermelho",
+          "trackId": 1638702402,
+          "altTrackIds": [],
+          "title": "VERMELHO",
+          "artist": "Gloria Groove",
+          "artistOptions": [
+            "Priscilla",
+            "Gloria Groove",
+            "Vitor Kley",
+            "Anavitória"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "O Chá",
+            "A QUEDA",
+            "VERMELHO",
+            "BONEKINHA"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 8
+        },
+        {
+          "songId": "jao--catedral",
+          "trackId": 4170795612,
+          "altTrackIds": [],
+          "title": "Catedral",
+          "artist": "Jão",
+          "artistOptions": [
+            "Jão",
+            "Gloria Groove",
+            "Anavitória",
+            "Vitor Kley"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Literatura",
+            "Eu Sempre Volto",
+            "Meninos e Meninas",
+            "Catedral"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 9
+        },
+        {
+          "songId": "henrique-e-juliano--amigo-da-minha-saudade",
+          "trackId": 3876592021,
+          "altTrackIds": [
+            3876592201
+          ],
+          "title": "Amigo Da Minha Saudade",
+          "artist": "Henrique & Juliano",
+          "artistOptions": [
+            "Marília Mendonça",
+            "Felipe Araújo",
+            "Matheus & Kauan",
+            "Henrique & Juliano"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Amigo Da Minha Saudade",
+            "Quase Algo",
+            "Até Você Voltar",
+            "Seja Ex"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 5
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "bk--musicas-de-amor-nunca-mais",
+          "trackId": 3261553711,
+          "altTrackIds": [],
+          "title": "Músicas de amor nunca mais",
+          "artist": "BK'",
+          "artistOptions": [
+            "Baco Exu do Blues",
+            "Xamã",
+            "BK'",
+            "Kayblack"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Só Quero Ver",
+            "Músicas de amor nunca mais",
+            "Planos",
+            "Cacos De Vidro (sample: Esperar pra Ver)"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 9
+        },
+        {
+          "songId": "lauana-prado--primeiro-eu",
+          "trackId": 1673993797,
+          "altTrackIds": [
+            2287608587,
+            2556293162,
+            3129028471,
+            3200846531,
+            3232037691,
+            3308028361,
+            3412430071
+          ],
+          "title": "Primeiro Eu",
+          "artist": "Lauana Prado",
+          "artistOptions": [
+            "Diego & Victor Hugo",
+            "Leonardo",
+            "Simone Mendes",
+            "Lauana Prado"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Kamasutra",
+            "Escrito Nas Estrelas",
+            "Pra Você Lembrar De Mim",
+            "Primeiro Eu"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        },
+        {
+          "songId": "os-baroes-da-pisadinha--recairei",
+          "trackId": 3205856431,
+          "altTrackIds": [
+            924652282,
+            1102523592,
+            1102523742,
+            1102523962,
+            1548233542,
+            1548241452,
+            1548245502,
+            2030948927,
+            2030954497,
+            2840596412,
+            3018384281,
+            3076107071,
+            3135976371,
+            3205850631,
+            3205851091,
+            3205851401,
+            3705402292
+          ],
+          "title": "Recairei",
+          "artist": "Os Barões da Pisadinha",
+          "artistOptions": [
+            "Os Barões da Pisadinha",
+            "Zé Vaqueiro",
+            "Vitor Fernandes",
+            "João Gomes"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Recairei",
+            "Esquema Preferido",
+            "Já Fui Não Sou Mais",
+            "Basta Você Me Ligar"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "murilo-huff--veneno",
+          "trackId": 3415420661,
+          "altTrackIds": [
+            3281449141,
+            3281862571,
+            3486261371
+          ],
+          "title": "Veneno",
+          "artist": "Murilo Huff",
+          "artistOptions": [
+            "Guilherme & Benuto",
+            "Gusttavo Lima",
+            "Gustavo Mioto",
+            "Murilo Huff"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Saudade Estranha - Du Nada",
+            "Veneno",
+            "Uma Ex",
+            "Dois Enganados"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 10
+        },
+        {
+          "songId": "ze-felipe--vacilao",
+          "trackId": 2511401261,
+          "altTrackIds": [
+            2181252537
+          ],
+          "title": "Vacilão",
+          "artist": "Zé Felipe",
+          "artistOptions": [
+            "Matheus & Kauan",
+            "Zé Felipe",
+            "Lauana Prado",
+            "Luan Santana"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Roça Em Mim",
+            "Ruim de Coração",
+            "Vacilão",
+            "Tiro Certo"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 9
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "ana-gabriela--nao-te-largo-nao-te-troco",
+          "trackId": 999664722,
+          "altTrackIds": [
+            2483812751,
+            2531318161
+          ],
+          "title": "Não Te Largo, Não Te Troco",
+          "artist": "Ana Gabriela",
+          "artistOptions": [
+            "Marina Sena",
+            "Ana Gabriela",
+            "Pabllo Vittar",
+            "Priscilla"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Capa de Revista",
+            "No Escuro",
+            "Pra Você Dar o Nome",
+            "Não Te Largo, Não Te Troco"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 7
+        },
+        {
+          "songId": "vitor-kley--o-amor-e-o-segredo",
+          "trackId": 1522328892,
+          "altTrackIds": [
+            1522310012,
+            1522328322,
+            1522363442,
+            2494404831,
+            2503575181
+          ],
+          "title": "O Amor é o Segredo",
+          "artist": "Vitor Kley",
+          "artistOptions": [
+            "Vitor Kley",
+            "Jão",
+            "Ana Gabriela",
+            "Marina Sena"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Jacarandá",
+            "Adrenalizou",
+            "Por Você - Sozinho e Bem Acompanhado",
+            "O Amor é o Segredo"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        },
+        {
+          "songId": "mari-fernandez--nao-era-o-vinho",
+          "trackId": 4250381531,
+          "altTrackIds": [],
+          "title": "Não Era O Vinho",
+          "artist": "Mari Fernandez",
+          "artistOptions": [
+            "Vitor Fernandes",
+            "Mari Fernandez",
+            "Wesley Safadão",
+            "Zé Vaqueiro"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Choro, Gelo e Gin",
+            "Louco, Louco",
+            "Não Era O Vinho",
+            "Telefone Sem Fio"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 3
+        },
+        {
+          "songId": "os-garotin--zero-a-cem",
+          "trackId": 3684379272,
+          "altTrackIds": [
+            3682665862
+          ],
+          "title": "Zero a Cem",
+          "artist": "Os Garotin",
+          "artistOptions": [
+            "Vitor Kley",
+            "Liniker",
+            "Thiago Pantaleão",
+            "Os Garotin"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Nossa Resenha",
+            "deixa eu te encontrar",
+            "Zero a Cem",
+            "queda livre"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 14
+        },
+        {
+          "songId": "joao-gomes--lembrei-de-nos",
+          "trackId": 3314109411,
+          "altTrackIds": [
+            3223028251
+          ],
+          "title": "Lembrei de Nós",
+          "artist": "João Gomes",
+          "artistOptions": [
+            "João Gomes",
+            "Nattan",
+            "Tarcísio do Acordeon",
+            "Zé Vaqueiro"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Flor de Flamboyant",
+            "Arriadin por Tu",
+            "Lembrei de Nós",
+            "Aquelas Coisas"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        }
+      ]
     }
   }
 }

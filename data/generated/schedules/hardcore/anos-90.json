@@ -17557,6 +17557,1018 @@
           "clipStart": 4
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "chiclete-com-banana--cara-caramba-sou-camaleao",
+          "trackId": 2168602397,
+          "altTrackIds": [
+            13290775,
+            13540173,
+            15020216,
+            15402416,
+            71381583,
+            71440770
+          ],
+          "title": "Cara Caramba Sou Camaleão",
+          "artist": "Chiclete com Banana",
+          "artistOptions": [
+            "Olodum",
+            "Companhia do Pagode",
+            "Asa de Águia",
+            "Chiclete com Banana"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Cabelo Raspadinho",
+            "Chicleteiro Eu, Chicleteira Ela",
+            "Voa Voa",
+            "Cara Caramba Sou Camaleão"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 7
+        },
+        {
+          "songId": "skank--te-ver",
+          "trackId": 13269955,
+          "altTrackIds": [
+            6430921,
+            7246272,
+            63135952,
+            70804830,
+            136477910,
+            550329982,
+            561561282,
+            2063267237
+          ],
+          "title": "Te Ver",
+          "artist": "Skank",
+          "artistOptions": [
+            "Skank",
+            "Nenhum de Nós",
+            "Titãs",
+            "Legião Urbana"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Ainda Gosto Dela",
+            "Dois Rios",
+            "Te Ver",
+            "Resposta"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "ney-matogrosso--poema",
+          "trackId": 4685133,
+          "altTrackIds": [
+            4682220,
+            112660032,
+            416174812,
+            3476760411
+          ],
+          "title": "Poema",
+          "artist": "Ney Matogrosso",
+          "artistOptions": [
+            "Gal Costa",
+            "Ney Matogrosso",
+            "Lenine",
+            "Ana Carolina"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Yolanda (Yolanda)",
+            "Sangue latino",
+            "Poema",
+            "Homem Com H"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 9
+        },
+        {
+          "songId": "zeca-baleiro--disritmia",
+          "trackId": 64215054,
+          "altTrackIds": [
+            73502404,
+            101296834,
+            954201852,
+            4053392961
+          ],
+          "title": "Disritmia",
+          "artist": "Zeca Baleiro",
+          "artistOptions": [
+            "Chico Buarque",
+            "Caetano Veloso",
+            "Ney Matogrosso",
+            "Zeca Baleiro"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Envolvidão",
+            "Disritmia",
+            "Chão de Giz",
+            "Beira Mar"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 14
+        },
+        {
+          "songId": "gian-e-giovani--1000-coracoes",
+          "trackId": 65440041,
+          "altTrackIds": [
+            13309101,
+            53073711
+          ],
+          "title": "1000 Corações",
+          "artist": "Gian & Giovani",
+          "artistOptions": [
+            "Gian & Giovani",
+            "Rionegro & Solimões",
+            "Bruno & Marrone",
+            "Zezé Di Camargo & Luciano"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Convite de Casamento",
+            "1000 Corações",
+            "Taça De Pranto",
+            "Olha amor"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 13
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "chiclete-com-banana--cabelo-raspadinho",
+          "trackId": 13252019,
+          "altTrackIds": [
+            13247191,
+            13290762,
+            71440754,
+            2168602607,
+            2642306942
+          ],
+          "title": "Cabelo Raspadinho",
+          "artist": "Chiclete com Banana",
+          "artistOptions": [
+            "Terra Samba",
+            "Olodum",
+            "Banda Mel",
+            "Chiclete com Banana"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Voa Voa",
+            "Não Vou Chorar",
+            "Foi por Esse Amor",
+            "Cabelo Raspadinho"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        },
+        {
+          "songId": "claudinho-e-buchecha--quero-te-encontrar",
+          "trackId": 3008633,
+          "altTrackIds": [
+            4675186,
+            4676025
+          ],
+          "title": "Quero Te Encontrar",
+          "artist": "Claudinho & Buchecha",
+          "artistOptions": [
+            "Planet Hemp",
+            "MC Marcinho",
+            "Sampa Crew",
+            "Claudinho & Buchecha"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Enquanto Eu Viver",
+            "Quero Te Encontrar",
+            "Rap Do Salgueiro",
+            "Nosso Sonho"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 4
+        },
+        {
+          "songId": "joao-paulo-e-daniel--minha-estrela-perdida",
+          "trackId": 3871125,
+          "altTrackIds": [
+            546820972,
+            546821182
+          ],
+          "title": "Minha estrela perdida",
+          "artist": "João Paulo & Daniel",
+          "artistOptions": [
+            "Rionegro & Solimões",
+            "João Paulo & Daniel",
+            "Leonardo",
+            "Gian & Giovani"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Que dure para sempre",
+            "Minha estrela perdida",
+            "Poeira da estrada",
+            "A loira do carro branco"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 13
+        },
+        {
+          "songId": "mamonas-assassinas--pelados-em-santos",
+          "trackId": 3105903,
+          "altTrackIds": [
+            79083785,
+            438702902,
+            2578363432,
+            3570042931
+          ],
+          "title": "Pelados Em Santos",
+          "artist": "Mamonas Assassinas",
+          "artistOptions": [
+            "Chico Science & Nação Zumbi",
+            "Legião Urbana",
+            "Mamonas Assassinas",
+            "Os Paralamas do Sucesso"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Uma Arlinda Mulher",
+            "1406",
+            "Robocop Gay",
+            "Pelados Em Santos"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 14
+        },
+        {
+          "songId": "grupo-raca--eu-e-ela",
+          "trackId": 15419121,
+          "altTrackIds": [
+            15004142,
+            71546783
+          ],
+          "title": "Eu e Ela",
+          "artist": "Grupo Raça",
+          "artistOptions": [
+            "Só Pra Contrariar",
+            "Grupo Malícia",
+            "Grupo Raça",
+            "Pique Novo"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Eu e Ela",
+            "Te Amo",
+            "Dona da Minha Sina",
+            "O Teu Chamego"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "asa-de-aguia--manivela",
+          "trackId": 15437765,
+          "altTrackIds": [
+            16977187,
+            71493659,
+            950649742
+          ],
+          "title": "Manivela",
+          "artist": "Asa de Águia",
+          "artistOptions": [
+            "Chiclete com Banana",
+            "Companhia do Pagode",
+            "Asa de Águia",
+            "Harmonia do Samba"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Manivela",
+            "Duas Medidas",
+            "Pra Lá De Bragadá",
+            "Simbora"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 6
+        },
+        {
+          "songId": "djavan--um-amor-puro",
+          "trackId": 74636777,
+          "altTrackIds": [
+            85519188,
+            92772828
+          ],
+          "title": "Um Amor Puro",
+          "artist": "Djavan",
+          "artistOptions": [
+            "Djavan",
+            "Adriana Calcanhotto",
+            "Zélia Duncan",
+            "Gilberto Gil"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Oceano",
+            "Sina",
+            "Um Amor Puro",
+            "Flor de Lis"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 9
+        },
+        {
+          "songId": "art-popular--oa-oa-cancao-do-amor",
+          "trackId": 114791230,
+          "altTrackIds": [
+            96129436,
+            526720222,
+            554668482,
+            953971352,
+            959864272,
+            1742358477,
+            1742359067,
+            2835677692
+          ],
+          "title": "Ôa Ôa (Canção do Amor)",
+          "artist": "Art Popular",
+          "artistOptions": [
+            "Fundo de Quintal",
+            "Grupo Malícia",
+            "Kiloucura",
+            "Art Popular"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "É No Pagode",
+            "Falando Segredo",
+            "Ôa Ôa (Canção do Amor)",
+            "Eternamente Feliz"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 10
+        },
+        {
+          "songId": "charlie-brown-jr--proibida-pra-mim-grazon",
+          "trackId": 3413349,
+          "altTrackIds": [
+            3144756,
+            112661636,
+            419953062,
+            424783242,
+            449197042,
+            709616392,
+            971479882,
+            1321030142,
+            1509937792,
+            1509945432,
+            2219502627,
+            2431798635,
+            2732815611,
+            2992537991,
+            3105272161
+          ],
+          "title": "Proibida Pra Mim (Grazon)",
+          "artist": "Charlie Brown Jr.",
+          "artistOptions": [
+            "Titãs",
+            "Raimundos",
+            "Charlie Brown Jr.",
+            "Nando Reis"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Céu Azul",
+            "Proibida Pra Mim (Grazon)",
+            "Me Encontra",
+            "Meu Novo Mundo"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "gal-costa--nuvem-negra",
+          "trackId": 73419072,
+          "altTrackIds": [
+            71216168,
+            3571319951,
+            3592885152,
+            3592885632
+          ],
+          "title": "Nuvem Negra",
+          "artist": "Gal Costa",
+          "artistOptions": [
+            "Caetano Veloso",
+            "Djavan",
+            "Gal Costa",
+            "Gilberto Gil"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Força Estranha",
+            "Eternamente",
+            "Baby",
+            "Nuvem Negra"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "harmonia-do-samba--vem-nenem",
+          "trackId": 15420007,
+          "altTrackIds": [
+            14926920
+          ],
+          "title": "Vem Neném",
+          "artist": "Harmonia do Samba",
+          "artistOptions": [
+            "Asa de Águia",
+            "Ivete Sangalo",
+            "Harmonia do Samba",
+            "Olodum"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Vem Neném",
+            "O Que É Que Essa Nega Quer",
+            "Meus Sentimentos",
+            "Tic Nervoso"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "zeze-di-camargo-e-luciano--sera-que-foi-saudade",
+          "trackId": 13250838,
+          "altTrackIds": [
+            13263888,
+            123217800,
+            128435669,
+            635984892
+          ],
+          "title": "Será Que Foi Saudade?",
+          "artist": "Zezé Di Camargo & Luciano",
+          "artistOptions": [
+            "Bruno & Marrone",
+            "Edson & Hudson",
+            "Leonardo",
+            "Zezé Di Camargo & Luciano"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Diz Pro Meu Olhar",
+            "Pra Não Pensar em Você",
+            "Será Que Foi Saudade?",
+            "Flores Em Vida"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 5
+        },
+        {
+          "songId": "molejo--danca-da-vassoura",
+          "trackId": 2881503802,
+          "altTrackIds": [
+            74224218,
+            82108322,
+            126720811,
+            142838218,
+            1932729327
+          ],
+          "title": "Dança da vassoura",
+          "artist": "Molejo",
+          "artistOptions": [
+            "Art Popular",
+            "Negritude Júnior",
+            "Exaltasamba",
+            "Molejo"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Dança da vassoura",
+            "Paparico",
+            "Voltei",
+            "Cilada"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "cidade-negra--a-estrada",
+          "trackId": 15281248,
+          "altTrackIds": [
+            7675573,
+            15430171,
+            70564508,
+            70935410,
+            137275214
+          ],
+          "title": "A Estrada",
+          "artist": "Cidade Negra",
+          "artistOptions": [
+            "Fernanda Abreu",
+            "Natiruts",
+            "Cidade Negra",
+            "Lulu Santos"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "A Estrada",
+            "A Sombra da Maldade",
+            "Podes Crer",
+            "Girassol"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 7
+        },
+        {
+          "songId": "lulu-santos--assim-caminha-a-humanidade",
+          "trackId": 15444988,
+          "altTrackIds": [
+            13290483,
+            15022957,
+            60737870,
+            71575130,
+            72305274,
+            72318846,
+            97456460,
+            136331804,
+            2043348647
+          ],
+          "title": "Assim Caminha a Humanidade",
+          "artist": "Lulu Santos",
+          "artistOptions": [
+            "Jota Quest",
+            "Fernanda Abreu",
+            "Marina Lima",
+            "Lulu Santos"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Como uma onda (Zen-surfismo)",
+            "Assim Caminha a Humanidade",
+            "Toda Forma de Amor",
+            "Casa"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "gian-e-giovani--olha-amor",
+          "trackId": 12334521,
+          "altTrackIds": [
+            13309105,
+            793712892,
+            4218057412
+          ],
+          "title": "Olha amor",
+          "artist": "Gian & Giovani",
+          "artistOptions": [
+            "Daniel",
+            "Gian & Giovani",
+            "Edson & Hudson",
+            "Chitãozinho & Xororó"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Roupa de lua-de-mel",
+            "Olha amor",
+            "O Grande Amor da Minha Vida (Convite de Casamento)",
+            "Convite de Casamento"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 3
+        },
+        {
+          "songId": "cheiro-de-amor--vai-sacudir-vai-abalar",
+          "trackId": 363807291,
+          "altTrackIds": [
+            2096873687,
+            2782733172,
+            3340179401
+          ],
+          "title": "Vai Sacudir, Vai Abalar",
+          "artist": "Cheiro de Amor",
+          "artistOptions": [
+            "Banda Beijo",
+            "Cheiro de Amor",
+            "É o Tchan",
+            "Banda Eva"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Pureza da Paixão",
+            "Vai Sacudir, Vai Abalar",
+            "Auê",
+            "É o Ouro"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 14
+        },
+        {
+          "songId": "leandro-e-leonardo--rumo-a-goiania",
+          "trackId": 4103257,
+          "altTrackIds": [
+            9054810
+          ],
+          "title": "Rumo à Goiânia",
+          "artist": "Leandro & Leonardo",
+          "artistOptions": [
+            "Gian & Giovani",
+            "Leandro & Leonardo",
+            "Milionário & José Rico",
+            "Roberta Miranda"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Rumo à Goiânia",
+            "Deu Medo",
+            "É por você que canto (The Sound of Silence)",
+            "Eu juro"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 7
+        },
+        {
+          "songId": "charlie-brown-jr--tudo-que-ela-gosta-de-escutar",
+          "trackId": 3413342,
+          "altTrackIds": [
+            3144755,
+            112661640,
+            419952992,
+            424783152,
+            449197132,
+            709616422,
+            971479892,
+            1104021812,
+            1321030042,
+            1509937702,
+            1509945282,
+            2219502677,
+            2572113142,
+            2732815631,
+            2992538031,
+            3105272181
+          ],
+          "title": "Tudo Que Ela Gosta De Escutar",
+          "artist": "Charlie Brown Jr.",
+          "artistOptions": [
+            "Virgulóides",
+            "Engenheiros do Hawaii",
+            "Chico Science & Nação Zumbi",
+            "Charlie Brown Jr."
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Só Os Loucos Sabem",
+            "Tudo Que Ela Gosta De Escutar",
+            "Proibida Pra Mim (Grazon)",
+            "Meu Novo Mundo"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 7
+        },
+        {
+          "songId": "capital-inicial--eu-vou-estar",
+          "trackId": 13305138,
+          "altTrackIds": [
+            137199462,
+            1800326677,
+            1990887707,
+            2853428092,
+            2862511372,
+            3418036061,
+            3442162131
+          ],
+          "title": "Eu Vou Estar",
+          "artist": "Capital Inicial",
+          "artistOptions": [
+            "Capital Inicial",
+            "Ultraje a Rigor",
+            "Nenhum de Nós",
+            "Pato Fu"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Eu Vou Estar",
+            "Fogo",
+            "Natasha",
+            "O Passageiro (The Passenger)"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 8
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "nenhum-de-nos--voce-vai-lembrar-de-mim",
+          "trackId": 1379588922,
+          "altTrackIds": [
+            678053982,
+            1032625462,
+            1132216752,
+            1509945762,
+            1509997752,
+            2572100982,
+            2572101032,
+            4139165471
+          ],
+          "title": "Você Vai Lembrar De Mim",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Capital Inicial",
+            "Virgulóides",
+            "Nenhum de Nós",
+            "Raimundos"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Você Vai Lembrar De Mim",
+            "Camila, Camila",
+            "Sobre o Tempo",
+            "Eu Caminhava"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "wando--mordida-na-maca",
+          "trackId": 3978288,
+          "altTrackIds": [
+            145435162
+          ],
+          "title": "Mordida Na Maçã",
+          "artist": "Wando",
+          "artistOptions": [
+            "Wando",
+            "Roberto Carlos",
+            "Milionário & José Rico",
+            "Fábio Jr."
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Mordida Na Maçã",
+            "Fogo E Paixão",
+            "Aquele Amor Que Faz Gostoso Me Deixou (F.D.P.)",
+            "Chora Coração"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 15
+        },
+        {
+          "songId": "kid-abelha--na-rua-na-chuva-na-fazenda-casinha-de-sape",
+          "trackId": 54336031,
+          "altTrackIds": [
+            54393161,
+            58067271,
+            104797196,
+            126773001,
+            142838744,
+            434271282,
+            458937662,
+            4042480541
+          ],
+          "title": "Na rua, na chuva, na fazenda (Casinha de sapé)",
+          "artist": "Kid Abelha",
+          "artistOptions": [
+            "Kid Abelha",
+            "Los Hermanos",
+            "Pato Fu",
+            "Nando Reis"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Quero Te Encontrar",
+            "Na rua, na chuva, na fazenda (Casinha de sapé)",
+            "Lágrimas e chuva",
+            "Como eu quero"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 12
+        },
+        {
+          "songId": "planet-hemp--mantenha-o-respeito",
+          "trackId": 144735112,
+          "altTrackIds": [
+            137275264,
+            437571422,
+            3062572761
+          ],
+          "title": "Mantenha o Respeito",
+          "artist": "Planet Hemp",
+          "artistOptions": [
+            "Claudinho & Buchecha",
+            "Planet Hemp",
+            "Sampa Crew",
+            "Gabriel o Pensador"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Mantenha o Respeito",
+            "Fazendo a Cabeça",
+            "Ex-Quadrilha da Fumaça",
+            "Zerovinteum"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        },
+        {
+          "songId": "daniel--dengo",
+          "trackId": 753603,
+          "altTrackIds": [
+            3862160,
+            3870257,
+            63431907,
+            541150502
+          ],
+          "title": "Dengo",
+          "artist": "Daniel",
+          "artistOptions": [
+            "João Mineiro & Marciano",
+            "Leonardo",
+            "Daniel",
+            "Milionário & José Rico"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Estou Apaixonado",
+            "Caminheiro",
+            "Dengo",
+            "Declaração de amor"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "legiao-urbana--vento-no-litoral",
+          "trackId": 3530218,
+          "altTrackIds": [
+            3531473,
+            422282352,
+            423088322
+          ],
+          "title": "Vento No Litoral",
+          "artist": "Legião Urbana",
+          "artistOptions": [
+            "Capital Inicial",
+            "Rita Lee",
+            "Los Hermanos",
+            "Legião Urbana"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Vento No Litoral",
+            "Eduardo E Mônica",
+            "Índios",
+            "Faroeste Caboclo"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "karametade--se-melhorar-estraga",
+          "trackId": 15023046,
+          "altTrackIds": [
+            71675285,
+            757363352,
+            757363502,
+            757363742,
+            2949569861,
+            2951466611,
+            2953110741,
+            2961604141
+          ],
+          "title": "Se Melhorar Estraga",
+          "artist": "Karametade",
+          "artistOptions": [
+            "Karametade",
+            "Os Travessos",
+            "Grupo Malícia",
+            "Kiloucura"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Nunca Vou Deixar Você",
+            "Se Melhorar Estraga",
+            "Decisão",
+            "Toda Mulher"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 2
+        },
+        {
+          "songId": "timbalada--toneladas-de-desejo",
+          "trackId": 427523832,
+          "altTrackIds": [],
+          "title": "Toneladas De Desejo",
+          "artist": "Timbalada",
+          "artistOptions": [
+            "Banda Mel",
+            "É o Tchan",
+            "Netinho",
+            "Timbalada"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Toneladas De Desejo",
+            "Toque De Timbaleiro",
+            "Minha Historia",
+            "A Luz De Tieta"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 2
+        },
+        {
+          "songId": "nenhum-de-nos--sobre-o-tempo",
+          "trackId": 16988528,
+          "altTrackIds": [
+            141340473,
+            142336465,
+            660238142,
+            1509997822
+          ],
+          "title": "Sobre o Tempo",
+          "artist": "Nenhum de Nós",
+          "artistOptions": [
+            "Nenhum de Nós",
+            "Tianastácia",
+            "O Rappa",
+            "Engenheiros do Hawaii"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Sobre o Tempo",
+            "Diga a Ela",
+            "Camila, Camila",
+            "Você Vai Lembrar De Mim"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 3
+        },
+        {
+          "songId": "biquini-cavadao--vento-ventania",
+          "trackId": 3040957,
+          "altTrackIds": [
+            3041316,
+            16594370,
+            16594379,
+            357233831,
+            358063791,
+            413746082,
+            774687792,
+            780526022,
+            977711332,
+            1686781747,
+            1686862697,
+            1686973447,
+            1772022037,
+            2615870822,
+            2626744702,
+            3711329252
+          ],
+          "title": "Vento Ventania",
+          "artist": "Biquini Cavadão",
+          "artistOptions": [
+            "Raimundos",
+            "Legião Urbana",
+            "Biquini Cavadão",
+            "Pato Fu"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Dani",
+            "Zé Ninguém",
+            "Tédio",
+            "Vento Ventania"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        }
+      ]
     }
   }
 }

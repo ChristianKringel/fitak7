@@ -17927,6 +17927,1041 @@
           "clipStart": 10
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "fagner--reizado",
+          "trackId": 3382402931,
+          "altTrackIds": [
+            768203512,
+            4199412782
+          ],
+          "title": "Reizado",
+          "artist": "Fagner",
+          "artistOptions": [
+            "Fagner",
+            "Alceu Valença",
+            "Gal Costa",
+            "Milton Nascimento"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Espumas ao Vento",
+            "Chão de Giz",
+            "A palo seco",
+            "Reizado"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 6
+        },
+        {
+          "songId": "zeca-pagodinho--minta-meu-sonho",
+          "trackId": 13309959,
+          "altTrackIds": [
+            2846560362,
+            2846561162
+          ],
+          "title": "Minta Meu Sonho",
+          "artist": "Zeca Pagodinho",
+          "artistOptions": [
+            "Almir Guineto",
+            "Zeca Pagodinho",
+            "Jorge Aragão",
+            "Fundo de Quintal"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Minta Meu Sonho",
+            "Mais Feliz",
+            "Ogum",
+            "Deixa A Vida Me Levar"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        },
+        {
+          "songId": "milton-nascimento--cacador-de-mim",
+          "trackId": 519119842,
+          "altTrackIds": [
+            65732499,
+            126774233,
+            129365214,
+            572339342
+          ],
+          "title": "Caçador De Mim",
+          "artist": "Milton Nascimento",
+          "artistOptions": [
+            "Alceu Valença",
+            "Milton Nascimento",
+            "Toquinho",
+            "Fagner"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Caçador De Mim",
+            "Tudo O Que Você Podia Ser",
+            "Mais Bonito Não Há",
+            "Maria Maria"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 15
+        },
+        {
+          "songId": "cazuza--exagerado",
+          "trackId": 103599774,
+          "altTrackIds": [
+            2760123,
+            16099036,
+            16821186,
+            16821289,
+            34556811,
+            69323110,
+            406495792,
+            1479152652,
+            1666432062,
+            1758924107,
+            3638486042,
+            3638486142,
+            3697121602,
+            3720525162
+          ],
+          "title": "Exagerado",
+          "artist": "Cazuza",
+          "artistOptions": [
+            "Ira!",
+            "Biquini Cavadão",
+            "Léo Jaime",
+            "Cazuza"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Todo O Amor Que Houver Nessa Vida",
+            "O Mundo É Um Moinho",
+            "Codinome Beija-Flor",
+            "Exagerado"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 15
+        },
+        {
+          "songId": "xuxa--parabens-da-xuxa",
+          "trackId": 109662772,
+          "altTrackIds": [
+            108216534,
+            1814428177,
+            3638325922,
+            3913543601
+          ],
+          "title": "Parabéns da Xuxa",
+          "artist": "Xuxa",
+          "artistOptions": [
+            "Trem da Alegria",
+            "A Turma do Balão Mágico",
+            "Guilherme Arantes",
+            "Xuxa"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Parabéns da Xuxa",
+            "Dirigindo meu carro (Driving in my car)",
+            "Cinco Patinhos (Five Little Ducks)",
+            "Doce Mel (Bom Estar Com Você)"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "alceu-valenca--anunciacao",
+          "trackId": 1581835,
+          "altTrackIds": [
+            67478522,
+            95946350,
+            112660350,
+            137726289,
+            398061842,
+            418305822,
+            458895732,
+            1696965247,
+            2294783245
+          ],
+          "title": "Anunciação",
+          "artist": "Alceu Valença",
+          "artistOptions": [
+            "Djavan",
+            "Emílio Santiago",
+            "Alceu Valença",
+            "Oswaldo Montenegro"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Coração Bobo",
+            "Sabiá",
+            "Anunciação",
+            "Moça Bonita"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "gal-costa--sorte",
+          "trackId": 70345268,
+          "altTrackIds": [
+            17000615,
+            70365383,
+            3571318961,
+            3571319821,
+            3573436671,
+            4034280581
+          ],
+          "title": "Sorte",
+          "artist": "Gal Costa",
+          "artistOptions": [
+            "Maria Bethânia",
+            "Gilberto Gil",
+            "Baby do Brasil",
+            "Gal Costa"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Azul",
+            "Sorte",
+            "Eternamente",
+            "Baby"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 6
+        },
+        {
+          "songId": "kaoma--lambada",
+          "trackId": 309174,
+          "altTrackIds": [
+            3736193,
+            3736194,
+            3736195,
+            3930293,
+            35909271,
+            35909281,
+            35909291,
+            35909301,
+            35909311,
+            35909321,
+            35909331,
+            377434051,
+            377434061,
+            433287922,
+            814621902,
+            1896987327,
+            2181281497,
+            3549928001,
+            3550131031
+          ],
+          "title": "Lambada",
+          "artist": "Kaoma",
+          "artistOptions": [
+            "Kaoma",
+            "Beto Barbosa",
+            "Luiz Caldas",
+            "Chiclete com Banana"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Lamba Caribe",
+            "Lambada",
+            "A la Media Noche",
+            "Lambamor"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "gonzaguinha--lindo-lago-do-amor",
+          "trackId": 3476563,
+          "altTrackIds": [
+            3476659,
+            3476661,
+            3476823,
+            3476987,
+            31059311,
+            112660652,
+            1082282852,
+            1082282942,
+            1590370032,
+            3591526212
+          ],
+          "title": "Lindo Lago Do Amor",
+          "artist": "Gonzaguinha",
+          "artistOptions": [
+            "Marisa Monte",
+            "Gonzaguinha",
+            "Maria Bethânia",
+            "Baby do Brasil"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Comportamento Geral",
+            "Sangrando",
+            "Lindo Lago Do Amor",
+            "Nosso Amor"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "14-bis--todo-azul-do-mar",
+          "trackId": 3366220,
+          "altTrackIds": [
+            3365969,
+            13336103,
+            15531668,
+            18231404,
+            71592042,
+            355622151,
+            956498552,
+            1040236932
+          ],
+          "title": "Todo Azul Do Mar",
+          "artist": "14 Bis",
+          "artistOptions": [
+            "Lulu Santos",
+            "Metrô",
+            "Roupa Nova",
+            "14 Bis"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Todo Azul Do Mar",
+            "Caçador De Mim",
+            "Canção Da América (Unencounter)",
+            "Bola De Meia, Bola De Gude"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 13
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "lobao--vida-bandida",
+          "trackId": 3753105022,
+          "altTrackIds": [
+            15403039,
+            16288883,
+            61017832,
+            61089305,
+            96018648,
+            1746436967,
+            1789820957,
+            2155130307,
+            2986602101
+          ],
+          "title": "Vida Bandida",
+          "artist": "Lobão",
+          "artistOptions": [
+            "Lobão",
+            "Pepeu Gomes",
+            "Eduardo Dusek",
+            "Biquini Cavadão"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Corações Psicodélicos",
+            "Me Chama",
+            "Bla, Bla, Bla...Eu Te Amo",
+            "Vida Bandida"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        },
+        {
+          "songId": "oswaldo-montenegro--bandolins",
+          "trackId": 695320,
+          "altTrackIds": [
+            684835,
+            5482063,
+            34625821,
+            137167482,
+            137275102,
+            379860191,
+            469700232,
+            714655562,
+            1255214662,
+            2364532555,
+            2596429442,
+            2789699382,
+            3445629761
+          ],
+          "title": "Bandolins",
+          "artist": "Oswaldo Montenegro",
+          "artistOptions": [
+            "Oswaldo Montenegro",
+            "Alceu Valença",
+            "Fafá de Belém",
+            "Gilberto Gil"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Bandolins",
+            "Outra Vez",
+            "Metade",
+            "Quem Havia de Dizer"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        },
+        {
+          "songId": "barao-vermelho--maior-abandonado",
+          "trackId": 11085346,
+          "altTrackIds": [
+            65733940,
+            103599780,
+            556383142,
+            556383162,
+            556383222,
+            2872101512,
+            3261328961,
+            3720525272
+          ],
+          "title": "Maior Abandonado",
+          "artist": "Barão Vermelho",
+          "artistOptions": [
+            "Capital Inicial",
+            "Biquini Cavadão",
+            "Barão Vermelho",
+            "Os Paralamas do Sucesso"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Amor meu grande amor",
+            "Maior Abandonado",
+            "Pro Dia Nascer Feliz",
+            "Bete Balanço"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "radio-taxi--garota-dourada",
+          "trackId": 4139165501,
+          "altTrackIds": [
+            548398862,
+            1596522342
+          ],
+          "title": "Garota Dourada",
+          "artist": "Rádio Táxi",
+          "artistOptions": [
+            "Rádio Táxi",
+            "Legião Urbana",
+            "Hanói-Hanói",
+            "Rita Lee"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Com o Rádio Ligado",
+            "Eva",
+            "Garota Dourada",
+            "Tempos Difíceis"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 4
+        },
+        {
+          "songId": "pepeu-gomes--eu-tambem-quero-beijar",
+          "trackId": 753292,
+          "altTrackIds": [
+            769383,
+            4103907,
+            14661692,
+            126720853,
+            135991518,
+            363735301,
+            3042408721,
+            3663353842,
+            3685712002
+          ],
+          "title": "Eu também quero beijar",
+          "artist": "Pepeu Gomes",
+          "artistOptions": [
+            "João Penca e Seus Miquinhos Amestrados",
+            "Pepeu Gomes",
+            "Herva Doce",
+            "Camisa de Vênus"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Eu também quero beijar",
+            "Deusa do Amor",
+            "Garota Dourada",
+            "Mil E Uma Noites De Amor"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 7
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "chrystian-e-ralf--quebradas-da-noite",
+          "trackId": 144715606,
+          "altTrackIds": [],
+          "title": "Quebradas da Noite",
+          "artist": "Chrystian & Ralf",
+          "artistOptions": [
+            "Chrystian & Ralf",
+            "Roberta Miranda",
+            "Chitãozinho & Xororó",
+            "Leandro & Leonardo"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Entre Ela e Eu (Sou Eu)",
+            "Esse amor que me mata",
+            "Quebradas da Noite",
+            "O Que Tiver Que Vir Virá"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 12
+        },
+        {
+          "songId": "xuxa--ilarie",
+          "trackId": 16171165,
+          "altTrackIds": [
+            64896757,
+            108216502,
+            120139752,
+            124039726,
+            1814428077,
+            3573792551,
+            3913543631
+          ],
+          "title": "Ilariê",
+          "artist": "Xuxa",
+          "artistOptions": [
+            "Dalto",
+            "Trem da Alegria",
+            "A Turma do Balão Mágico",
+            "Xuxa"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Doce Mel (Bom Estar Com Você)",
+            "Estátua",
+            "Ilariê",
+            "Soco, Bate, Vira"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 14
+        },
+        {
+          "songId": "ed-motta--manuel",
+          "trackId": 7446838,
+          "altTrackIds": [
+            752628,
+            2801358,
+            7446851,
+            17135875,
+            86130187,
+            347749751,
+            408626732,
+            556334762,
+            556356702,
+            556356832
+          ],
+          "title": "Manuel",
+          "artist": "Ed Motta",
+          "artistOptions": [
+            "Sandra de Sá",
+            "Tim Maia",
+            "Ed Motta",
+            "Jorge Ben Jor"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Colombina",
+            "Manuel",
+            "Fora Da Lei",
+            "Dez Mais Um Amor"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 9
+        },
+        {
+          "songId": "clara-nunes--portela-na-avenida",
+          "trackId": 3420795,
+          "altTrackIds": [
+            3137433,
+            3419905,
+            3420050,
+            3420237,
+            3420818,
+            3420918,
+            18111117,
+            112661572,
+            368081821,
+            371570661,
+            1860234147,
+            2933125341
+          ],
+          "title": "Portela Na Avenida",
+          "artist": "Clara Nunes",
+          "artistOptions": [
+            "Alcione",
+            "Leci Brandão",
+            "Zeca Pagodinho",
+            "Clara Nunes"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Conto De Areia",
+            "Tristeza Pé No Chão",
+            "Canto Das Três Raças",
+            "Portela Na Avenida"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 3
+        },
+        {
+          "songId": "milionario-e-jose-rico--a-carta",
+          "trackId": 4113659,
+          "altTrackIds": [
+            3865576,
+            73348463,
+            98361852,
+            98836602,
+            3421071561,
+            3543212201,
+            4046228591
+          ],
+          "title": "A carta",
+          "artist": "Milionário & José Rico",
+          "artistOptions": [
+            "Trio Parada Dura",
+            "Milionário & José Rico",
+            "Chitãozinho & Xororó",
+            "Chrystian & Ralf"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Você vai ver",
+            "A carta",
+            "Agenda rabiscada",
+            "Vá pro inferno com seu amor"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 15
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "sempre-livre--eu-sou-free",
+          "trackId": 13340799,
+          "altTrackIds": [
+            345992651
+          ],
+          "title": "Eu Sou Free",
+          "artist": "Sempre Livre",
+          "artistOptions": [
+            "Erasmo Carlos",
+            "Barão Vermelho",
+            "Uns e Outros",
+            "Sempre Livre"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Volta Pra Mim",
+            "Eu Sou Free",
+            "Mapa Da Mina",
+            "Primeiros Erros"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 5
+        },
+        {
+          "songId": "metro--sandalo-de-dandi",
+          "trackId": 15021972,
+          "altTrackIds": [
+            71701716,
+            129637766,
+            129637796,
+            129637810,
+            548402622,
+            776124402
+          ],
+          "title": "Sândalo De Dandi",
+          "artist": "Metrô",
+          "artistOptions": [
+            "Metrô",
+            "Lulu Santos",
+            "Dalto",
+            "Ritchie"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Melodix",
+            "Mensagem de Amor",
+            "Sândalo De Dandi",
+            "Johnny Love"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 9
+        },
+        {
+          "songId": "bezerra-da-silva--a-semente",
+          "trackId": 615981082,
+          "altTrackIds": [
+            13310459,
+            615982632,
+            616473562,
+            617649552
+          ],
+          "title": "A Semente",
+          "artist": "Bezerra da Silva",
+          "artistOptions": [
+            "Bezerra da Silva",
+            "Leci Brandão",
+            "Jovelina Pérola Negra",
+            "Jorge Aragão"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Eu Sou Favela",
+            "Sequestraram Minha Sogra",
+            "Malandragem dá um Tempo",
+            "A Semente"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 6
+        },
+        {
+          "songId": "raul-seixas--capim-guine",
+          "trackId": 107217592,
+          "altTrackIds": [],
+          "title": "Capim Guiné",
+          "artist": "Raul Seixas",
+          "artistOptions": [
+            "Blitz",
+            "João Penca e Seus Miquinhos Amestrados",
+            "Rádio Táxi",
+            "Raul Seixas"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Ouro De Tolo",
+            "Tente Outra Vez",
+            "Capim Guiné",
+            "Metamorfose Ambulante"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        },
+        {
+          "songId": "zeca-pagodinho--spc",
+          "trackId": 105916256,
+          "altTrackIds": [],
+          "title": "Spc",
+          "artist": "Zeca Pagodinho",
+          "artistOptions": [
+            "Beth Carvalho",
+            "Zeca Pagodinho",
+            "Almir Guineto",
+            "Alcione"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Spc",
+            "Água Da Minha Sede",
+            "Deixa A Vida Me Levar",
+            "Verdade"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 12
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "joao-penca-e-seus-miquinhos-amestrados--lagrimas-de-crocodilo",
+          "trackId": 15407451,
+          "altTrackIds": [],
+          "title": "Lágrimas de Crocodilo",
+          "artist": "João Penca e Seus Miquinhos Amestrados",
+          "artistOptions": [
+            "RPM",
+            "Pepeu Gomes",
+            "Engenheiros do Hawaii",
+            "João Penca e Seus Miquinhos Amestrados"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Banana Split",
+            "Lágrimas de Crocodilo",
+            "A Louca do Humaitá (Ring Around Your Neck)",
+            "Como o Macaco Gosta de Banana"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 8
+        },
+        {
+          "songId": "luiz-caldas--tieta",
+          "trackId": 144393348,
+          "altTrackIds": [
+            4685425
+          ],
+          "title": "Tieta",
+          "artist": "Luiz Caldas",
+          "artistOptions": [
+            "Chiclete com Banana",
+            "Beto Barbosa",
+            "Kaoma",
+            "Luiz Caldas"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Ajayô",
+            "Magia",
+            "Odé E Adão",
+            "Tieta"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 15
+        },
+        {
+          "songId": "maria-bethania--reconvexo",
+          "trackId": 2441760,
+          "altTrackIds": [
+            2443348,
+            11560083,
+            125860357,
+            418726262,
+            585477142,
+            3219690921,
+            3295025861,
+            3537958241,
+            4081590841
+          ],
+          "title": "Reconvexo",
+          "artist": "Maria Bethânia",
+          "artistOptions": [
+            "Emílio Santiago",
+            "Fagner",
+            "Maria Bethânia",
+            "Ney Matogrosso"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "As Canções Que Você Fez Pra Mim",
+            "Cheiro De Amor",
+            "Jesus Cristo",
+            "Reconvexo"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 8
+        },
+        {
+          "songId": "chitaozinho-e-xororo--no-rancho-fundo",
+          "trackId": 2947008,
+          "altTrackIds": [
+            102521208,
+            112660216,
+            426043622,
+            437772112,
+            1461684322,
+            1463123212,
+            2256518767
+          ],
+          "title": "No Rancho Fundo",
+          "artist": "Chitãozinho & Xororó",
+          "artistOptions": [
+            "Trio Parada Dura",
+            "Chrystian & Ralf",
+            "Milionário & José Rico",
+            "Chitãozinho & Xororó"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Evidências",
+            "Alô",
+            "No Rancho Fundo",
+            "24 Horas de Amor"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 14
+        },
+        {
+          "songId": "almir-guineto--conselho",
+          "trackId": 113864344,
+          "altTrackIds": [
+            3009058
+          ],
+          "title": "Conselho",
+          "artist": "Almir Guineto",
+          "artistOptions": [
+            "Leci Brandão",
+            "Zeca Pagodinho",
+            "Almir Guineto",
+            "Martinho da Vila"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Insensato Destino",
+            "Meiguice Descarada",
+            "Brilho No Olhar",
+            "Conselho"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 6
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "kiko-zambianchi--primeiros-erros-chove",
+          "trackId": 3522862,
+          "altTrackIds": [
+            3423295391
+          ],
+          "title": "Primeiros Erros (Chove)",
+          "artist": "Kiko Zambianchi",
+          "artistOptions": [
+            "Legião Urbana",
+            "Kiko Zambianchi",
+            "Pepeu Gomes",
+            "Rádio Táxi"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Tina",
+            "Demônia",
+            "Primeiros Erros (Chove)",
+            "Tudo É Possível"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "milionario-e-jose-rico--sonhei-com-voce",
+          "trackId": 4113598,
+          "altTrackIds": [
+            4112160,
+            4113651,
+            4113663,
+            98836578,
+            3421071601
+          ],
+          "title": "Sonhei com você",
+          "artist": "Milionário & José Rico",
+          "artistOptions": [
+            "Leandro & Leonardo",
+            "Sérgio Reis",
+            "Milionário & José Rico",
+            "Chrystian & Ralf"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Você vai ver",
+            "Vá pro inferno com seu amor",
+            "Solidão",
+            "Sonhei com você"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 12
+        },
+        {
+          "songId": "metro--johnny-love",
+          "trackId": 15021971,
+          "altTrackIds": [
+            71701715,
+            129637764,
+            129637788,
+            129637800,
+            548402642,
+            776124342
+          ],
+          "title": "Johnny Love",
+          "artist": "Metrô",
+          "artistOptions": [
+            "Marina Lima",
+            "Roupa Nova",
+            "Metrô",
+            "Absyntho"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Johnny Love",
+            "Mensagem de Amor",
+            "Melodix",
+            "Olhar"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 14
+        },
+        {
+          "songId": "toquinho--aquarela",
+          "trackId": 4669243,
+          "altTrackIds": [
+            4675902,
+            10394756,
+            105785768,
+            418597512,
+            563953982,
+            621074382,
+            1283644522,
+            1303441272,
+            1406194452
+          ],
+          "title": "Aquarela",
+          "artist": "Toquinho",
+          "artistOptions": [
+            "Fafá de Belém",
+            "Toquinho",
+            "Caetano Veloso",
+            "Chico Buarque"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Canto de Ossanha",
+            "Escravo Da Alegria",
+            "Aquarela",
+            "Onde Anda Você"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 3
+        },
+        {
+          "songId": "cazuza--o-tempo-nao-para",
+          "trackId": 2760120,
+          "altTrackIds": [
+            406495912
+          ],
+          "title": "O Tempo Não Pára",
+          "artist": "Cazuza",
+          "artistOptions": [
+            "Nenhum de Nós",
+            "Cazuza",
+            "Erasmo Carlos",
+            "Biquini Cavadão"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Ideologia",
+            "Codinome Beija-Flor",
+            "Faz Parte Do Meu Show",
+            "O Tempo Não Pára"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        }
+      ]
     }
   }
 }

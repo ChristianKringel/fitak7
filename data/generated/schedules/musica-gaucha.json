@@ -19038,6 +19038,1057 @@
           "answerIndex": 2
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "renato-borghetti--mercedita",
+          "trackId": 2989675,
+          "altTrackIds": [
+            17138850,
+            1468975192,
+            1643052852,
+            1675693337,
+            3677254112
+          ],
+          "title": "Mercedita",
+          "artist": "Renato Borghetti",
+          "options": [
+            {
+              "title": "Acho Que Tô Incomodando",
+              "artist": "Sandro Coelho"
+            },
+            {
+              "title": "FIM DE MÊS",
+              "artist": "Neto Fagundes"
+            },
+            {
+              "title": "Vai Que Vai",
+              "artist": "Os Monarcas"
+            },
+            {
+              "title": "Mercedita",
+              "artist": "Renato Borghetti"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "neto-fagundes--chamamecero",
+          "trackId": 388853521,
+          "altTrackIds": [],
+          "title": "CHAMAMECERO",
+          "artist": "Neto Fagundes",
+          "options": [
+            {
+              "title": "Gauderiada",
+              "artist": "Chiquito e Bordoneio"
+            },
+            {
+              "title": "Deus Gaúcho",
+              "artist": "Grupo Rodeio"
+            },
+            {
+              "title": "POTRO SEM DONO",
+              "artist": "Garotos de Ouro"
+            },
+            {
+              "title": "CHAMAMECERO",
+              "artist": "Neto Fagundes"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "porca-veia--sentado-sobre-um-arreio",
+          "trackId": 452913652,
+          "altTrackIds": [
+            65228720,
+            604441502,
+            3066313941,
+            3123066901,
+            3221866131,
+            3296389241
+          ],
+          "title": "SENTADO SOBRE UM ARREIO",
+          "artist": "Porca Véia",
+          "options": [
+            {
+              "title": "SENTADO SOBRE UM ARREIO",
+              "artist": "Porca Véia"
+            },
+            {
+              "title": "No Chacoalho Dos 4 Gaudérios",
+              "artist": "Os 4 Gaudérios"
+            },
+            {
+              "title": "Xote do Caminhoneiro",
+              "artist": "Oswaldir e Carlos Magrão"
+            },
+            {
+              "title": "Nós",
+              "artist": "Oswaldir e Carlos Magrão"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "tche-guri--nao-va",
+          "trackId": 656619312,
+          "altTrackIds": [
+            428812632,
+            480792152,
+            2709716452,
+            4033064091
+          ],
+          "title": "Não Vá",
+          "artist": "Tchê Guri",
+          "options": [
+            {
+              "title": "RODEIO DE VACARIA",
+              "artist": "Garotos de Ouro"
+            },
+            {
+              "title": "Meu Canivete",
+              "artist": "Os Mirins"
+            },
+            {
+              "title": "Não Vá",
+              "artist": "Tchê Guri"
+            },
+            {
+              "title": "CHEIRO DE GALPÃO",
+              "artist": "Garotos de Ouro"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "mano-lima--sem-paia-e-sem-fumo",
+          "trackId": 443114922,
+          "altTrackIds": [
+            414469532,
+            2310379755
+          ],
+          "title": "Sem \"Paia\" E Sem Fumo",
+          "artist": "Mano Lima",
+          "options": [
+            {
+              "title": "A gaita velha do seu Ary",
+              "artist": "Teixeirinha"
+            },
+            {
+              "title": "Sem \"Paia\" E Sem Fumo",
+              "artist": "Mano Lima"
+            },
+            {
+              "title": "De Pai para Filho",
+              "artist": "Mano Lima"
+            },
+            {
+              "title": "VETERANO",
+              "artist": "Joca Martins"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "grupo-rodeio--abram-cancha-pro-rio-grande",
+          "trackId": 430228052,
+          "altTrackIds": [
+            423115932,
+            448645382,
+            484501232
+          ],
+          "title": "Abram Cancha Pro Rio Grande",
+          "artist": "Grupo Rodeio",
+          "options": [
+            {
+              "title": "Abram Cancha Pro Rio Grande",
+              "artist": "Grupo Rodeio"
+            },
+            {
+              "title": "Espantando Bagual",
+              "artist": "Mano Lima"
+            },
+            {
+              "title": "Deus Gaúcho",
+              "artist": "Grupo Rodeio"
+            },
+            {
+              "title": "BATENDO ÁGUA",
+              "artist": "Os Serranos"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "porca-veia--cavalo-tostado",
+          "trackId": 512537732,
+          "altTrackIds": [
+            65224249,
+            2893195231,
+            3123066961,
+            3296389401,
+            3936755671
+          ],
+          "title": "Cavalo Tostado",
+          "artist": "Porca Véia",
+          "options": [
+            {
+              "title": "Tudo Vem do Campo - Do Campo Para Cidade",
+              "artist": "Chiquito e Bordoneio"
+            },
+            {
+              "title": "Cavalo Tostado",
+              "artist": "Porca Véia"
+            },
+            {
+              "title": "Baile de Candieiro",
+              "artist": "Os Mirins"
+            },
+            {
+              "title": "Saco de Gato",
+              "artist": "Os Fagundes"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "joao-luiz-correa--campeando-vanera",
+          "trackId": 3366266991,
+          "altTrackIds": [],
+          "title": "Campeando Vanera",
+          "artist": "João Luiz Corrêa",
+          "options": [
+            {
+              "title": "DOBRANDO OS PELEGOS",
+              "artist": "Luiz Marenco"
+            },
+            {
+              "title": "Tranco Véio Fandangueiro",
+              "artist": "Grupo Portal Gaúcho"
+            },
+            {
+              "title": "Campeando Vanera",
+              "artist": "João Luiz Corrêa"
+            },
+            {
+              "title": "PRA O MEU CONSUMO",
+              "artist": "Luiz Marenco"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "joca-martins--tertulia",
+          "trackId": 67097290,
+          "altTrackIds": [
+            367690371,
+            589342002,
+            2734771461,
+            2790607412,
+            3168512801,
+            3237794491,
+            3450317591,
+            3450317871,
+            4071802921
+          ],
+          "title": "TERTÚLIA",
+          "artist": "Joca Martins",
+          "options": [
+            {
+              "title": "Nas Flores do Jardim",
+              "artist": "Tchê Barbaridade"
+            },
+            {
+              "title": "TERTÚLIA",
+              "artist": "Joca Martins"
+            },
+            {
+              "title": "Trato Bão",
+              "artist": "Grupo Portal Gaúcho"
+            },
+            {
+              "title": "MEUS AMORES",
+              "artist": "Joca Martins"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "teixeirinha--cortando-estradao",
+          "trackId": 1059292372,
+          "altTrackIds": [],
+          "title": "Cortando Estradão",
+          "artist": "Teixeirinha",
+          "options": [
+            {
+              "title": "Cortando Estradão",
+              "artist": "Teixeirinha"
+            },
+            {
+              "title": "PAU QUE DÁ CAVACO",
+              "artist": "João Luiz Corrêa"
+            },
+            {
+              "title": "Gauderiada",
+              "artist": "Grupo Carqueja"
+            },
+            {
+              "title": "Chuva da Minha Saudade",
+              "artist": "Grupo Carqueja"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "gaucho-da-fronteira--recordacao",
+          "trackId": 1420121,
+          "altTrackIds": [],
+          "title": "Recordação",
+          "artist": "Gaúcho da Fronteira",
+          "options": [
+            {
+              "title": "Vai, Vai no Balanço do Tchê!",
+              "artist": "Tchê Barbaridade"
+            },
+            {
+              "title": "Segura o tchê!",
+              "artist": "Gaúcho da Fronteira"
+            },
+            {
+              "title": "Recordação",
+              "artist": "Gaúcho da Fronteira"
+            },
+            {
+              "title": "Milonga Velha Milonga",
+              "artist": "Os Monarcas"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "luiz-marenco--meus-amores",
+          "trackId": 483939912,
+          "altTrackIds": [
+            65215465,
+            365183711,
+            589342652,
+            2744317961,
+            3012839801,
+            3066314341,
+            3214288281,
+            3238284121,
+            3296323101,
+            3450344361
+          ],
+          "title": "Meus Amores",
+          "artist": "Luiz Marenco",
+          "options": [
+            {
+              "title": "Nas Patas do Meu Cavalo",
+              "artist": "Cristiano Quevedo"
+            },
+            {
+              "title": "Barbaridade",
+              "artist": "Os Mirins"
+            },
+            {
+              "title": "Dois Tombos Do Campo Para Cidade",
+              "artist": "Chiquito e Bordoneio"
+            },
+            {
+              "title": "Meus Amores",
+              "artist": "Luiz Marenco"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "renato-borghetti--milonga-para-as-missoes",
+          "trackId": 600646042,
+          "altTrackIds": [
+            1991365,
+            2989663,
+            17138852
+          ],
+          "title": "Milonga Para As Missões",
+          "artist": "Renato Borghetti",
+          "options": [
+            {
+              "title": "Merceditas",
+              "artist": "Renato Borghetti"
+            },
+            {
+              "title": "ÚLTIMA LEMBRANÇA",
+              "artist": "Joca Martins"
+            },
+            {
+              "title": "Milonga Para As Missões",
+              "artist": "Renato Borghetti"
+            },
+            {
+              "title": "Tudo Vem do Campo",
+              "artist": "Chiquito e Bordoneio"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "os-mirins--vaneirinha-do-adeus",
+          "trackId": 653031612,
+          "altTrackIds": [
+            2334854805
+          ],
+          "title": "VANEIRINHA DO ADEUS",
+          "artist": "Os Mirins",
+          "options": [
+            {
+              "title": "Bem na Porteira",
+              "artist": "Cristiano Quevedo"
+            },
+            {
+              "title": "BEIRA DE RIO",
+              "artist": "Neto Fagundes"
+            },
+            {
+              "title": "VANEIRINHA DO ADEUS",
+              "artist": "Os Mirins"
+            },
+            {
+              "title": "Xote da Amizade",
+              "artist": "Neto Fagundes"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "tche-garotos--e-problema-meu",
+          "trackId": 11043054,
+          "altTrackIds": [],
+          "title": "É Problema Meu",
+          "artist": "Tchê Garotos",
+          "options": [
+            {
+              "title": "É Problema Meu",
+              "artist": "Tchê Garotos"
+            },
+            {
+              "title": "Na Moda Loca",
+              "artist": "Grupo Portal Gaúcho"
+            },
+            {
+              "title": "Made in Grota",
+              "artist": "Grupo Portal Gaúcho"
+            },
+            {
+              "title": "Paleteada",
+              "artist": "César Oliveira e Rogério Melo"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "tche-guri--onde-anda-o-meu-amor",
+          "trackId": 428812602,
+          "altTrackIds": [
+            534808062
+          ],
+          "title": "Onde Anda o Meu Amor",
+          "artist": "Tchê Guri",
+          "options": [
+            {
+              "title": "Quem Sabe Amanhã",
+              "artist": "Chiquito e Bordoneio"
+            },
+            {
+              "title": "Dedo Inchado",
+              "artist": "Baitaca"
+            },
+            {
+              "title": "Wilson Paim Atrevida",
+              "artist": "Chiquito e Bordoneio"
+            },
+            {
+              "title": "Onde Anda o Meu Amor",
+              "artist": "Tchê Guri"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "os-nativos--canta-catarina",
+          "trackId": 430229262,
+          "altTrackIds": [
+            484502292
+          ],
+          "title": "Canta Catarina",
+          "artist": "Os Nativos",
+          "options": [
+            {
+              "title": "Origens",
+              "artist": "Os Fagundes"
+            },
+            {
+              "title": "Canta Catarina",
+              "artist": "Os Nativos"
+            },
+            {
+              "title": "Sestiando nos Meus Pelegos",
+              "artist": "Os Fagundes"
+            },
+            {
+              "title": "Domando a Cordeona",
+              "artist": "Walther Morais"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "tche-barbaridade--nas-flores-do-jardim",
+          "trackId": 421852502,
+          "altTrackIds": [
+            424985532,
+            453592762,
+            2118266697,
+            2287042497
+          ],
+          "title": "Nas Flores do Jardim",
+          "artist": "Tchê Barbaridade",
+          "options": [
+            {
+              "title": "Recuerdos de Ypacarai",
+              "artist": "Os Nativos"
+            },
+            {
+              "title": "Gaúcho amigo",
+              "artist": "Teixeirinha"
+            },
+            {
+              "title": "Nas Flores do Jardim",
+              "artist": "Tchê Barbaridade"
+            },
+            {
+              "title": "Espero ser feliz",
+              "artist": "Teixeirinha"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "os-4-gauderios--a-doma-de-um-amor-perfeito",
+          "trackId": 4097656711,
+          "altTrackIds": [],
+          "title": "A Doma de um Amor Perfeito",
+          "artist": "Os 4 Gaudérios",
+          "options": [
+            {
+              "title": "Kilometro 11",
+              "artist": "Renato Borghetti"
+            },
+            {
+              "title": "A Doma de um Amor Perfeito",
+              "artist": "Os 4 Gaudérios"
+            },
+            {
+              "title": "Sestiando nos Meus Pelegos",
+              "artist": "Os Fagundes"
+            },
+            {
+              "title": "Guri",
+              "artist": "Os Fagundes"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "grupo-rodeio--churrasqueando",
+          "trackId": 445913442,
+          "altTrackIds": [
+            415878242
+          ],
+          "title": "Churrasqueando",
+          "artist": "Grupo Rodeio",
+          "options": [
+            {
+              "title": "Rincão Dos Touros",
+              "artist": "Luiz Marenco"
+            },
+            {
+              "title": "DESTINOS",
+              "artist": "Luiz Marenco"
+            },
+            {
+              "title": "Fronteira",
+              "artist": "Renato Borghetti"
+            },
+            {
+              "title": "Churrasqueando",
+              "artist": "Grupo Rodeio"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "joca-martins--potro-sem-dono",
+          "trackId": 67097315,
+          "altTrackIds": [
+            3450317841
+          ],
+          "title": "POTRO SEM DONO",
+          "artist": "Joca Martins",
+          "options": [
+            {
+              "title": "Gauchão no Facebook",
+              "artist": "Grupo Portal Gaúcho"
+            },
+            {
+              "title": "POTRO SEM DONO",
+              "artist": "Joca Martins"
+            },
+            {
+              "title": "Você (Usted)",
+              "artist": "Tchê Garotos"
+            },
+            {
+              "title": "NA BAIXADA DO MANDUCA",
+              "artist": "Joca Martins"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "tche-guri--alambrador",
+          "trackId": 641644932,
+          "altTrackIds": [],
+          "title": "Alambrador",
+          "artist": "Tchê Guri",
+          "options": [
+            {
+              "title": "Vaneirinha da Saudade",
+              "artist": "Os Mirins"
+            },
+            {
+              "title": "De Pai para Filho",
+              "artist": "Mano Lima"
+            },
+            {
+              "title": "Alambrador",
+              "artist": "Tchê Guri"
+            },
+            {
+              "title": "Origens",
+              "artist": "Os Fagundes"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "garotos-de-ouro--vaneira-das-missoes",
+          "trackId": 3430498161,
+          "altTrackIds": [
+            145333408,
+            467331722,
+            3430498631,
+            3430500921,
+            3450456471
+          ],
+          "title": "VANEIRA DAS MISSÕES",
+          "artist": "Garotos de Ouro",
+          "options": [
+            {
+              "title": "Recordação",
+              "artist": "Gaúcho da Fronteira"
+            },
+            {
+              "title": "Verde e amarelo",
+              "artist": "Teixeirinha"
+            },
+            {
+              "title": "VANEIRA DAS MISSÕES",
+              "artist": "Garotos de Ouro"
+            },
+            {
+              "title": "Saudade Da Minha Terra",
+              "artist": "Teixeirinha"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "cesar-oliveira-e-rogerio-melo--floreios-pra-um-peao-de-campo",
+          "trackId": 420912872,
+          "altTrackIds": [
+            1029040162
+          ],
+          "title": "Floreios Pra um Peão de Campo",
+          "artist": "César Oliveira e Rogério Melo",
+          "options": [
+            {
+              "title": "Bate Coxa No Totonho",
+              "artist": "Os Serranos"
+            },
+            {
+              "title": "Não Deu Pra Te Esquecer",
+              "artist": "Os Nativos"
+            },
+            {
+              "title": "Gaúcho Doble Chapa",
+              "artist": "Gaúcho da Fronteira"
+            },
+            {
+              "title": "Floreios Pra um Peão de Campo",
+              "artist": "César Oliveira e Rogério Melo"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "joao-luiz-correa--surungo-de-candeeiro",
+          "trackId": 144885526,
+          "altTrackIds": [
+            628031842,
+            3074006901,
+            3130689771,
+            3200216891,
+            3294639131
+          ],
+          "title": "SURUNGO DE CANDEEIRO",
+          "artist": "João Luiz Corrêa",
+          "options": [
+            {
+              "title": "SURUNGO DE CANDEEIRO",
+              "artist": "João Luiz Corrêa"
+            },
+            {
+              "title": "CORDEONA \"VÉIA\"",
+              "artist": "Baitaca"
+            },
+            {
+              "title": "Bailecito Fronteiro",
+              "artist": "Cristiano Quevedo"
+            },
+            {
+              "title": "Aconchego",
+              "artist": "Cristiano Quevedo"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "oswaldir-e-carlos-magrao--mocinho-aventureiro",
+          "trackId": 482524862,
+          "altTrackIds": [],
+          "title": "Mocinho Aventureiro",
+          "artist": "Oswaldir e Carlos Magrão",
+          "options": [
+            {
+              "title": "VUCO VUCO",
+              "artist": "Garotos de Ouro"
+            },
+            {
+              "title": "BAILE DA SERRA",
+              "artist": "Porca Véia"
+            },
+            {
+              "title": "Mocinho Aventureiro",
+              "artist": "Oswaldir e Carlos Magrão"
+            },
+            {
+              "title": "Lá no Alegrete",
+              "artist": "Os Fagundes"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "luiz-marenco--milongao-pra-assobiar-desencilhando",
+          "trackId": 143406746,
+          "altTrackIds": [
+            65215467,
+            365183801,
+            589342682,
+            2744317871,
+            3238284241,
+            3296323261,
+            3450344381,
+            4071861101
+          ],
+          "title": "MILONGÃO PRA ASSOBIAR DESENCILHANDO",
+          "artist": "Luiz Marenco",
+          "options": [
+            {
+              "title": "Gaúcho de passo fundo",
+              "artist": "Teixeirinha"
+            },
+            {
+              "title": "MILONGÃO PRA ASSOBIAR DESENCILHANDO",
+              "artist": "Luiz Marenco"
+            },
+            {
+              "title": "Briga no batizado",
+              "artist": "Teixeirinha"
+            },
+            {
+              "title": "Percalços da Vida",
+              "artist": "Grupo Carqueja"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "grupo-minuano--vem-pra-ca-neguinha",
+          "trackId": 451574462,
+          "altTrackIds": [],
+          "title": "Vem Pra Cá Neguinha",
+          "artist": "Grupo Minuano",
+          "options": [
+            {
+              "title": "Vem Pra Cá Neguinha",
+              "artist": "Grupo Minuano"
+            },
+            {
+              "title": "Pega Leve",
+              "artist": "Renato Borghetti"
+            },
+            {
+              "title": "Gaúcho Amigo",
+              "artist": "Oswaldir e Carlos Magrão"
+            },
+            {
+              "title": "Na Estância do Tio Zeca",
+              "artist": "João Luiz Corrêa"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "tche-barbaridade--a-nega-descobriu",
+          "trackId": 1717278937,
+          "altTrackIds": [
+            2104538507
+          ],
+          "title": "A Nega Descobriu",
+          "artist": "Tchê Barbaridade",
+          "options": [
+            {
+              "title": "BARRANCA E FRONTEIRA",
+              "artist": "Os Serranos"
+            },
+            {
+              "title": "HINO DO RIO-GRANDE",
+              "artist": "Luiz Marenco"
+            },
+            {
+              "title": "Trato Bão",
+              "artist": "Grupo Portal Gaúcho"
+            },
+            {
+              "title": "A Nega Descobriu",
+              "artist": "Tchê Barbaridade"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "cristiano-quevedo--lidando-com-aporreado",
+          "trackId": 423496712,
+          "altTrackIds": [],
+          "title": "Lidando Com Aporreado",
+          "artist": "Cristiano Quevedo",
+          "options": [
+            {
+              "title": "Gaúcho Coração",
+              "artist": "Cristiano Quevedo"
+            },
+            {
+              "title": "Lidando Com Aporreado",
+              "artist": "Cristiano Quevedo"
+            },
+            {
+              "title": "ME ORGULHO EM SER DA CAMPANHA",
+              "artist": "Baitaca"
+            },
+            {
+              "title": "Barbaridade",
+              "artist": "Os Mirins"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "os-fagundes--tropeiro-velho",
+          "trackId": 1508134692,
+          "altTrackIds": [
+            1508013532,
+            2048412747
+          ],
+          "title": "Tropeiro Velho",
+          "artist": "Os Fagundes",
+          "options": [
+            {
+              "title": "Querência Amada",
+              "artist": "Oswaldir e Carlos Magrão"
+            },
+            {
+              "title": "Tropeiro Velho",
+              "artist": "Os Fagundes"
+            },
+            {
+              "title": "Não Estava Pra Peleia",
+              "artist": "César Oliveira e Rogério Melo"
+            },
+            {
+              "title": "SENTADO SOBRE UM ARREIO",
+              "artist": "Porca Véia"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "os-mirins--madrugada",
+          "trackId": 3282515121,
+          "altTrackIds": [
+            2028387337
+          ],
+          "title": "Madrugada",
+          "artist": "Os Mirins",
+          "options": [
+            {
+              "title": "De Pai para Filho",
+              "artist": "Mano Lima"
+            },
+            {
+              "title": "Meu Canivete",
+              "artist": "Os Mirins"
+            },
+            {
+              "title": "Madrugada",
+              "artist": "Os Mirins"
+            },
+            {
+              "title": "RECUERDOS DA 28",
+              "artist": "Joca Martins"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "porca-veia--castracao-a-pealo",
+          "trackId": 1763754767,
+          "altTrackIds": [
+            2768736541,
+            3200781351,
+            3536126641,
+            3536126791,
+            4320799452
+          ],
+          "title": "Castração a Pealo",
+          "artist": "Porca Véia",
+          "options": [
+            {
+              "title": "Espantando Bagual",
+              "artist": "Mano Lima"
+            },
+            {
+              "title": "Fazendo Coisa Boa",
+              "artist": "Tchê Garotos"
+            },
+            {
+              "title": "Castração a Pealo",
+              "artist": "Porca Véia"
+            },
+            {
+              "title": "Como Sou",
+              "artist": "Mano Lima"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "garotos-de-ouro--batendo-agua",
+          "trackId": 361259771,
+          "altTrackIds": [
+            427539342,
+            779785812,
+            2334869405,
+            3294600951,
+            3430504081
+          ],
+          "title": "BATENDO ÁGUA",
+          "artist": "Garotos de Ouro",
+          "options": [
+            {
+              "title": "BATENDO ÁGUA",
+              "artist": "Garotos de Ouro"
+            },
+            {
+              "title": "Mercedita",
+              "artist": "Renato Borghetti"
+            },
+            {
+              "title": "História do Tico Louco",
+              "artist": "Baitaca"
+            },
+            {
+              "title": "Barra Do Ribeiro",
+              "artist": "Renato Borghetti"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "mano-lima--corpo-de-cavalo",
+          "trackId": 416207502,
+          "altTrackIds": [],
+          "title": "Corpo de Cavalo",
+          "artist": "Mano Lima",
+          "options": [
+            {
+              "title": "Reencontro",
+              "artist": "Grupo Minuano"
+            },
+            {
+              "title": "Lobisomem do \"Arvorêdo\"",
+              "artist": "Mano Lima"
+            },
+            {
+              "title": "Recorrendo Os Aguapés",
+              "artist": "Porca Véia"
+            },
+            {
+              "title": "Corpo de Cavalo",
+              "artist": "Mano Lima"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
     }
   }
 }

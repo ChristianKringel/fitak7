@@ -16509,6 +16509,983 @@
           "clipStart": 10
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "fernando-e-sorocaba--ferias-em-salvador",
+          "trackId": 356110041,
+          "altTrackIds": [
+            363386061,
+            927088932,
+            927119082,
+            927125132,
+            927314812,
+            1500814232,
+            1500815322,
+            3625844642
+          ],
+          "title": "Férias em Salvador",
+          "artist": "Fernando & Sorocaba",
+          "artistOptions": [
+            "Fernando & Sorocaba",
+            "João Neto & Frederico",
+            "Thaeme & Thiago",
+            "Zé Neto & Cristiano"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Já Vai Sabendo",
+            "Férias em Salvador",
+            "Deixa Eu Amar Você",
+            "Teus Segredos"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 14
+        },
+        {
+          "songId": "atitude-67--saideira",
+          "trackId": 460277952,
+          "altTrackIds": [
+            412914272,
+            465322812,
+            827489062,
+            963685162
+          ],
+          "title": "Saideira",
+          "artist": "Atitude 67",
+          "artistOptions": [
+            "Atitude 67",
+            "Thiaguinho",
+            "Dilsinho",
+            "Imaginasamba"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Imagina",
+            "Mó Talento (Modo Turbo)",
+            "Saideira",
+            "8 Segundos"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 13
+        },
+        {
+          "songId": "ferrugem--sinto-sua-falta",
+          "trackId": 470700432,
+          "altTrackIds": [
+            2563244932,
+            3548575711
+          ],
+          "title": "Sinto sua falta",
+          "artist": "Ferrugem",
+          "artistOptions": [
+            "Thiaguinho",
+            "Imaginasamba",
+            "Ferrugem",
+            "Mumuzinho"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Pra você acreditar",
+            "Interessante",
+            "Sinto sua falta",
+            "Arrependidaço (Onde Você Anda)"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        },
+        {
+          "songId": "lagum--deixa",
+          "trackId": 1710270127,
+          "altTrackIds": [
+            460099772,
+            2576420002,
+            4195069682
+          ],
+          "title": "Deixa",
+          "artist": "Lagum",
+          "artistOptions": [
+            "Lexa",
+            "Silva",
+            "Jão",
+            "Lagum"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "CAIXA POSTAL",
+            "Reggae Bom",
+            "MUSA DO INVERNO",
+            "Deixa"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 8
+        },
+        {
+          "songId": "mc-carol--liga-pro-samu",
+          "trackId": 111728742,
+          "altTrackIds": [],
+          "title": "Liga pro Samu",
+          "artist": "MC Carol",
+          "artistOptions": [
+            "MC Kekel",
+            "Ludmilla",
+            "MC Carol",
+            "MC K9"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "AFROPATYS 2",
+            "100% Feminista",
+            "Meu Namorado É Maior Otário",
+            "Liga pro Samu"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "solange-almeida--se-e-pra-gente-ficar",
+          "trackId": 394716832,
+          "altTrackIds": [],
+          "title": "Se é pra Gente Ficar",
+          "artist": "Solange Almeida",
+          "artistOptions": [
+            "Solange Almeida",
+            "Mano Walter",
+            "Aviões do Forró",
+            "Wesley Safadão"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Tá no seu DNA",
+            "Amor em Alto Nível",
+            "Se é pra Gente Ficar",
+            "Sem resposta"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "lagum--bem-melhor",
+          "trackId": 507002412,
+          "altTrackIds": [
+            563070872,
+            2576420032,
+            4060657321
+          ],
+          "title": "Bem Melhor",
+          "artist": "Lagum",
+          "artistOptions": [
+            "Tiago Iorc",
+            "Jão",
+            "Lagum",
+            "Gloria Groove"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Será",
+            "Oi",
+            "Reggae Bom",
+            "Bem Melhor"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        },
+        {
+          "songId": "jorge-e-mateus--pra-sempre-com-voce",
+          "trackId": 118424912,
+          "altTrackIds": [
+            2287569087,
+            3909276921
+          ],
+          "title": "Pra Sempre Com Você",
+          "artist": "Jorge & Mateus",
+          "artistOptions": [
+            "Zé Neto & Cristiano",
+            "Jorge & Mateus",
+            "Lucas Lucco",
+            "Humberto & Ronaldo"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Paredes",
+            "Xonei",
+            "Pra Sempre Com Você",
+            "Logo Eu"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "bk--planos",
+          "trackId": 3224133511,
+          "altTrackIds": [],
+          "title": "Planos",
+          "artist": "BK'",
+          "artistOptions": [
+            "BK'",
+            "Emicida",
+            "Djonga",
+            "Filipe Ret"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Planos",
+            "Te Devo Nada",
+            "Amanhecer",
+            "Cacos De Vidro (sample: Esperar pra Ver)"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 9
+        },
+        {
+          "songId": "paula-fernandes--nao-precisa",
+          "trackId": 4229784902,
+          "altTrackIds": [
+            9837532,
+            15422050,
+            66438474,
+            71299312,
+            71299376,
+            84842603,
+            112662526
+          ],
+          "title": "Não Precisa",
+          "artist": "Paula Fernandes",
+          "artistOptions": [
+            "Simone & Simaria",
+            "Zé Neto & Cristiano",
+            "Paula Fernandes",
+            "Michel Teló"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Não Precisa",
+            "Jeito De Mato",
+            "Tocando Em Frente",
+            "Pássaro De Fogo"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 10
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "joao-neto-e-frederico--meu-coracao-pede-carona",
+          "trackId": 68165054,
+          "altTrackIds": [
+            16619095,
+            2292241205
+          ],
+          "title": "Meu Coração Pede Carona",
+          "artist": "João Neto & Frederico",
+          "artistOptions": [
+            "João Neto & Frederico",
+            "Humberto & Ronaldo",
+            "Lucas Lucco",
+            "Luan Santana"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Lê Lê Lê",
+            "Nega Véia",
+            "Toca Aquela",
+            "Meu Coração Pede Carona"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 7
+        },
+        {
+          "songId": "matheus-e-kauan--a-rosa-e-o-beija-flor",
+          "trackId": 105247442,
+          "altTrackIds": [
+            143782664,
+            974410192,
+            1261770602
+          ],
+          "title": "A Rosa E O Beija Flor",
+          "artist": "Matheus & Kauan",
+          "artistOptions": [
+            "Matheus & Kauan",
+            "Jads & Jadson",
+            "Guilherme & Santiago",
+            "Jorge & Mateus"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Próximo Amor",
+            "Ilusão De Ótica",
+            "Pactos",
+            "A Rosa E O Beija Flor"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 11
+        },
+        {
+          "songId": "iza--pesadao",
+          "trackId": 487611452,
+          "altTrackIds": [
+            407202172,
+            3355324991
+          ],
+          "title": "Pesadão",
+          "artist": "Iza",
+          "artistOptions": [
+            "Gloria Groove",
+            "Silva",
+            "Banda Uó",
+            "Iza"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Gueto",
+            "Dona de mim",
+            "Fé",
+            "Pesadão"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 14
+        },
+        {
+          "songId": "claudia-leitte--don-juan",
+          "trackId": 6305314,
+          "altTrackIds": [],
+          "title": "Don Juan",
+          "artist": "Claudia Leitte",
+          "artistOptions": [
+            "Ivete Sangalo",
+            "Psirico",
+            "Claudia Leitte",
+            "Léo Santana"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Plugin da Bagaceira",
+            "Sozinho",
+            "Don Juan",
+            "Pensando Em Você"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 2
+        },
+        {
+          "songId": "malta--diz-pra-mim",
+          "trackId": 82919666,
+          "altTrackIds": [
+            103673022,
+            3386882551,
+            3515461131
+          ],
+          "title": "Diz Pra Mim",
+          "artist": "Malta",
+          "artistOptions": [
+            "Supercombo",
+            "Marcelo Falcão",
+            "Malta",
+            "Fresno"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Supernova",
+            "Mais Que o Sol",
+            "Diz Pra Mim",
+            "Dona da Voz"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 14
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "atitude-67--casal-do-ano-plutao",
+          "trackId": 465322882,
+          "altTrackIds": [
+            424603832,
+            891267552,
+            963685282
+          ],
+          "title": "Casal Do Ano (Plutão)",
+          "artist": "Atitude 67",
+          "artistOptions": [
+            "Péricles",
+            "Imaginasamba",
+            "Turma do Pagode",
+            "Atitude 67"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Imagina",
+            "8 Segundos",
+            "Sonho",
+            "Casal Do Ano (Plutão)"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        },
+        {
+          "songId": "humberto-e-ronaldo--romance",
+          "trackId": 1038758522,
+          "altTrackIds": [
+            561005112
+          ],
+          "title": "Romance",
+          "artist": "Humberto & Ronaldo",
+          "artistOptions": [
+            "João Neto & Frederico",
+            "Humberto & Ronaldo",
+            "Zé Neto & Cristiano",
+            "Cristiano Araújo"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Romance",
+            "Pretinha",
+            "Eu Não Sou de Ninguém",
+            "Só Vou Beber Mais Hoje"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        },
+        {
+          "songId": "turma-do-pagode--sua-mae-vai-me-amar",
+          "trackId": 921429612,
+          "altTrackIds": [
+            517292712,
+            616492442,
+            640227032,
+            921430312,
+            921430932,
+            921433822,
+            2062164847,
+            2062164957,
+            2062207327,
+            2062207457,
+            2786638502,
+            3249063041,
+            3258693461,
+            3329509021,
+            4295542642
+          ],
+          "title": "Sua Mãe Vai Me Amar",
+          "artist": "Turma do Pagode",
+          "artistOptions": [
+            "Gaab",
+            "Belo",
+            "Turma do Pagode",
+            "Sorriso Maroto"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Duvido",
+            "Sua Mãe Vai Me Amar",
+            "Dessa Vez",
+            "Deixa em Off"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 14
+        },
+        {
+          "songId": "mano-walter--fingindo-maturidade",
+          "trackId": 612531542,
+          "altTrackIds": [
+            639276702
+          ],
+          "title": "Fingindo Maturidade",
+          "artist": "Mano Walter",
+          "artistOptions": [
+            "Solange Almeida",
+            "Wesley Safadão",
+            "Xand Avião",
+            "Mano Walter"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Te Encontrei Na Vaquejada",
+            "O Que Houve?",
+            "Fingindo Maturidade",
+            "Love Interestelar"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 7
+        },
+        {
+          "songId": "munhoz-e-mariano--balada-louca",
+          "trackId": 61181706,
+          "altTrackIds": [
+            85214802,
+            2459628005,
+            2572902882
+          ],
+          "title": "Balada Louca",
+          "artist": "Munhoz & Mariano",
+          "artistOptions": [
+            "Munhoz & Mariano",
+            "Henrique & Juliano",
+            "Paula Fernandes",
+            "João Neto & Frederico"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "A Bela E O Fera",
+            "Na Raiva",
+            "Seu Bombeiro",
+            "Balada Louca"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 12
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "ze-neto-e-cristiano--barzinho-aleatorio",
+          "trackId": 896991882,
+          "altTrackIds": [
+            2346447095,
+            2557357382,
+            3806996342
+          ],
+          "title": "Barzinho Aleatório",
+          "artist": "Zé Neto & Cristiano",
+          "artistOptions": [
+            "João Neto & Frederico",
+            "Bruninho & Davi",
+            "Zé Neto & Cristiano",
+            "Naiara Azevedo"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Pulando o Muro",
+            "Barzinho Aleatório",
+            "Oi, Tudo Bem?",
+            "Escondendo o Ouro"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 4
+        },
+        {
+          "songId": "simone-e-simaria--regime-fechado",
+          "trackId": 134946772,
+          "altTrackIds": [
+            392879692
+          ],
+          "title": "Regime Fechado",
+          "artist": "Simone & Simaria",
+          "artistOptions": [
+            "Munhoz & Mariano",
+            "Maiara & Maraisa",
+            "Simone & Simaria",
+            "Luan Santana"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Loka",
+            "Amiga",
+            "Regime Fechado",
+            "São Amores"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 10
+        },
+        {
+          "songId": "emicida--amarelo-sample-sujeito-de-sorte-belchior",
+          "trackId": 780081422,
+          "altTrackIds": [
+            696605552,
+            1726718977
+          ],
+          "title": "AmarElo (Sample: Sujeito de Sorte - Belchior)",
+          "artist": "Emicida",
+          "artistOptions": [
+            "Filipe Ret",
+            "Criolo",
+            "Emicida",
+            "Haikaiss"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Hoje Cedo",
+            "AmarElo (Sample: Sujeito de Sorte - Belchior)",
+            "Pequenas Alegrias da Vida Adulta",
+            "Levanta e Anda"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 13
+        },
+        {
+          "songId": "israel-e-rodolffo--casa-mobiliada",
+          "trackId": 434678392,
+          "altTrackIds": [],
+          "title": "Casa Mobiliada",
+          "artist": "Israel & Rodolffo",
+          "artistOptions": [
+            "Guilherme & Santiago",
+            "Naiara Azevedo",
+            "Israel & Rodolffo",
+            "Marcos & Belutti"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Bombonzinho",
+            "Arruma Um Bão",
+            "Marca Evidente",
+            "Casa Mobiliada"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        },
+        {
+          "songId": "pabllo-vittar--amor-de-que",
+          "trackId": 912116352,
+          "altTrackIds": [
+            781317182,
+            825035502,
+            860138362
+          ],
+          "title": "Amor de Que",
+          "artist": "Pabllo Vittar",
+          "artistOptions": [
+            "Restart",
+            "Tiago Iorc",
+            "Anavitória",
+            "Pabllo Vittar"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "POLIZIA",
+            "ALONE",
+            "ROCKSTAR",
+            "Amor de Que"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 4
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "dilsinho--pessimo-negocio",
+          "trackId": 619663432,
+          "altTrackIds": [
+            948003812,
+            948007402,
+            948008332,
+            948010602,
+            1835377987,
+            2786638392,
+            2941116381,
+            2950829881,
+            2950860731,
+            2950864401,
+            2954329371,
+            2954439971,
+            3491427381,
+            3491429221,
+            3491430561
+          ],
+          "title": "Péssimo Negócio",
+          "artist": "Dilsinho",
+          "artistOptions": [
+            "Imaginasamba",
+            "Ferrugem",
+            "Dilsinho",
+            "Péricles"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Refém",
+            "Diferentão",
+            "O Que Eu Faço Agora?",
+            "Péssimo Negócio"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 9
+        },
+        {
+          "songId": "mumuzinho--fulminante",
+          "trackId": 95231958,
+          "altTrackIds": [
+            572761372,
+            1204327732,
+            2644209372,
+            3054766811,
+            3347453411,
+            3396641001,
+            3475136371,
+            3600665732
+          ],
+          "title": "Fulminante",
+          "artist": "Mumuzinho",
+          "artistOptions": [
+            "Belo",
+            "Sorriso Maroto",
+            "Gaab",
+            "Mumuzinho"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Sou Céu Ou Chão",
+            "Playlist",
+            "Eu Mereço Ser Feliz",
+            "Fulminante"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 5
+        },
+        {
+          "songId": "victor-e-leo--na-linha-do-tempo",
+          "trackId": 71407017,
+          "altTrackIds": [
+            70337048,
+            88310895,
+            100644538
+          ],
+          "title": "Na Linha do Tempo",
+          "artist": "Victor & Leo",
+          "artistOptions": [
+            "Simone & Simaria",
+            "Victor & Leo",
+            "Henrique & Diego",
+            "Fernando & Sorocaba"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Tem Que Ser Você",
+            "Borboletas",
+            "Na Linha do Tempo",
+            "Lembranças de Amor"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 8
+        },
+        {
+          "songId": "marcos-e-belutti--aquele-1",
+          "trackId": 102345206,
+          "altTrackIds": [
+            562437992,
+            577634652,
+            963271312,
+            963278752,
+            963284592,
+            963292832,
+            1021786412,
+            1067158882,
+            1083849392,
+            3904294621
+          ],
+          "title": "Aquele 1%",
+          "artist": "Marcos & Belutti",
+          "artistOptions": [
+            "Paula Fernandes",
+            "Guilherme & Santiago",
+            "Marcos & Belutti",
+            "Thaeme & Thiago"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Aquele 1%",
+            "Tudo Indica",
+            "Pena Que Cê Já Namora",
+            "Tão Feliz"
+          ],
+          "songAnswerIndex": 0,
+          "clipStart": 11
+        },
+        {
+          "songId": "humberto-e-ronaldo--nao-fala-nao-pra-mim",
+          "trackId": 511485792,
+          "altTrackIds": [
+            560868752,
+            762100472,
+            762569002,
+            931133022,
+            2574926882,
+            2613058342
+          ],
+          "title": "Não Fala Não pra Mim",
+          "artist": "Humberto & Ronaldo",
+          "artistOptions": [
+            "Naiara Azevedo",
+            "Thaeme & Thiago",
+            "Humberto & Ronaldo",
+            "Israel & Rodolffo"
+          ],
+          "artistAnswerIndex": 2,
+          "songOptions": [
+            "Pretinha",
+            "Não Fala Não pra Mim",
+            "Romance",
+            "Só Vou Beber Mais Hoje"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 12
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "cristiano-araujo--e-com-ela-que-eu-estou",
+          "trackId": 86192931,
+          "altTrackIds": [
+            89128907,
+            1214854392,
+            3440303951
+          ],
+          "title": "É Com Ela Que Eu Estou",
+          "artist": "Cristiano Araújo",
+          "artistOptions": [
+            "Paula Fernandes",
+            "Gusttavo Lima",
+            "Jorge & Mateus",
+            "Cristiano Araújo"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Efeitos",
+            "É Com Ela Que Eu Estou",
+            "Maus Bocados",
+            "Caso Indefinido"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 4
+        },
+        {
+          "songId": "gaab--tem-cafe",
+          "trackId": 3030791821,
+          "altTrackIds": [
+            1365914782,
+            2647191862,
+            2714436642,
+            3005423241,
+            3925957011
+          ],
+          "title": "Tem Café",
+          "artist": "Gaab",
+          "artistOptions": [
+            "Gaab",
+            "Péricles",
+            "Turma do Pagode",
+            "Thiaguinho"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Onde Essa Saudade Tava",
+            "Câmera Lenta",
+            "Tem Café",
+            "Amor e Amor"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 11
+        },
+        {
+          "songId": "solange-almeida--se-nao-valorizar-umbrella",
+          "trackId": 506336372,
+          "altTrackIds": [],
+          "title": "Se Não Valorizar (Umbrella)",
+          "artist": "Solange Almeida",
+          "artistOptions": [
+            "Aviões do Forró",
+            "Solange Almeida",
+            "Wesley Safadão",
+            "Mano Walter"
+          ],
+          "artistAnswerIndex": 1,
+          "songOptions": [
+            "Se quiser é assim",
+            "Se Não Valorizar (Umbrella)",
+            "Amor em Alto Nível",
+            "Se é pra Gente Ficar"
+          ],
+          "songAnswerIndex": 1,
+          "clipStart": 9
+        },
+        {
+          "songId": "dilsinho--refem",
+          "trackId": 126608387,
+          "altTrackIds": [
+            346059891,
+            449119702,
+            619663412,
+            619663612,
+            948003822,
+            948003962,
+            948007442,
+            948007582,
+            948008362,
+            948008452,
+            948010612,
+            948010762,
+            1835377967,
+            2786638312,
+            2941116391,
+            2950829861,
+            2950830141,
+            2950860771,
+            2950864421,
+            2950864811,
+            2954329391,
+            2954329761,
+            2954440021,
+            2954440171,
+            3491427591,
+            3491429321,
+            3491430671
+          ],
+          "title": "Refém",
+          "artist": "Dilsinho",
+          "artistOptions": [
+            "Dilsinho",
+            "Belo",
+            "Gaab",
+            "Mumuzinho"
+          ],
+          "artistAnswerIndex": 0,
+          "songOptions": [
+            "Sou Pagodeiro (Love Yourself)",
+            "Passada de Mão",
+            "Minha Gata",
+            "Refém"
+          ],
+          "songAnswerIndex": 3,
+          "clipStart": 13
+        },
+        {
+          "songId": "henrique-e-juliano--na-hora-da-raiva",
+          "trackId": 3877702231,
+          "altTrackIds": [
+            3877702451,
+            3877702591
+          ],
+          "title": "Na Hora Da Raiva",
+          "artist": "Henrique & Juliano",
+          "artistOptions": [
+            "Marcos & Belutti",
+            "Michel Teló",
+            "Thaeme & Thiago",
+            "Henrique & Juliano"
+          ],
+          "artistAnswerIndex": 3,
+          "songOptions": [
+            "Logo Logo",
+            "Saudade De Quem Eu Sou",
+            "Na Hora Da Raiva",
+            "Seja Ex"
+          ],
+          "songAnswerIndex": 2,
+          "clipStart": 6
+        }
+      ]
     }
   }
 }

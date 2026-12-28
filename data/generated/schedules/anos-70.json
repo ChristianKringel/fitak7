@@ -21108,6 +21108,1217 @@
           "answerIndex": 2
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "joao-bosco--incompatibilidade-de-genios",
+          "trackId": 19743891,
+          "altTrackIds": [
+            70285721,
+            387700601,
+            595283652,
+            2411381395,
+            3032373821,
+            4065054591,
+            4094327521,
+            4280724082,
+            4280727342
+          ],
+          "title": "Incompatibilidade de Gênios",
+          "artist": "João Bosco",
+          "options": [
+            {
+              "title": "Incompatibilidade de Gênios",
+              "artist": "João Bosco"
+            },
+            {
+              "title": "Comportamento Geral",
+              "artist": "Gonzaguinha"
+            },
+            {
+              "title": "De Noite Na Cama",
+              "artist": "Erasmo Carlos"
+            },
+            {
+              "title": "O Bêbado e a Equilibrista",
+              "artist": "João Bosco"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "gal-costa--forca-estranha",
+          "trackId": 70345266,
+          "altTrackIds": [
+            2733830,
+            4680145,
+            15020070,
+            36542961,
+            64971081,
+            408997622,
+            529390541,
+            2464069085,
+            2805848762,
+            3562775681,
+            3592885092,
+            3592885612,
+            3592886382,
+            3939109201,
+            4034280591
+          ],
+          "title": "Força Estranha",
+          "artist": "Gal Costa",
+          "options": [
+            {
+              "title": "Kid Cavaquinho",
+              "artist": "João Bosco"
+            },
+            {
+              "title": "Eu Quero É Botar Meu Bloco Na Rua",
+              "artist": "Sérgio Sampaio"
+            },
+            {
+              "title": "Incompatibilidade de Gênios",
+              "artist": "João Bosco"
+            },
+            {
+              "title": "Força Estranha",
+              "artist": "Gal Costa"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "cartola--alvorada",
+          "trackId": 3411558,
+          "altTrackIds": [
+            3113235,
+            3145032,
+            3411706,
+            70939085,
+            130009822,
+            130010352,
+            1061943932
+          ],
+          "title": "Alvorada",
+          "artist": "Cartola",
+          "options": [
+            {
+              "title": "Alvorada",
+              "artist": "Cartola"
+            },
+            {
+              "title": "Apenas um rapaz latino americano",
+              "artist": "Belchior"
+            },
+            {
+              "title": "Avôhai",
+              "artist": "Zé Ramalho"
+            },
+            {
+              "title": "Amor De Índio",
+              "artist": "Beto Guedes"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "fagner--asa-partida",
+          "trackId": 101199934,
+          "altTrackIds": [
+            88209953,
+            450675432,
+            531044531
+          ],
+          "title": "Asa Partida",
+          "artist": "Fagner",
+          "options": [
+            {
+              "title": "Realce",
+              "artist": "Gilberto Gil"
+            },
+            {
+              "title": "As Dores Do Mundo",
+              "artist": "Hyldon"
+            },
+            {
+              "title": "Asa Partida",
+              "artist": "Fagner"
+            },
+            {
+              "title": "Mon Amour, Meu Bem, Ma Femme",
+              "artist": "Reginaldo Rossi"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "reginaldo-rossi--tenta-esquecer",
+          "trackId": 456808382,
+          "altTrackIds": [],
+          "title": "Tenta Esquecer",
+          "artist": "Reginaldo Rossi",
+          "options": [
+            {
+              "title": "Brasil pandeiro",
+              "artist": "Novos Baianos"
+            },
+            {
+              "title": "Mon Amour, Meu Bem, Ma Femme",
+              "artist": "Reginaldo Rossi"
+            },
+            {
+              "title": "Tenta Esquecer",
+              "artist": "Reginaldo Rossi"
+            },
+            {
+              "title": "Vou Morar No Ar",
+              "artist": "Casa das Máquinas"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "milionario-e-jose-rico--solidao",
+          "trackId": 4113519,
+          "altTrackIds": [
+            73348456,
+            98361834,
+            3421071481,
+            3543212111
+          ],
+          "title": "Solidão",
+          "artist": "Milionário & José Rico",
+          "options": [
+            {
+              "title": "Solidão",
+              "artist": "Milionário & José Rico"
+            },
+            {
+              "title": "Jesús Cristo",
+              "artist": "Roberto Carlos"
+            },
+            {
+              "title": "No Pagode Do Vavá",
+              "artist": "Paulinho da Viola"
+            },
+            {
+              "title": "Foi Um Rio Que Passou Em Minha Vida",
+              "artist": "Paulinho da Viola"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "raul-seixas--metamorfose-ambulante",
+          "trackId": 4676600,
+          "altTrackIds": [
+            4682768,
+            16208302,
+            16208311,
+            35462741,
+            65088520,
+            89905035,
+            107185274,
+            107217562,
+            107432876,
+            112661204,
+            367784941,
+            402708272
+          ],
+          "title": "Metamorfose Ambulante",
+          "artist": "Raul Seixas",
+          "options": [
+            {
+              "title": "Metamorfose Ambulante",
+              "artist": "Raul Seixas"
+            },
+            {
+              "title": "Moça",
+              "artist": "Wando"
+            },
+            {
+              "title": "Sufoco",
+              "artist": "Alcione"
+            },
+            {
+              "title": "Figa De Guiné",
+              "artist": "Alcione"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "paulinho-da-viola--coracao-leviano",
+          "trackId": 3312669,
+          "altTrackIds": [
+            3312108,
+            3312712,
+            3312851,
+            15453645,
+            15777323,
+            1116010082,
+            3177541441
+          ],
+          "title": "Coração Leviano",
+          "artist": "Paulinho da Viola",
+          "options": [
+            {
+              "title": "Aquarela Brasileira",
+              "artist": "Martinho da Vila"
+            },
+            {
+              "title": "Como nossos pais",
+              "artist": "Elis Regina"
+            },
+            {
+              "title": "Coração Leviano",
+              "artist": "Paulinho da Viola"
+            },
+            {
+              "title": "Maria, Maria",
+              "artist": "Elis Regina"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "ney-matogrosso--rosa-de-hiroshima",
+          "trackId": 469431192,
+          "altTrackIds": [
+            4682230,
+            115648574,
+            126727935,
+            369229701,
+            379861601,
+            416174802,
+            1450158292,
+            3445679831,
+            3476760521
+          ],
+          "title": "Rosa de Hiroshima",
+          "artist": "Ney Matogrosso",
+          "options": [
+            {
+              "title": "Eu Quero É Botar Meu Bloco Na Rua",
+              "artist": "Sérgio Sampaio"
+            },
+            {
+              "title": "Fala",
+              "artist": "Secos & Molhados"
+            },
+            {
+              "title": "Rosa de Hiroshima",
+              "artist": "Ney Matogrosso"
+            },
+            {
+              "title": "Primavera nos dentes",
+              "artist": "Secos & Molhados"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "vinicius-de-moraes--samba-in-preludio",
+          "trackId": 754041,
+          "altTrackIds": [],
+          "title": "Samba in preludio",
+          "artist": "Vinicius de Moraes",
+          "options": [
+            {
+              "title": "Preciso Me Encontrar",
+              "artist": "Cartola"
+            },
+            {
+              "title": "Samba in preludio",
+              "artist": "Vinicius de Moraes"
+            },
+            {
+              "title": "Na Sombra De Uma Árvore",
+              "artist": "Hyldon"
+            },
+            {
+              "title": "Vou Morar No Ar",
+              "artist": "Casa das Máquinas"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "elis-regina--maria-maria",
+          "trackId": 86088653,
+          "altTrackIds": [
+            16502507,
+            86130073,
+            100843732,
+            100843778,
+            100843822,
+            120002006,
+            137275134,
+            140921693,
+            415935572,
+            2181015597
+          ],
+          "title": "Maria, Maria",
+          "artist": "Elis Regina",
+          "options": [
+            {
+              "title": "Maria, Maria",
+              "artist": "Elis Regina"
+            },
+            {
+              "title": "Sorria Sorria",
+              "artist": "Evaldo Braga"
+            },
+            {
+              "title": "Canta Canta, Minha Gente",
+              "artist": "Martinho da Vila"
+            },
+            {
+              "title": "Águas De Marco",
+              "artist": "Elis Regina"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "clara-nunes--o-mar-serenou",
+          "trackId": 3420785,
+          "altTrackIds": [
+            3137439,
+            3419912,
+            3420057,
+            3420232,
+            3420456,
+            3420814,
+            3420919,
+            18111112,
+            77771301,
+            112661564,
+            1860234057,
+            2933125251
+          ],
+          "title": "O Mar Serenou",
+          "artist": "Clara Nunes",
+          "options": [
+            {
+              "title": "Sonhos",
+              "artist": "Peninha"
+            },
+            {
+              "title": "O Mar Serenou",
+              "artist": "Clara Nunes"
+            },
+            {
+              "title": "Na hora do almoço",
+              "artist": "Belchior"
+            },
+            {
+              "title": "Sujeito De Sorte",
+              "artist": "Belchior"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "14-bis--cancao-da-america-unencounter",
+          "trackId": 956498572,
+          "altTrackIds": [
+            13336104,
+            15531669,
+            71592043,
+            1040236972
+          ],
+          "title": "Canção Da América (Unencounter)",
+          "artist": "14 Bis",
+          "options": [
+            {
+              "title": "Canção Da América (Unencounter)",
+              "artist": "14 Bis"
+            },
+            {
+              "title": "Amor De Índio",
+              "artist": "Beto Guedes"
+            },
+            {
+              "title": "Sol De Primavera",
+              "artist": "Beto Guedes"
+            },
+            {
+              "title": "Azul Da Cor Do Mar",
+              "artist": "Tim Maia"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "lindomar-castilho--eu-vou-rifar-meu-coracao",
+          "trackId": 13290791,
+          "altTrackIds": [
+            15385122,
+            15424603,
+            70483029,
+            812213822,
+            858741762,
+            905393602,
+            3995598161
+          ],
+          "title": "Eu Vou Rifar Meu Coração",
+          "artist": "Lindomar Castilho",
+          "options": [
+            {
+              "title": "Figa De Guiné",
+              "artist": "Alcione"
+            },
+            {
+              "title": "O Mundo é um Moinho",
+              "artist": "Beth Carvalho"
+            },
+            {
+              "title": "Meu Sangue Ferve Por Você",
+              "artist": "Sidney Magal"
+            },
+            {
+              "title": "Eu Vou Rifar Meu Coração",
+              "artist": "Lindomar Castilho"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "vanusa--manhas-de-setembro",
+          "trackId": 116151234,
+          "altTrackIds": [
+            3870069,
+            90090267,
+            2134981137,
+            2134981147
+          ],
+          "title": "Manhãs de Setembro",
+          "artist": "Vanusa",
+          "options": [
+            {
+              "title": "Paralelas",
+              "artist": "Vanusa"
+            },
+            {
+              "title": "Manhãs de Setembro",
+              "artist": "Vanusa"
+            },
+            {
+              "title": "Avôhai",
+              "artist": "Zé Ramalho"
+            },
+            {
+              "title": "Eu Quero É Botar Meu Bloco Na Rua",
+              "artist": "Sérgio Sampaio"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "luiz-melodia--perola-negra",
+          "trackId": 2948502,
+          "altTrackIds": [
+            112661960,
+            418635602,
+            539767642,
+            2640888212,
+            2640888312,
+            3636421152
+          ],
+          "title": "Pérola Negra",
+          "artist": "Luiz Melodia",
+          "options": [
+            {
+              "title": "Pérola Negra",
+              "artist": "Luiz Melodia"
+            },
+            {
+              "title": "Madalena",
+              "artist": "Ivan Lins"
+            },
+            {
+              "title": "Deixa Eu Dizer",
+              "artist": "Ivan Lins"
+            },
+            {
+              "title": "Meu Sangue Ferve Por Você",
+              "artist": "Sidney Magal"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "cassiano--a-lua-e-eu",
+          "trackId": 143178608,
+          "altTrackIds": [
+            2010961747
+          ],
+          "title": "A Lua E Eu",
+          "artist": "Cassiano",
+          "options": [
+            {
+              "title": "A Lua E Eu",
+              "artist": "Cassiano"
+            },
+            {
+              "title": "Abri a porta",
+              "artist": "A Cor do Som"
+            },
+            {
+              "title": "Onde Anda Você",
+              "artist": "Toquinho"
+            },
+            {
+              "title": "O Velho e a Flor",
+              "artist": "Toquinho"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "ivan-lins--madalena",
+          "trackId": 3498434,
+          "altTrackIds": [
+            2947384,
+            3497987,
+            71742229,
+            456090802,
+            2731344731,
+            3424624811
+          ],
+          "title": "Madalena",
+          "artist": "Ivan Lins",
+          "options": [
+            {
+              "title": "Rei do Gado",
+              "artist": "Sérgio Reis"
+            },
+            {
+              "title": "Madalena",
+              "artist": "Ivan Lins"
+            },
+            {
+              "title": "O Menino da Porteira",
+              "artist": "Sérgio Reis"
+            },
+            {
+              "title": "Jesus Cristo",
+              "artist": "Maria Bethânia"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "fagner--a-palo-seco",
+          "trackId": 12334579,
+          "altTrackIds": [
+            55615841,
+            1950575277,
+            1960177787
+          ],
+          "title": "A palo seco",
+          "artist": "Fagner",
+          "options": [
+            {
+              "title": "A palo seco",
+              "artist": "Fagner"
+            },
+            {
+              "title": "Preta pretinha",
+              "artist": "Novos Baianos"
+            },
+            {
+              "title": "Construção",
+              "artist": "Chico Buarque"
+            },
+            {
+              "title": "Abri a porta",
+              "artist": "A Cor do Som"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "a-cor-do-som--abri-a-porta",
+          "trackId": 16093750,
+          "altTrackIds": [
+            13318935,
+            16094445,
+            126722173,
+            126850811,
+            126850837,
+            477945122,
+            541562682,
+            541565212,
+            3220602151
+          ],
+          "title": "Abri a porta",
+          "artist": "A Cor do Som",
+          "options": [
+            {
+              "title": "Jesus Cristo",
+              "artist": "Maria Bethânia"
+            },
+            {
+              "title": "Onde Anda Você",
+              "artist": "Toquinho"
+            },
+            {
+              "title": "Abri a porta",
+              "artist": "A Cor do Som"
+            },
+            {
+              "title": "Revelação",
+              "artist": "Fagner"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "erasmo-carlos--e-preciso-dar-um-jeito-meu-amigo",
+          "trackId": 1387408602,
+          "altTrackIds": [
+            16558838,
+            3185196211
+          ],
+          "title": "É Preciso Dar Um Jeito, Meu Amigo",
+          "artist": "Erasmo Carlos",
+          "options": [
+            {
+              "title": "É Preciso Dar Um Jeito, Meu Amigo",
+              "artist": "Erasmo Carlos"
+            },
+            {
+              "title": "Vidigal",
+              "artist": "Banda Black Rio"
+            },
+            {
+              "title": "Brazil",
+              "artist": "Antonio Carlos Jobim"
+            },
+            {
+              "title": "Chega Mais (Imaginei Você Dançando)",
+              "artist": "Banda Black Rio"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "maria-bethania--cheiro-de-amor",
+          "trackId": 4701917,
+          "altTrackIds": [
+            70785624,
+            418726382,
+            3219690861,
+            3355166451,
+            3408770371,
+            3537958341,
+            4081590821
+          ],
+          "title": "Cheiro De Amor",
+          "artist": "Maria Bethânia",
+          "options": [
+            {
+              "title": "Vou Morar No Ar",
+              "artist": "Casa das Máquinas"
+            },
+            {
+              "title": "Mon Amour, Meu Bem, Ma Femme",
+              "artist": "Reginaldo Rossi"
+            },
+            {
+              "title": "Cheiro De Amor",
+              "artist": "Maria Bethânia"
+            },
+            {
+              "title": "Abri a porta",
+              "artist": "A Cor do Som"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "originais-do-samba--esperancas-perdidas",
+          "trackId": 14934878,
+          "altTrackIds": [
+            15011458,
+            138204671,
+            752183182,
+            3838001081
+          ],
+          "title": "Esperanças Perdidas",
+          "artist": "Originais do Samba",
+          "options": [
+            {
+              "title": "Gente Aberta",
+              "artist": "Erasmo Carlos"
+            },
+            {
+              "title": "Esperanças Perdidas",
+              "artist": "Originais do Samba"
+            },
+            {
+              "title": "É Preciso Dar Um Jeito, Meu Amigo",
+              "artist": "Erasmo Carlos"
+            },
+            {
+              "title": "Clube Da Esquina Nº 2",
+              "artist": "Milton Nascimento"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "guilherme-arantes--extase",
+          "trackId": 3894001,
+          "altTrackIds": [
+            13655498,
+            17011568,
+            36527501,
+            71101584,
+            71381523,
+            90329067,
+            418245952,
+            1809891057,
+            1861568407
+          ],
+          "title": "Êxtase",
+          "artist": "Guilherme Arantes",
+          "options": [
+            {
+              "title": "Moça",
+              "artist": "Wando"
+            },
+            {
+              "title": "Êxtase",
+              "artist": "Guilherme Arantes"
+            },
+            {
+              "title": "Toda Menina Baiana",
+              "artist": "Gilberto Gil"
+            },
+            {
+              "title": "Manhãs de Setembro",
+              "artist": "Vanusa"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "ze-ramalho--avohai",
+          "trackId": 81632086,
+          "altTrackIds": [
+            13268585,
+            13304673,
+            13350356,
+            14172073,
+            70097305,
+            70259410,
+            71037004,
+            71735628,
+            89828033,
+            127149629,
+            127149673,
+            420825242,
+            422322092,
+            422322132,
+            422322272,
+            489323242,
+            497514962,
+            497516562,
+            497543132,
+            600190892,
+            770180612,
+            770180702,
+            830508282,
+            950947692,
+            1282026832,
+            1341694722,
+            1392622302,
+            1400089002,
+            1403136182,
+            1498972512,
+            2490970571,
+            2511193551,
+            2967559841,
+            3382403731,
+            3538931311,
+            3538931641
+          ],
+          "title": "Avôhai",
+          "artist": "Zé Ramalho",
+          "options": [
+            {
+              "title": "Chão de Giz",
+              "artist": "Zé Ramalho"
+            },
+            {
+              "title": "Avôhai",
+              "artist": "Zé Ramalho"
+            },
+            {
+              "title": "Vou Festejar",
+              "artist": "Beth Carvalho"
+            },
+            {
+              "title": "Força Estranha",
+              "artist": "Gal Costa"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "antonio-marcos--como-vai-voce",
+          "trackId": 15443706,
+          "altTrackIds": [
+            15419731,
+            71221248,
+            71651297,
+            101199740,
+            2469014835
+          ],
+          "title": "Como Vai Você",
+          "artist": "Antônio Marcos",
+          "options": [
+            {
+              "title": "Moça",
+              "artist": "Wando"
+            },
+            {
+              "title": "Como Vai Você",
+              "artist": "Antônio Marcos"
+            },
+            {
+              "title": "Manhãs de Setembro",
+              "artist": "Vanusa"
+            },
+            {
+              "title": "Admirável Gado Novo",
+              "artist": "Zé Ramalho"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "luiz-melodia--magrelinha",
+          "trackId": 2948503,
+          "altTrackIds": [
+            3542812,
+            3542954,
+            3543049,
+            3543284,
+            3543311,
+            3543478,
+            3543672,
+            112661968,
+            418635712,
+            421294482,
+            539767692,
+            2640888252,
+            2640888282,
+            3636421142
+          ],
+          "title": "Magrelinha",
+          "artist": "Luiz Melodia",
+          "options": [
+            {
+              "title": "Magrelinha",
+              "artist": "Luiz Melodia"
+            },
+            {
+              "title": "Todo Menino É Um Rei",
+              "artist": "Roberto Ribeiro"
+            },
+            {
+              "title": "A Menina Dança",
+              "artist": "Novos Baianos"
+            },
+            {
+              "title": "Acreditar",
+              "artist": "Roberto Ribeiro"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "sergio-reis--o-menino-da-porteira",
+          "trackId": 13304240,
+          "altTrackIds": [
+            13320208,
+            14838342,
+            72294578,
+            989007122,
+            989008192,
+            1001109342,
+            2043355187
+          ],
+          "title": "O Menino da Porteira",
+          "artist": "Sérgio Reis",
+          "options": [
+            {
+              "title": "O Menino da Porteira",
+              "artist": "Sérgio Reis"
+            },
+            {
+              "title": "Rei do Gado",
+              "artist": "Sérgio Reis"
+            },
+            {
+              "title": "Mulher Brasileira",
+              "artist": "Benito di Paula"
+            },
+            {
+              "title": "Tô Voltando",
+              "artist": "Simone"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "lindomar-castilho--voce-e-doida-demais",
+          "trackId": 13290790,
+          "altTrackIds": [
+            15385123,
+            15424601,
+            70483030,
+            94777276,
+            812221042,
+            858741702,
+            905393572,
+            3995598241,
+            4007976531
+          ],
+          "title": "Você É Doida Demais",
+          "artist": "Lindomar Castilho",
+          "options": [
+            {
+              "title": "Vou Festejar",
+              "artist": "Beth Carvalho"
+            },
+            {
+              "title": "Na Sombra De Uma Árvore",
+              "artist": "Hyldon"
+            },
+            {
+              "title": "Cadeira De Rodas",
+              "artist": "Fernando Mendes"
+            },
+            {
+              "title": "Você É Doida Demais",
+              "artist": "Lindomar Castilho"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "antonio-carlos-jobim--tide-alternate-take",
+          "trackId": 548589432,
+          "altTrackIds": [],
+          "title": "Tide (Alternate Take)",
+          "artist": "Antonio Carlos Jobim",
+          "options": [
+            {
+              "title": "Esperanças Perdidas",
+              "artist": "Originais do Samba"
+            },
+            {
+              "title": "Maria, Maria",
+              "artist": "Elis Regina"
+            },
+            {
+              "title": "Tide (Alternate Take)",
+              "artist": "Antonio Carlos Jobim"
+            },
+            {
+              "title": "Águas De Marco",
+              "artist": "Elis Regina"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "milton-nascimento--maria-maria",
+          "trackId": 475006482,
+          "altTrackIds": [
+            35946071,
+            98703934,
+            498246402,
+            529385941,
+            555641102,
+            564953452,
+            572339332,
+            579913762
+          ],
+          "title": "Maria Maria",
+          "artist": "Milton Nascimento",
+          "options": [
+            {
+              "title": "Toda Menina Baiana",
+              "artist": "Gilberto Gil"
+            },
+            {
+              "title": "Canto Das Três Raças",
+              "artist": "Clara Nunes"
+            },
+            {
+              "title": "Refazenda",
+              "artist": "Gilberto Gil"
+            },
+            {
+              "title": "Maria Maria",
+              "artist": "Milton Nascimento"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "caetano-veloso--oracao-ao-tempo",
+          "trackId": 502764322,
+          "altTrackIds": [
+            3369383181
+          ],
+          "title": "Oração Ao Tempo",
+          "artist": "Caetano Veloso",
+          "options": [
+            {
+              "title": "Talismã",
+              "artist": "Alceu Valença"
+            },
+            {
+              "title": "Abri a porta",
+              "artist": "A Cor do Som"
+            },
+            {
+              "title": "Oração Ao Tempo",
+              "artist": "Caetano Veloso"
+            },
+            {
+              "title": "Samba da Bênção",
+              "artist": "Maria Bethânia"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "rita-lee--ovelha-negra",
+          "trackId": 15709171,
+          "altTrackIds": [
+            15709222,
+            69899387,
+            76414490,
+            128068975,
+            140344321,
+            2576950322,
+            3059129101,
+            4117973791
+          ],
+          "title": "Ovelha Negra",
+          "artist": "Rita Lee",
+          "options": [
+            {
+              "title": "Tenha Fé, Pois Amanhã um Lindo Dia Vai Nascer",
+              "artist": "Originais do Samba"
+            },
+            {
+              "title": "Ovelha Negra",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Retalhos de cetim",
+              "artist": "Benito di Paula"
+            },
+            {
+              "title": "Primavera nos dentes",
+              "artist": "Secos & Molhados"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "vanusa--paralelas",
+          "trackId": 604676912,
+          "altTrackIds": [
+            13305431,
+            71298266,
+            90090273,
+            116151228
+          ],
+          "title": "Paralelas",
+          "artist": "Vanusa",
+          "options": [
+            {
+              "title": "Cais",
+              "artist": "Milton Nascimento"
+            },
+            {
+              "title": "Paralelas",
+              "artist": "Vanusa"
+            },
+            {
+              "title": "Clube Da Esquina Nº 2",
+              "artist": "Milton Nascimento"
+            },
+            {
+              "title": "Ovelha Negra",
+              "artist": "Rita Lee"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "sergio-sampaio--eu-quero-e-botar-meu-bloco-na-rua",
+          "trackId": 389063171,
+          "altTrackIds": [],
+          "title": "Eu Quero É Botar Meu Bloco Na Rua",
+          "artist": "Sérgio Sampaio",
+          "options": [
+            {
+              "title": "Agora Só Falta Você",
+              "artist": "Rita Lee"
+            },
+            {
+              "title": "Maria fumaça",
+              "artist": "Banda Black Rio"
+            },
+            {
+              "title": "Jesus Cristo",
+              "artist": "Maria Bethânia"
+            },
+            {
+              "title": "Eu Quero É Botar Meu Bloco Na Rua",
+              "artist": "Sérgio Sampaio"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
     }
   }
 }

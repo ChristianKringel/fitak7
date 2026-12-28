@@ -19273,6 +19273,1088 @@
           "answerIndex": 3
         }
       ]
+    },
+    "2027-02-19": {
+      "rounds": [
+        {
+          "songId": "bruninho-e-davi--onde-nasce-o-sol",
+          "trackId": 1148388922,
+          "altTrackIds": [
+            77528170,
+            364293831,
+            826806342
+          ],
+          "title": "Onde Nasce O Sol",
+          "artist": "Bruninho & Davi",
+          "options": [
+            {
+              "title": "Vi Amor no Seu Olhar",
+              "artist": "Belo"
+            },
+            {
+              "title": "Liga pro Samu",
+              "artist": "MC Carol"
+            },
+            {
+              "title": "Onde Nasce O Sol",
+              "artist": "Bruninho & Davi"
+            },
+            {
+              "title": "Vou Largar de Barriga",
+              "artist": "MC Carol"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "tiago-iorc--tangerina",
+          "trackId": 675030672,
+          "altTrackIds": [
+            755401932,
+            884434262
+          ],
+          "title": "Tangerina",
+          "artist": "Tiago Iorc",
+          "options": [
+            {
+              "title": "Diz Pra Mim",
+              "artist": "Malta"
+            },
+            {
+              "title": "Tangerina",
+              "artist": "Tiago Iorc"
+            },
+            {
+              "title": "Devagarinho",
+              "artist": "Delano"
+            },
+            {
+              "title": "Deboche",
+              "artist": "Léo Santana"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "maria-gadu--lanterna-dos-afogados",
+          "trackId": 14202926,
+          "altTrackIds": [],
+          "title": "Lanterna dos Afogados",
+          "artist": "Maria Gadú",
+          "options": [
+            {
+              "title": "Adrenalizou",
+              "artist": "Vitor Kley"
+            },
+            {
+              "title": "Algo Mais (Amante)",
+              "artist": "Xand Avião"
+            },
+            {
+              "title": "Lanterna dos Afogados",
+              "artist": "Maria Gadú"
+            },
+            {
+              "title": "Se Mordendo de Raiva",
+              "artist": "Xand Avião"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "ze-neto-e-cristiano--barzinho-aleatorio",
+          "trackId": 896991882,
+          "altTrackIds": [
+            2346447095,
+            2557357382,
+            3806996342
+          ],
+          "title": "Barzinho Aleatório",
+          "artist": "Zé Neto & Cristiano",
+          "options": [
+            {
+              "title": "Barzinho Aleatório",
+              "artist": "Zé Neto & Cristiano"
+            },
+            {
+              "title": "50 Reais",
+              "artist": "Naiara Azevedo"
+            },
+            {
+              "title": "Avisa Que Eu Cheguei",
+              "artist": "Naiara Azevedo"
+            },
+            {
+              "title": "Provocar",
+              "artist": "Lexa"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "wesley-safadao--laranjinha",
+          "trackId": 2976325901,
+          "altTrackIds": [
+            2022280537,
+            2976320571
+          ],
+          "title": "Laranjinha",
+          "artist": "Wesley Safadão",
+          "options": [
+            {
+              "title": "Quadros",
+              "artist": "BK'"
+            },
+            {
+              "title": "Isso Que É Vida",
+              "artist": "Filipe Ret"
+            },
+            {
+              "title": "Amores, Vícios e Obsessões",
+              "artist": "BK'"
+            },
+            {
+              "title": "Laranjinha",
+              "artist": "Wesley Safadão"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-20": {
+      "rounds": [
+        {
+          "songId": "silva--um-por-do-sol-na-praia",
+          "trackId": 3231979541,
+          "altTrackIds": [
+            708080162,
+            2074699837,
+            3718216872
+          ],
+          "title": "Um Pôr Do Sol Na Praia",
+          "artist": "Silva",
+          "options": [
+            {
+              "title": "Um Pôr Do Sol Na Praia",
+              "artist": "Silva"
+            },
+            {
+              "title": "A Rezadeira",
+              "artist": "Projota"
+            },
+            {
+              "title": "Camaro Amarelo",
+              "artist": "Munhoz & Mariano"
+            },
+            {
+              "title": "Ela Só Quer Paz",
+              "artist": "Projota"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "projota--a-rezadeira",
+          "trackId": 87887615,
+          "altTrackIds": [
+            125538316,
+            125538582,
+            1355456792,
+            3567811021,
+            3791673072
+          ],
+          "title": "A Rezadeira",
+          "artist": "Projota",
+          "options": [
+            {
+              "title": "Meu Coração Pede Carona",
+              "artist": "João Neto & Frederico"
+            },
+            {
+              "title": "A Rezadeira",
+              "artist": "Projota"
+            },
+            {
+              "title": "Lê Lê Lê",
+              "artist": "João Neto & Frederico"
+            },
+            {
+              "title": "Medo Bobo",
+              "artist": "Maiara & Maraisa"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "bruno-e-marrone--na-conta-da-loucura",
+          "trackId": 357488871,
+          "altTrackIds": [
+            383879451,
+            398515412,
+            963118662,
+            3876253281
+          ],
+          "title": "Na Conta da Loucura",
+          "artist": "Bruno & Marrone",
+          "options": [
+            {
+              "title": "Coração Apertado",
+              "artist": "Thaeme & Thiago"
+            },
+            {
+              "title": "Movimento da sanfoninha",
+              "artist": "Anitta"
+            },
+            {
+              "title": "Nem de Graça",
+              "artist": "Pixote"
+            },
+            {
+              "title": "Na Conta da Loucura",
+              "artist": "Bruno & Marrone"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "leo-santana--deboche",
+          "trackId": 113986466,
+          "altTrackIds": [
+            136029256
+          ],
+          "title": "Deboche",
+          "artist": "Léo Santana",
+          "options": [
+            {
+              "title": "Bem Pior Que Eu",
+              "artist": "Marília Mendonça"
+            },
+            {
+              "title": "Ruínas",
+              "artist": "Sorriso Maroto"
+            },
+            {
+              "title": "Deboche",
+              "artist": "Léo Santana"
+            },
+            {
+              "title": "Nem de Graça",
+              "artist": "Pixote"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "mc-guime--pais-do-futebol",
+          "trackId": 99256012,
+          "altTrackIds": [
+            554107672,
+            1054592042
+          ],
+          "title": "País do Futebol",
+          "artist": "MC Guimê",
+          "options": [
+            {
+              "title": "Dona de mim",
+              "artist": "Iza"
+            },
+            {
+              "title": "Cheguei",
+              "artist": "Ludmilla"
+            },
+            {
+              "title": "Bom",
+              "artist": "Ludmilla"
+            },
+            {
+              "title": "País do Futebol",
+              "artist": "MC Guimê"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    "2027-02-21": {
+      "rounds": [
+        {
+          "songId": "marilia-mendonca--supera",
+          "trackId": 2343735675,
+          "altTrackIds": [
+            724922432,
+            3111449011,
+            3776795952
+          ],
+          "title": "Supera",
+          "artist": "Marília Mendonça",
+          "options": [
+            {
+              "title": "Supera",
+              "artist": "Marília Mendonça"
+            },
+            {
+              "title": "Bem Pior Que Eu",
+              "artist": "Marília Mendonça"
+            },
+            {
+              "title": "Vida Loka I",
+              "artist": "Criolo"
+            },
+            {
+              "title": "Voar, flutuar",
+              "artist": "Marcelo Falcão"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "lexa--provocar",
+          "trackId": 1673679297,
+          "altTrackIds": [
+            586181402,
+            621998192
+          ],
+          "title": "Provocar",
+          "artist": "Lexa",
+          "options": [
+            {
+              "title": "Treme Treme",
+              "artist": "MC Loma e as Gêmeas Lacração"
+            },
+            {
+              "title": "Casa Amarela",
+              "artist": "Guilherme & Santiago"
+            },
+            {
+              "title": "Passinho do Japonês",
+              "artist": "MC Loma e as Gêmeas Lacração"
+            },
+            {
+              "title": "Provocar",
+              "artist": "Lexa"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "pocah--pode-chorar",
+          "trackId": 2742053561,
+          "altTrackIds": [
+            736019732
+          ],
+          "title": "Pode chorar",
+          "artist": "Pocah",
+          "options": [
+            {
+              "title": "Pode chorar",
+              "artist": "Pocah"
+            },
+            {
+              "title": "K.O.",
+              "artist": "Pabllo Vittar"
+            },
+            {
+              "title": "Corpo Sensual",
+              "artist": "Pabllo Vittar"
+            },
+            {
+              "title": "Boate Azul",
+              "artist": "Bruno & Marrone"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "turma-do-pagode--deixa-em-off",
+          "trackId": 921429652,
+          "altTrackIds": [
+            921430352,
+            921430972,
+            921433862,
+            2062164857,
+            2062207337,
+            2459629855,
+            2786638772,
+            3249063051,
+            3258693471,
+            4295542602
+          ],
+          "title": "Deixa em Off",
+          "artist": "Turma do Pagode",
+          "options": [
+            {
+              "title": "Zero",
+              "artist": "Liniker"
+            },
+            {
+              "title": "Deixa em Off",
+              "artist": "Turma do Pagode"
+            },
+            {
+              "title": "Presente - A COLORS SHOW",
+              "artist": "Liniker"
+            },
+            {
+              "title": "Oração Ao Tempo",
+              "artist": "Maria Gadú"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "marcelo-falcao--viver",
+          "trackId": 631694392,
+          "altTrackIds": [
+            581156902
+          ],
+          "title": "Viver",
+          "artist": "Marcelo Falcão",
+          "options": [
+            {
+              "title": "Uisminofai",
+              "artist": "Bruninho & Davi"
+            },
+            {
+              "title": "Treme Treme",
+              "artist": "MC Loma e as Gêmeas Lacração"
+            },
+            {
+              "title": "Viver",
+              "artist": "Marcelo Falcão"
+            },
+            {
+              "title": "E Essa Boca Aí?",
+              "artist": "Bruninho & Davi"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-22": {
+      "rounds": [
+        {
+          "songId": "joao-neto-e-frederico--le-le-le",
+          "trackId": 16619093,
+          "altTrackIds": [
+            2269755017,
+            2292241185,
+            2576771342,
+            3040522441
+          ],
+          "title": "Lê Lê Lê",
+          "artist": "João Neto & Frederico",
+          "options": [
+            {
+              "title": "Seu Bombeiro",
+              "artist": "Munhoz & Mariano"
+            },
+            {
+              "title": "JUNHO DE 94",
+              "artist": "Djonga"
+            },
+            {
+              "title": "Lê Lê Lê",
+              "artist": "João Neto & Frederico"
+            },
+            {
+              "title": "Balada Louca",
+              "artist": "Munhoz & Mariano"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "vitor-kley--adrenalizou",
+          "trackId": 1522328662,
+          "altTrackIds": [
+            1522300652,
+            1522310202,
+            1522310792,
+            1522328482,
+            1522342162,
+            2494404861,
+            2503575211
+          ],
+          "title": "Adrenalizou",
+          "artist": "Vitor Kley",
+          "options": [
+            {
+              "title": "O Sol",
+              "artist": "Vitor Kley"
+            },
+            {
+              "title": "Sou o Cara Pra Você",
+              "artist": "Thiaguinho"
+            },
+            {
+              "title": "Deboche",
+              "artist": "Léo Santana"
+            },
+            {
+              "title": "Adrenalizou",
+              "artist": "Vitor Kley"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "ivete-sangalo--um-dia-de-domingo",
+          "trackId": 104274600,
+          "altTrackIds": [],
+          "title": "Um Dia De Domingo",
+          "artist": "Ivete Sangalo",
+          "options": [
+            {
+              "title": "Devagarinho",
+              "artist": "Delano"
+            },
+            {
+              "title": "Um Dia De Domingo",
+              "artist": "Ivete Sangalo"
+            },
+            {
+              "title": "Trevo (Tu)",
+              "artist": "Anavitória"
+            },
+            {
+              "title": "Oi",
+              "artist": "Lagum"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "cristiano-araujo--efeitos",
+          "trackId": 80685728,
+          "altTrackIds": [
+            33560791,
+            1214854442,
+            1357773032,
+            1389655822,
+            3703565022
+          ],
+          "title": "Efeitos",
+          "artist": "Cristiano Araújo",
+          "options": [
+            {
+              "title": "Trovão",
+              "artist": "Dilsinho"
+            },
+            {
+              "title": "É Com Ela Que Eu Estou",
+              "artist": "Cristiano Araújo"
+            },
+            {
+              "title": "Juramento do Dedinho",
+              "artist": "Mano Walter"
+            },
+            {
+              "title": "Efeitos",
+              "artist": "Cristiano Araújo"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "gusttavo-lima--na-hora-de-amar",
+          "trackId": 1826941417,
+          "altTrackIds": [
+            2030940127,
+            2653396572,
+            2653397942,
+            2653398982,
+            2695416542,
+            2752447401,
+            2752448411,
+            3060636231,
+            3060642021,
+            3130780811,
+            3133499481,
+            3135061681,
+            3202479941,
+            3256991721,
+            3397827761,
+            4170283672
+          ],
+          "title": "Na Hora de Amar",
+          "artist": "Gusttavo Lima",
+          "options": [
+            {
+              "title": "Avisa Que Eu Cheguei",
+              "artist": "Naiara Azevedo"
+            },
+            {
+              "title": "Perdas e Danos",
+              "artist": "Sorriso Maroto"
+            },
+            {
+              "title": "Na Hora de Amar",
+              "artist": "Gusttavo Lima"
+            },
+            {
+              "title": "O Grave Bater",
+              "artist": "MC Kevinho"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "2027-02-23": {
+      "rounds": [
+        {
+          "songId": "imaginasamba--fica",
+          "trackId": 437470392,
+          "altTrackIds": [
+            384171231,
+            419944852
+          ],
+          "title": "Fica",
+          "artist": "Imaginasamba",
+          "options": [
+            {
+              "title": "Bom",
+              "artist": "Ludmilla"
+            },
+            {
+              "title": "Te Vivo",
+              "artist": "Luan Santana"
+            },
+            {
+              "title": "Balada Louca",
+              "artist": "Munhoz & Mariano"
+            },
+            {
+              "title": "Fica",
+              "artist": "Imaginasamba"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "jao--me-beija-com-raiva",
+          "trackId": 540497082,
+          "altTrackIds": [
+            602120112,
+            621390572,
+            1031903642
+          ],
+          "title": "Me Beija Com Raiva",
+          "artist": "Jão",
+          "options": [
+            {
+              "title": "Me Beija Com Raiva",
+              "artist": "Jão"
+            },
+            {
+              "title": "Na Ponta Ela Fica",
+              "artist": "Delano"
+            },
+            {
+              "title": "Até Você Voltar",
+              "artist": "Henrique & Juliano"
+            },
+            {
+              "title": "Essa Eu Fiz Pro Nosso Amor",
+              "artist": "Jão"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "clarice-falcao--eu-me-lembro",
+          "trackId": 1509538552,
+          "altTrackIds": [
+            1509542602
+          ],
+          "title": "Eu Me Lembro",
+          "artist": "Clarice Falcão",
+          "options": [
+            {
+              "title": "Beijinho no Ombro",
+              "artist": "Valesca Popozuda"
+            },
+            {
+              "title": "Eu Me Lembro",
+              "artist": "Clarice Falcão"
+            },
+            {
+              "title": "Efeitos",
+              "artist": "Cristiano Araújo"
+            },
+            {
+              "title": "Oitavo Andar",
+              "artist": "Clarice Falcão"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "pabllo-vittar--k-o",
+          "trackId": 396246622,
+          "altTrackIds": [
+            402761512
+          ],
+          "title": "K.O.",
+          "artist": "Pabllo Vittar",
+          "options": [
+            {
+              "title": "Jogado Na Rua",
+              "artist": "Guilherme & Santiago"
+            },
+            {
+              "title": "K.O.",
+              "artist": "Pabllo Vittar"
+            },
+            {
+              "title": "Casa Amarela",
+              "artist": "Guilherme & Santiago"
+            },
+            {
+              "title": "Baile de Favela",
+              "artist": "MC João"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "tie--mexeu-comigo",
+          "trackId": 452884642,
+          "altTrackIds": [
+            344783211,
+            415368012,
+            745180332,
+            2722857312,
+            3549096291
+          ],
+          "title": "Mexeu comigo",
+          "artist": "Tiê",
+          "options": [
+            {
+              "title": "Vai Vendo",
+              "artist": "Lucas Lucco"
+            },
+            {
+              "title": "Mexeu comigo",
+              "artist": "Tiê"
+            },
+            {
+              "title": "Pirata e tesouro",
+              "artist": "Ferrugem"
+            },
+            {
+              "title": "Intro (Rework)",
+              "artist": "Vintage Culture"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-24": {
+      "rounds": [
+        {
+          "songId": "criolo--convoque-seu-buda",
+          "trackId": 2307469705,
+          "altTrackIds": [],
+          "title": "Convoque Seu Buda",
+          "artist": "Criolo",
+          "options": [
+            {
+              "title": "Trovão",
+              "artist": "Dilsinho"
+            },
+            {
+              "title": "Esqueci Você",
+              "artist": "Henrique & Diego"
+            },
+            {
+              "title": "Convoque Seu Buda",
+              "artist": "Criolo"
+            },
+            {
+              "title": "Suíte 14",
+              "artist": "Henrique & Diego"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "humberto-e-ronaldo--romance",
+          "trackId": 1038758522,
+          "altTrackIds": [
+            561005112
+          ],
+          "title": "Romance",
+          "artist": "Humberto & Ronaldo",
+          "options": [
+            {
+              "title": "Eu Sei",
+              "artist": "Fresno"
+            },
+            {
+              "title": "Não sou obrigada",
+              "artist": "Pocah"
+            },
+            {
+              "title": "É Com Ela Que Eu Estou",
+              "artist": "Cristiano Araújo"
+            },
+            {
+              "title": "Romance",
+              "artist": "Humberto & Ronaldo"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "xand-aviao--se-mordendo-de-raiva",
+          "trackId": 546157102,
+          "altTrackIds": [
+            661424422,
+            3382206251,
+            3703389382
+          ],
+          "title": "Se Mordendo de Raiva",
+          "artist": "Xand Avião",
+          "options": [
+            {
+              "title": "Intro (Rework)",
+              "artist": "Vintage Culture"
+            },
+            {
+              "title": "Se Mordendo de Raiva",
+              "artist": "Xand Avião"
+            },
+            {
+              "title": "Cante por Nós",
+              "artist": "Vintage Culture"
+            },
+            {
+              "title": "Passarinhos",
+              "artist": "Emicida"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "songId": "mc-livinho--fazer-falta",
+          "trackId": 1448349632,
+          "altTrackIds": [],
+          "title": "Fazer Falta",
+          "artist": "MC Livinho",
+          "options": [
+            {
+              "title": "Amuleto",
+              "artist": "Tiê"
+            },
+            {
+              "title": "Meu Abrigo",
+              "artist": "Melim"
+            },
+            {
+              "title": "Fazer Falta",
+              "artist": "MC Livinho"
+            },
+            {
+              "title": "Tá Vendo Aquela Lua",
+              "artist": "Exaltasamba"
+            }
+          ],
+          "answerIndex": 2
+        },
+        {
+          "songId": "filipe-ret--isso-que-e-vida",
+          "trackId": 712309552,
+          "altTrackIds": [],
+          "title": "Isso Que É Vida",
+          "artist": "Filipe Ret",
+          "options": [
+            {
+              "title": "De Todos Os Loucos Do Mundo",
+              "artist": "Clarice Falcão"
+            },
+            {
+              "title": "Isso Que É Vida",
+              "artist": "Filipe Ret"
+            },
+            {
+              "title": "A Rosa E O Beija Flor",
+              "artist": "Matheus & Kauan"
+            },
+            {
+              "title": "Vou Ter Que Superar",
+              "artist": "Matheus & Kauan"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "2027-02-25": {
+      "rounds": [
+        {
+          "songId": "gaab--cuidado",
+          "trackId": 3030791811,
+          "altTrackIds": [
+            1365914762,
+            3005423231,
+            3925957101
+          ],
+          "title": "Cuidado",
+          "artist": "Gaab",
+          "options": [
+            {
+              "title": "Tudo de Bom",
+              "artist": "MC Livinho"
+            },
+            {
+              "title": "Camaro Amarelo",
+              "artist": "Munhoz & Mariano"
+            },
+            {
+              "title": "Casal Do Ano (Plutão)",
+              "artist": "Atitude 67"
+            },
+            {
+              "title": "Cuidado",
+              "artist": "Gaab"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "dilsinho--trovao",
+          "trackId": 126608383,
+          "altTrackIds": [
+            132198758,
+            449119752,
+            619663512,
+            948003952,
+            948004012,
+            948007522,
+            948007632,
+            948008412,
+            948008522,
+            948010712,
+            948010832,
+            2786638462,
+            2941116431,
+            2950829941,
+            2950860811,
+            2950864441,
+            2954329481,
+            2954440111
+          ],
+          "title": "Trovão",
+          "artist": "Dilsinho",
+          "options": [
+            {
+              "title": "Péssimo Negócio",
+              "artist": "Dilsinho"
+            },
+            {
+              "title": "Você Merece Cachê",
+              "artist": "Israel Novaes"
+            },
+            {
+              "title": "Até Você Voltar",
+              "artist": "Henrique & Juliano"
+            },
+            {
+              "title": "Trovão",
+              "artist": "Dilsinho"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "gloria-groove--mil-grau",
+          "trackId": 1468628512,
+          "altTrackIds": [],
+          "title": "MIL GRAU",
+          "artist": "Gloria Groove",
+          "options": [
+            {
+              "title": "MIL GRAU",
+              "artist": "Gloria Groove"
+            },
+            {
+              "title": "Algo Mais (Amante)",
+              "artist": "Xand Avião"
+            },
+            {
+              "title": "Toca Aquela",
+              "artist": "João Neto & Frederico"
+            },
+            {
+              "title": "Lê Lê Lê",
+              "artist": "João Neto & Frederico"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "songId": "projota--muleque-de-vila",
+          "trackId": 386150731,
+          "altTrackIds": [
+            125538274,
+            125538518
+          ],
+          "title": "Muleque De Vila",
+          "artist": "Projota",
+          "options": [
+            {
+              "title": "Ela Só Quer Paz",
+              "artist": "Projota"
+            },
+            {
+              "title": "Regime Fechado",
+              "artist": "Simone & Simaria"
+            },
+            {
+              "title": "Eu Sou a Diva Que Você Quer Copiar",
+              "artist": "Valesca Popozuda"
+            },
+            {
+              "title": "Muleque De Vila",
+              "artist": "Projota"
+            }
+          ],
+          "answerIndex": 3
+        },
+        {
+          "songId": "victor-e-leo--10-minutos-longe-de-voce",
+          "trackId": 136767626,
+          "altTrackIds": [
+            98507650,
+            100644542
+          ],
+          "title": "10 Minutos Longe de Você",
+          "artist": "Victor & Leo",
+          "options": [
+            {
+              "title": "Ar Condicionado no 15",
+              "artist": "Wesley Safadão"
+            },
+            {
+              "title": "Zero",
+              "artist": "Liniker"
+            },
+            {
+              "title": "Contatinho",
+              "artist": "Léo Santana"
+            },
+            {
+              "title": "10 Minutos Longe de Você",
+              "artist": "Victor & Leo"
+            }
+          ],
+          "answerIndex": 3
+        }
+      ]
     }
   }
 }
